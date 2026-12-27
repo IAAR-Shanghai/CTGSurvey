@@ -7,7 +7,7 @@ CTG 评估关注输出是否符合指定条件，以及是否完成了任务。�
 \subsubsection{通用指标}
 BLEU~\cite{papineni_acl02_bleu}、ROUGE~\cite{lin_acl04_rouge}、METEOR~\cite{banerjee_acl05_meteor}和 NIST~\cite{doddington_hlt02_nist}评估与参考文本的重合度。TER~\cite{snover_amta06_ter}衡量编辑量。BERTScore~\cite{zhang_iclr20_bertscore}和 MoverScore~\cite{zhao_emnlp19_moverscore}比较上下文表示。BLEURT~\cite{sellam_acl20_bleurt}从人类评分中学习。参考文本相似度有助于判断内容是否保留。当多种措辞都同样礼貌时，相似度很难说明输出是否符合礼貌要求。CIDEr~\cite{vedantam_cvpr15_cider}和 SPICE~\cite{anderson_eccv16_spice}分别比较加权 n-gram 和语义命题，并要求参考文本具有合适的形式。
 
-困惑度~\cite{jozefowicz_arxiv16_perplexity}衡量语言模型预测一段文本的难易程度。用它比较生成文本时，应使用同一评分模型和分词器，并保持文本领域一致。Distinct-n~\cite{li_naacl16_diversity}、Repetition-n~\cite{shao_emnlp19_repetition}和 Self-BLEU~\cite{zhu_sigir18_selfbleu}评估词汇变化或重复。CDM~\cite{susilo_acl26_CDM}衡量语义场景多样性。偏离主题也可能使多样性得分虚高，因此最好在满足相同条件的输出之间比较多样性。
+困惑度~\cite{jozefowicz_arxiv16_perplexity}衡量语言模型预测一段文本的难易程度。用它比较生成文本时，应使用同一评分模型和分词器，并保持文本领域一致。Distinct-n~\cite{li_naacl16_diversity}和 Self-BLEU~\cite{zhu_sigir18_selfbleu}衡量词汇多样性。Repetition-4~\cite{shao_emnlp19_repetition}统计至少有一个四元组重复出现的文本占比。CDM~\cite{susilo_acl26_CDM}衡量语义场景多样性。偏离主题也可能使多样性得分虚高，因此最好在满足相同条件的输出之间比较多样性。
 
 \subsubsection{任务特定指标}
 程序可以检查回复是否出现指定词语、是否超长，以及结构是否符合要求。IFEval~\cite{zhou_arxiv23_IFEval}和 IFBench~\cite{pyatkin_neurips25_IFBench}都采用了这类检查。具体实现会影响评估结果。例如，词数取决于如何分词，关键词是否匹配可能取决于是否区分大小写。对于结构化输出，成功解析 JSON 对象只能说明语法合法，还要另行检查各字段的取值是否符合要求。

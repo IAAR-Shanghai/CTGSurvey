@@ -1,5 +1,11 @@
 # Literature Catalog Corrections
 
+## December 27, 2026 — Citation check
+
+The English and Chinese editions now cite [Translate-and-Revise](https://aclanthology.org/2024.ccl-1.82/) in Section 6.1.1 and Table 4. Table 7 distinguishes the source of Amazon reviews from the five-class benchmark and names the specific repetition metric used in the cited study.
+
+The [reference audit](searches/reference_audit.csv) follows the revised bibliography order. We checked bylines against the paper PDFs, corrected publication and affiliation details in the catalog, and recorded which preprint revisions the bibliography cites. Existing citation keys are unchanged.
+
 ## Homepage paper lists
 
 Both homepages now show the reading list in full. Each entry links to its paper. The category pages retain additional affiliations. The generator compares the catalog against the [original reading list](searches/2026-11-04/baseline.csv), screening records, and [manuscript references](searches/reference_audit.csv).

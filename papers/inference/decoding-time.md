@@ -128,7 +128,7 @@
 ## 2023
 
 - **[A Block Metropolis-Hastings Sampler for Controllable Energy-based Text Generation](https://aclanthology.org/2023.conll-1.26/)**\
-  Jarad Forristal, Fatemehsadat Mireshghallah, Greg Durrett, et al.\
+  Jarad Forristal, Niloofar Mireshghallah, Greg Durrett, et al.\
   *University of California, San Diego · CoNLL*
 
 - **[Air-Decoding: Attribute Distribution Reconstruction for Decoding-Time Controllable Text Generation](https://aclanthology.org/2023.emnlp-main.512/)**\
@@ -171,7 +171,7 @@
   Saibo Geng, Martin Josifoski, Maxime Peyrard, et al.\
   *EPFL; Université Grenoble Alpes; CNRS; Grenoble INP · EMNLP*
 
-- **[MIL-Decoding: Detoxifying Language Models at Token-Level via Multiple Instance Learning](https://doi.org/10.18653/v1%2F2023.acl-long.11)**\
+- **[MIL-Decoding: Detoxifying Language Models at Token-Level via Multiple Instance Learning](https://aclanthology.org/2023.acl-long.11/)**\
   Xu Zhang, Xiaojun Wan\
   *Peking University · ACL*
 
@@ -258,7 +258,7 @@
   *University of Cambridge · EMNLP GEM Workshop*
 
 - **[Sequentially Controlled Text Generation](https://aclanthology.org/2022.findings-emnlp.509/)**\
-  Alexander Spangher, Yao Ming, Xinyu Hua, et al.\
+  Alexander Spangher, Xinyu Hua, Yao Ming, et al.\
   *University of Southern California · Findings of EMNLP*
 
 ## 2021
@@ -296,7 +296,7 @@
   *Allen Institute for Artificial Intelligence · NAACL*
 
 - **[Plug-and-Blend: A Framework for Controllable Story Generation with Blended Control Codes](https://aclanthology.org/2021.nuse-1.7/)**\
-  Zhiyu Lin, Mark Riedl\
+  Zhiyu Lin, Mark O. Riedl\
   *Georgia Institute of Technology · Workshop on Narrative Understanding*
 
 - **[Self-Diagnosis and Self-Debiasing: A Proposal for Reducing Corpus-Based Bias in NLP](https://aclanthology.org/2021.tacl-1.84/)**\

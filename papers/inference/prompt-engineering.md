@@ -43,7 +43,7 @@
 
 - **[Plug and Play with Prompts: A Prompt Tuning Approach for Controlling Text Generation](https://arxiv.org/abs/2404.05143)**\
   Rohan Deepak Ajwani, Zining Zhu, Jonathan Rose, et al.\
-  *University of Toronto · AAAI Workshop*
+  *University of Toronto · AAAI Workshop on Responsible Language Models*
 
 - **[TARA: Token-level Attribute Relation Adaptation for Multi-Attribute Controllable Text Generation](https://aclanthology.org/2024.findings-emnlp.734/)**\
   Yilin Cao, Jiahao Zhao, Ruike Zhang, et al.\
@@ -72,7 +72,7 @@
   *Tsinghua University; Meituan · ACL*
 
 - **[Controllable Generation of Dialogue Acts for Dialogue Systems via Few-Shot Response Generation and Ranking](https://aclanthology.org/2023.sigdial-1.32/)**\
-  Angela Ramirez, Kartik Agarwal, Juraj Juraska, et al.\
+  Angela Ramirez, Kartik Aggarwal, Juraj Juraska, et al.\
   *University of California Santa Cruz · SIGDIAL*
 
 - **[Harnessing the Plug-and-Play Controller by Prompting](https://aclanthology.org/2023.gem-1.14/)**\

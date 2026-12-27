@@ -59,7 +59,7 @@
 
 ## 2021
 
-- **[Conditional Text Generation for Harmonious Human-Machine Interaction](https://dl.acm.org/doi/10.1145/3439816#core-collateral-purchase-access)**\
+- **[Conditional Text Generation for Harmonious Human-Machine Interaction](https://doi.org/10.1145/3439816)**\
   Bin Guo, Hao Wang, Yasan Ding, et al.\
   *Northwestern Polytechnical University · TIST*
 

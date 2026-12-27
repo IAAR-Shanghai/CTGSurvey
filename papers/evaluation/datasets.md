@@ -10,7 +10,7 @@
   *University of Washington; Allen Institute for AI · Findings of EMNLP*
 
 - **[TweetEval: Unified Benchmark and Comparative Evaluation for Tweet Classification](https://aclanthology.org/2020.findings-emnlp.148/)**\
-  Francesco Barbieri, Jose Camacho-Collados, Luis Espinosa Anke, et al.\
+  Francesco Barbieri, Jose Camacho-Collados, Leonardo Neves, et al.\
   *Snap Inc.; Cardiff University · Findings of EMNLP*
 
 ## 2017
@@ -36,7 +36,7 @@
   *Stanford University · RecSys*
 
 - **[Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](https://aclanthology.org/D13-1170/)**\
-  Richard Socher, Alex Perelygin, Jean Wu, et al.\
+  Richard Socher, Alex Perelygin, Jean Y. Wu, et al.\
   *Stanford University · EMNLP*
 
 ## 2011

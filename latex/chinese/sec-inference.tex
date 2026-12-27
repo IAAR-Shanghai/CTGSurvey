@@ -7,7 +7,7 @@
 \input{chinese/tables/prompt-engineering}
 
 \subsubsection{硬提示}
-用户可以改写指令，也可以像 URIAL~\cite{lin_iclr24_URIAL}那样提供示例。为了控制对话行为，DAs~\cite{ramirez_sigdial23_DAs}根据少量示例生成多条回复，再对候选回复排序。利用概率上下文无关文法，还可以生成同时指定多种属性的自然语言指令~\cite{zhang_SEM23_PCFG}。AutoPrompt~\cite{shin_emnlp20_Autoprompt}利用梯度在掩码语言模型中搜索触发词元。这个例子说明，构造和使用提示所需的模型权限可以不同。使用时只需输入词元，搜索时则需要访问模型梯度。
+URIAL~\cite{lin_iclr24_URIAL}用示例展示期望的回复方式。为控制对话行为，DAs~\cite{ramirez_sigdial23_DAs}对多条候选回复进行排序。Translate-and-Revise（TAR）~\cite{huang_ccl24_TAR}检查初译是否满足词汇或结构约束，并提示模型修改译文，直到满足全部约束或达到修改次数上限。利用概率上下文无关文法，还可以生成同时指定多种属性的自然语言指令~\cite{zhang_SEM23_PCFG}。AutoPrompt~\cite{shin_emnlp20_Autoprompt}利用梯度在掩码语言模型中搜索触发词元。找到触发词元后，使用者只需将其加入输入文本。
 
 提示还可以指定内容出现的位置。MarkerGen~\cite{yuan_acl25_MarkerGen}借助长度标记和外部工具分阶段引导生成。在扩散模型中，Template Infilling~\cite{lee_acl26_TI}先固定部分内容，再由模型补全空缺。S3~\cite{xiong_iclr26_S3}直接在输出中放入结构模板。提示引导扩散~\cite{mirbeygi_wnut25_PromptGuidedDiffusion}则通过交叉注意力让模型在去噪时读取文字指令，无须事先为每段内容指定位置。
 

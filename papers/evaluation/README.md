@@ -108,7 +108,7 @@
   *Indian Institute of Science; University of Washington · NAACL*
 
 - **[MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs](https://aclanthology.org/2025.findings-acl.958/)**\
-  Kaustubh Deshpande, Ved Sirdeshmukh, Johannes Baptist Mols, et al.\
+  Ved Sirdeshmukh, Kaustubh Deshpande, Johannes Mols, et al.\
   *Scale AI · Findings of ACL*
 
 - **[The Effectiveness of Style Vectors for Steering Large Language Models: A Human Evaluation](https://doi.org/10.1109/ACCESS.2025.3628500)**\

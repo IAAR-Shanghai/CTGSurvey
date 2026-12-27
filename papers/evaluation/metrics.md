@@ -10,7 +10,7 @@
   *Cornell University; ASAPP · ICLR*
 
 - **[BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704/)**\
-  Thibault Sellam, Dipanjan Das, Ankur Parikh\
+  Thibault Sellam, Dipanjan Das, Ankur P. Parikh\
   *Google Research · ACL*
 
 ## 2019
@@ -48,7 +48,7 @@
 ## 2006
 
 - **[A Study of Translation Edit Rate with Targeted Human Annotation](https://aclanthology.org/2006.amta-papers.25/)**\
-  Matthew Snover, Bonnie Dorr, Rich Schwartz, et al.\
+  Matthew Snover, Bonnie Dorr, Richard Schwartz, et al.\
   *University of Maryland; BBN Technologies · AMTA*
 
 ## 2005

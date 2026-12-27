@@ -6,7 +6,7 @@
 ## 2026
 
 - **[Activation Steering with a Feedback Controller](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fa5617c176e76fee83f3f9947fdf9f3f-Abstract-Conference.html)**\
-  Dung V. Nguyen, Nhi Y. Pham, Hieu M. Vu, et al.\
+  Dung Viet Nguyen, Yen Pham, Hieu Vu, et al.\
   *National University of Singapore; VinUniversity; Torilab · ICLR*
 
 - **[AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b6a012bf448722524531421ff76b31f-Abstract-Conference.html)**\
@@ -74,11 +74,11 @@
   *Cornell University · Findings of ACL*
 
 - **[FreeCtrl: Constructing Control Centers with Feedforward Layers for Learning-Free Controllable Text Generation](https://aclanthology.org/2024.acl-long.412/)**\
-  Zijian Feng, Hanzhang Zhou, Kezhi Mao, et al.\
+  Zijian Feng, Hanzhang Zhou, Zixiao Zhu, et al.\
   *Nanyang Technological University; Singapore-ETH Centre · ACL*
 
 - **[Identifying and Manipulating Personality Traits in LLMs Through Activation Engineering](https://arxiv.org/abs/2412.10427)**\
-  Rumi A. Allbert, James K. Wiles, Vlad Grankovsky\
+  Rumi Allbert, James K. Wiles, Vlad Grankovsky\
   *Wolfram Institute; Hidoba Research · arXiv*
 
 - **[In-context Vectors: Making In Context Learning More Effective and Controllable Through Latent Space Steering](https://proceedings.mlr.press/v235/liu24bx.html)**\
@@ -141,7 +141,7 @@
 
 - **[Steering Language Models With Activation Engineering](https://arxiv.org/abs/2308.10248)**\
   Alexander Matt Turner, Lisa Thiergart, Gavin Leech, et al.\
-  *University of California, Berkeley · arXiv*
+  *Independent researcher; MIRI; University of Bristol; Arb Research; MATS; Anthropic · arXiv*
 
 ## 2022
 
@@ -154,7 +154,7 @@
   *Stanford University · NeurIPS*
 
 - **[Extracting Latent Steering Vectors from Pretrained Language Models](https://aclanthology.org/2022.findings-acl.48/)**\
-  Nishant Subramani, Nivedita Suresh, Matthew Peters\
+  Nishant Subramani, Nivedita Suresh, Matthew E. Peters\
   *Allen Institute for Artificial Intelligence · Findings of ACL*
 
 ## 2021

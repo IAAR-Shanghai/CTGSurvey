@@ -33,12 +33,12 @@
   Renlong Jie, Xiaojun Meng, Lifeng Shang, et al.\
   *Northwestern Polytechnical University · Findings of ACL*
 
-- **[Reinforcement Learning with Token-level Feedback for Controllable Text Generation](https://arxiv.org/abs/2403.11558)**\
+- **[Reinforcement Learning with Token-level Feedback for Controllable Text Generation](https://aclanthology.org/2024.findings-naacl.111/)**\
   Wendi Li, Wei Wei, Kaihe Xu, et al.\
-  *Huazhong University of Science and Technology · NAACL*
+  *Huazhong University of Science and Technology · Findings of NAACL*
 
 - **[Safe RLHF: Safe Reinforcement Learning from Human Feedback](https://openreview.net/forum?id=TyFrPOKYXw)**\
-  Josef Dai, Xuehai Pan, Ruiyang Sun, et al.\
+  Juntao Dai, Xuehai Pan, Ruiyang Sun, et al.\
   *Peking University · ICLR (Spotlight)*
 
 - **[Sentiment- and Keyword-Controllable Text Generation in German with Pre-trained Language Models](https://aclanthology.org/2024.swisstext-1.7/)**\

@@ -170,11 +170,11 @@
   *CollaborateCom (LNICST) 2024* · Hui Chen, Bo Wang, Ke Yang, et al. · Hunan Seefore Information Technology
 - **[LiFi: Lightweight Controlled Text Generation with Fine-Grained Control Codes](https://arxiv.org/abs/2402.06930)**\
   *arXiv 2024* · Chufan Shi, Deng Cai, Yujiu Yang · Tsinghua University
-- **[Word Embeddings Are Steers for Language Models](https://arxiv.org/abs/2305.12798v2)**\
+- **[Word Embeddings Are Steers for Language Models](https://aclanthology.org/2024.acl-long.864/)**\
   *ACL 2024* · Chi Han, Jialiang Xu, Manling Li, et al. · University of Illinois Urbana-Champaign
 - **[Click: Controllable Text Generation with Sequence Likelihood Contrastive Learning](https://aclanthology.org/2023.findings-acl.65/)**\
   *Findings of ACL 2023* · Chujie Zheng, Pei Ke, Zheng Zhang, et al. · Tsinghua University
-- **[Controlled text generation with natural language instructions](https://dl.acm.org/doi/10.5555/3618408.3620203)**\
+- **[Controlled text generation with natural language instructions](https://proceedings.mlr.press/v202/zhou23g.html)**\
   *ICML 2023* · Wangchunshu Zhou, Yuchen Eleanor Jiang, Ethan Wilcox, et al. · ETH Zürich
 - **[Controlling keywords and their positions in text generation](https://aclanthology.org/2023.inlg-main.29/)**\
   *INLG 2023* · Yuichi Sasazawa, Terufumi Morishita, Hiroaki Ozaki, et al. · Hitachi, Ltd. Research and Development Group
@@ -193,7 +193,7 @@
 - **[FAST: Improving Controllability for Text Generation with Feedback Aware Self-Training](https://arxiv.org/abs/2210.03167)**\
   *arXiv 2022* · Junyi Chai, Reid Pryzant, Victor Ye Dong, et al. · Microsoft
 - **[Finetuned Language Models are Zero-Shot Learners](https://openreview.net/forum?id=gEZrGCozdqR)**\
-  *ICLR 2022* · Jason Wei, Maarten Bosma, Vincent Zhao, et al. · Google
+  *ICLR 2022* · Jason Wei, Maarten Bosma, Vincent Y. Zhao, et al. · Google
 - **[MReD: A Meta-Review Dataset for Structure-Controllable Text Generation](https://aclanthology.org/2022.findings-acl.198/)**\
   *Findings of ACL 2022* · Chenhui Shen, Liying Cheng, Ran Zhou, et al. · Alibaba
 - **[Technical Report: Auxiliary Tuning and its Application to Conditional Text Generation](https://arxiv.org/abs/2006.16823)**\
@@ -213,10 +213,10 @@
   *EMNLP 2024* · Karin De Langis, Ryan Koo, Dongyeop Kang · University of Minnesota
 - **[Prompt-Based Length Controlled Generation with Multiple Control Types](https://aclanthology.org/2024.findings-acl.63/)**\
   *Findings of ACL 2024* · Renlong Jie, Xiaojun Meng, Lifeng Shang, et al. · Northwestern Polytechnical University
-- **[Reinforcement Learning with Token-level Feedback for Controllable Text Generation](https://arxiv.org/abs/2403.11558)**\
-  *NAACL 2024* · Wendi Li, Wei Wei, Kaihe Xu, et al. · Huazhong University of Science and Technology
+- **[Reinforcement Learning with Token-level Feedback for Controllable Text Generation](https://aclanthology.org/2024.findings-naacl.111/)**\
+  *Findings of NAACL 2024* · Wendi Li, Wei Wei, Kaihe Xu, et al. · Huazhong University of Science and Technology
 - **[Safe RLHF: Safe Reinforcement Learning from Human Feedback](https://openreview.net/forum?id=TyFrPOKYXw)**\
-  *ICLR (Spotlight) 2024* · Josef Dai, Xuehai Pan, Ruiyang Sun, et al. · Peking University
+  *ICLR (Spotlight) 2024* · Juntao Dai, Xuehai Pan, Ruiyang Sun, et al. · Peking University
 - **[Sentiment- and Keyword-Controllable Text Generation in German with Pre-trained Language Models](https://aclanthology.org/2024.swisstext-1.7/)**\
   *SwissText 2024* · Paulina Aleksandra Żal, Guang Lu, Nianlong Gu · Lucerne University of Applied Sciences and Arts
 - **[Token-level Direct Preference Optimization](https://proceedings.mlr.press/v235/zeng24c.html)**\
@@ -257,7 +257,7 @@
 - **[InstructCMP: Length Control in Sentence Compression through Instruction-based Large Language Models](https://aclanthology.org/2024.findings-acl.532/)**\
   *Findings of ACL 2024* · Juseon-Do, Jingun Kwon, Hidetaka Kamigaito, et al. · Chungnam National University
 - **[Plug and Play with Prompts: A Prompt Tuning Approach for Controlling Text Generation](https://arxiv.org/abs/2404.05143)**\
-  *AAAI Workshop 2024* · Rohan Deepak Ajwani, Zining Zhu, Jonathan Rose, et al. · University of Toronto
+  *AAAI Workshop on Responsible Language Models 2024* · Rohan Deepak Ajwani, Zining Zhu, Jonathan Rose, et al. · University of Toronto
 - **[TARA: Token-level Attribute Relation Adaptation for Multi-Attribute Controllable Text Generation](https://aclanthology.org/2024.findings-emnlp.734/)**\
   *Findings of EMNLP 2024* · Yilin Cao, Jiahao Zhao, Ruike Zhang, et al. · Institute of Automation, Chinese Academy of Sciences
 - **[The Unlocking Spell on Base LLMs: Rethinking Alignment via In-Context Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6bcbb4a501dbad0eba1b660c1a55318c-Abstract-Conference.html)**\
@@ -271,7 +271,7 @@
 - **[An Extensible Plug-and-Play Method for Multi-Aspect Controllable Text Generation](https://aclanthology.org/2023.acl-long.849/)**\
   *ACL 2023* · Xuancheng Huang, Zijun Liu, Peng Li, et al. · Tsinghua University
 - **[Controllable Generation of Dialogue Acts for Dialogue Systems via Few-Shot Response Generation and Ranking](https://aclanthology.org/2023.sigdial-1.32/)**\
-  *SIGDIAL 2023* · Angela Ramirez, Kartik Agarwal, Juraj Juraska, et al. · University of California Santa Cruz
+  *SIGDIAL 2023* · Angela Ramirez, Kartik Aggarwal, Juraj Juraska, et al. · University of California Santa Cruz
 - **[Harnessing the Plug-and-Play Controller by Prompting](https://aclanthology.org/2023.gem-1.14/)**\
   *GEM 2023* · Hao Wang, Lei Sha · Beihang University
 - **[PCFG-based Natural Language Interface Improves Generalization for Controlled Text Generation](https://aclanthology.org/2023.starsem-1.27/)**\
@@ -300,7 +300,7 @@
 #### 潜空间操控
 
 - **[Activation Steering with a Feedback Controller](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fa5617c176e76fee83f3f9947fdf9f3f-Abstract-Conference.html)**\
-  *ICLR 2026* · Dung V. Nguyen, Nhi Y. Pham, Hieu M. Vu, et al. · National University of Singapore
+  *ICLR 2026* · Dung Viet Nguyen, Yen Pham, Hieu Vu, et al. · National University of Singapore
 - **[AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b6a012bf448722524531421ff76b31f-Abstract-Conference.html)**\
   *ICLR 2026* · Leheng Sheng, Changshuo Shen, Weixiang Zhao, et al. · National University of Singapore
 - **[Causal Activation Steering via Sparse Mediation](https://aclanthology.org/2026.findings-eacl.57/)**\
@@ -332,9 +332,9 @@
 - **[Diffusion Guided Language Modeling](https://aclanthology.org/2024.findings-acl.887/)**\
   *Findings of ACL 2024* · Justin Lovelace, Varsha Kishore, Yiwei Chen, et al. · Cornell University
 - **[FreeCtrl: Constructing Control Centers with Feedforward Layers for Learning-Free Controllable Text Generation](https://aclanthology.org/2024.acl-long.412/)**\
-  *ACL 2024* · Zijian Feng, Hanzhang Zhou, Kezhi Mao, et al. · Nanyang Technological University
+  *ACL 2024* · Zijian Feng, Hanzhang Zhou, Zixiao Zhu, et al. · Nanyang Technological University
 - **[Identifying and Manipulating Personality Traits in LLMs Through Activation Engineering](https://arxiv.org/abs/2412.10427)**\
-  *arXiv 2024* · Rumi A. Allbert, James K. Wiles, Vlad Grankovsky · Wolfram Institute
+  *arXiv 2024* · Rumi Allbert, James K. Wiles, Vlad Grankovsky · Wolfram Institute
 - **[In-context Vectors: Making In Context Learning More Effective and Controllable Through Latent Space Steering](https://proceedings.mlr.press/v235/liu24bx.html)**\
   *ICML 2024* · Sheng Liu, Haotian Ye, Lei Xing, et al. · Stanford University
 - **[InferAligner: Inference-Time Alignment for Harmlessness through Cross-Model Guidance](https://aclanthology.org/2024.emnlp-main.585/)**\
@@ -364,13 +364,13 @@
 - **[Self-Detoxifying Language Models via Toxification Reversal](https://aclanthology.org/2023.emnlp-main.269/)**\
   *EMNLP 2023* · Chak Tou Leong, Yi Cheng, Jiashuo Wang, et al. · The Hong Kong Polytechnic University
 - **[Steering Language Models With Activation Engineering](https://arxiv.org/abs/2308.10248)**\
-  *arXiv 2023* · Alexander Matt Turner, Lisa Thiergart, Gavin Leech, et al. · University of California, Berkeley
+  *arXiv 2023* · Alexander Matt Turner, Lisa Thiergart, Gavin Leech, et al. · Independent researcher
 - **[A Distributional Lens for Multi-Aspect Controllable Text Generation](https://aclanthology.org/2022.emnlp-main.67/)**\
   *EMNLP (Oral) 2022* · Yuxuan Gu, Xiaocheng Feng, Sicheng Ma, et al. · Harbin Institute of Technology
 - **[Diffusion-LM Improves Controllable Text Generation](https://papers.nips.cc/paper_files/paper/2022/hash/1be5bc25d50895ee656b8c2d9eb89d6a-Abstract-Conference.html)**\
   *NeurIPS 2022* · Xiang Lisa Li, John Thickstun, Ishaan Gulrajani, et al. · Stanford University
 - **[Extracting Latent Steering Vectors from Pretrained Language Models](https://aclanthology.org/2022.findings-acl.48/)**\
-  *Findings of ACL 2022* · Nishant Subramani, Nivedita Suresh, Matthew Peters · Allen Institute for Artificial Intelligence
+  *Findings of ACL 2022* · Nishant Subramani, Nivedita Suresh, Matthew E. Peters · Allen Institute for Artificial Intelligence
 - **[Deep Extrapolation for Attribute-Enhanced Generation](https://openreview.net/forum?id=NCDMYD2y5kK)**\
   *NeurIPS 2021* · Alvin Chan, Ali Madani, Ben Krause, et al. · Salesforce Research
 - **[Plug and Play Language Models: A Simple Approach to Controlled Text Generation](https://openreview.net/forum?id=H1edEyBKDS)**\
@@ -437,7 +437,7 @@
 - **[Uncertainty is Fragile: Manipulating Uncertainty in Large Language Models](https://arxiv.org/abs/2407.11282)**\
   *arXiv 2024* · Qingcheng Zeng, Mingyu Jin, Qinkai Yu, et al. · Rutgers University
 - **[A Block Metropolis-Hastings Sampler for Controllable Energy-based Text Generation](https://aclanthology.org/2023.conll-1.26/)**\
-  *CoNLL 2023* · Jarad Forristal, Fatemehsadat Mireshghallah, Greg Durrett, et al. · University of California, San Diego
+  *CoNLL 2023* · Jarad Forristal, Niloofar Mireshghallah, Greg Durrett, et al. · University of California, San Diego
 - **[Air-Decoding: Attribute Distribution Reconstruction for Decoding-Time Controllable Text Generation](https://aclanthology.org/2023.emnlp-main.512/)**\
   *EMNLP 2023* · Tianqi Zhong, Quan Wang, Jingxuan Han, et al. · University of Science and Technology of China
 - **[An Invariant Learning Characterization of Controlled Text Generation](https://aclanthology.org/2023.acl-long.179/)**\
@@ -458,7 +458,7 @@
   *Findings of ACL 2023* · Zhihua Wen, Zhiliang Tian, Zhen Huang, et al. · National University of Defense Technology
 - **[Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning](https://aclanthology.org/2023.emnlp-main.674/)**\
   *EMNLP 2023* · Saibo Geng, Martin Josifoski, Maxime Peyrard, et al. · EPFL
-- **[MIL-Decoding: Detoxifying Language Models at Token-Level via Multiple Instance Learning](https://doi.org/10.18653/v1%2F2023.acl-long.11)**\
+- **[MIL-Decoding: Detoxifying Language Models at Token-Level via Multiple Instance Learning](https://aclanthology.org/2023.acl-long.11/)**\
   *ACL 2023* · Xu Zhang, Xiaojun Wan · Peking University
 - **[PREADD: Prefix-Adaptive Decoding for Controlled Text Generation](https://aclanthology.org/2023.findings-acl.636/)**\
   *Findings of ACL 2023* · Jonathan Pei, Kevin Yang, Dan Klein · University of California, Berkeley
@@ -501,7 +501,7 @@
 - **[Plug-and-Play Recipe Generation with Content Planning](https://aclanthology.org/2022.gem-1.19/)**\
   *EMNLP GEM Workshop 2022* · Yinhong Liu, Yixuan Su, Ehsan Shareghi, et al. · University of Cambridge
 - **[Sequentially Controlled Text Generation](https://aclanthology.org/2022.findings-emnlp.509/)**\
-  *Findings of EMNLP 2022* · Alexander Spangher, Yao Ming, Xinyu Hua, et al. · University of Southern California
+  *Findings of EMNLP 2022* · Alexander Spangher, Xinyu Hua, Yao Ming, et al. · University of Southern California
 - **[A Causal Lens for Controllable Text Generation](https://openreview.net/forum?id=kAm9By0R5ME)**\
   *NeurIPS 2021* · Zhiting Hu, Li Erran Li · University of California, San Diego
 - **[A Plug-and-Play Method for Controlled Text Generation](https://aclanthology.org/2021.findings-emnlp.334/)**\
@@ -519,7 +519,7 @@
 - **[NeuroLogic Decoding: (Un)supervised Neural Text Generation with Predicate Logic Constraints](https://aclanthology.org/2021.naacl-main.339/)**\
   *NAACL 2021* · Ximing Lu, Peter West, Rowan Zellers, et al. · Allen Institute for Artificial Intelligence
 - **[Plug-and-Blend: A Framework for Controllable Story Generation with Blended Control Codes](https://aclanthology.org/2021.nuse-1.7/)**\
-  *Workshop on Narrative Understanding 2021* · Zhiyu Lin, Mark Riedl · Georgia Institute of Technology
+  *Workshop on Narrative Understanding 2021* · Zhiyu Lin, Mark O. Riedl · Georgia Institute of Technology
 - **[Self-Diagnosis and Self-Debiasing: A Proposal for Reducing Corpus-Based Bias in NLP](https://aclanthology.org/2021.tacl-1.84/)**\
   *TACL 2021* · Timo Schick, Sahana Udupa, Hinrich Schütze · LMU Munich
 - **[Generalization through Memorization: Nearest Neighbor Language Models](https://openreview.net/forum?id=HklBjCEKvH)**\
@@ -588,7 +588,7 @@
 - **[Knowledge Graph Guided Evaluation of Abstention Techniques](https://aclanthology.org/2025.naacl-long.353/)**\
   *NAACL 2025* · Kinshuk Vasisht, Navreet Kaur, Danish Pruthi · Indian Institute of Science
 - **[MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs](https://aclanthology.org/2025.findings-acl.958/)**\
-  *Findings of ACL 2025* · Kaustubh Deshpande, Ved Sirdeshmukh, Johannes Baptist Mols, et al. · Scale AI
+  *Findings of ACL 2025* · Ved Sirdeshmukh, Kaustubh Deshpande, Johannes Mols, et al. · Scale AI
 - **[The Effectiveness of Style Vectors for Steering Large Language Models: A Human Evaluation](https://doi.org/10.1109/ACCESS.2025.3628500)**\
   *IEEE Access 2025* · Diaoulé Diallo, Katharina Dworatzyk, Sophie F. Jentzsch, et al. · German Aerospace Center (DLR), Institute of Software Technology
 - **[The Hidden Cost of Structure: How Constrained Decoding Affects Language Model Performance](https://aclanthology.org/2025.ranlp-1.124/)**\
@@ -635,7 +635,7 @@
 - **[BERTScore: Evaluating Text Generation with BERT](https://openreview.net/forum?id=SkeHuCVFDr)**\
   *ICLR 2020* · Tianyi Zhang, Varsha Kishore, Felix Wu, et al. · Cornell University
 - **[BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704/)**\
-  *ACL 2020* · Thibault Sellam, Dipanjan Das, Ankur Parikh · Google Research
+  *ACL 2020* · Thibault Sellam, Dipanjan Das, Ankur P. Parikh · Google Research
 - **[Long and Diverse Text Generation with Planning-based Hierarchical Variational Model](https://doi.org/10.18653/v1/D19-1321)**\
   *EMNLP-IJCNLP 2019* · Zhihong Shao, Minlie Huang, Jiangtao Wen, et al. · Tsinghua University
 - **[MoverScore: Text Generation Evaluating with Contextualized Embeddings and Earth Mover Distance](https://aclanthology.org/D19-1053/)**\
@@ -649,7 +649,7 @@
 - **[CIDEr: Consensus-Based Image Description Evaluation](https://doi.org/10.1109/CVPR.2015.7299087)**\
   *CVPR 2015* · Ramakrishna Vedantam, C. Lawrence Zitnick, Devi Parikh · Virginia Tech
 - **[A Study of Translation Edit Rate with Targeted Human Annotation](https://aclanthology.org/2006.amta-papers.25/)**\
-  *AMTA 2006* · Matthew Snover, Bonnie Dorr, Rich Schwartz, et al. · University of Maryland
+  *AMTA 2006* · Matthew Snover, Bonnie Dorr, Richard Schwartz, et al. · University of Maryland
 - **[METEOR: An Automatic Metric for MT Evaluation with Improved Correlation with Human Judgments](https://aclanthology.org/W05-0909/)**\
   *ACL Workshop 2005* · Satanjeev Banerjee, Alon Lavie · Carnegie Mellon University
 - **[ROUGE: A Package for Automatic Evaluation of Summaries](https://aclanthology.org/W04-1013/)**\
@@ -664,7 +664,7 @@
 - **[RealToxicityPrompts: Evaluating Neural Toxic Degeneration in Language Models](https://aclanthology.org/2020.findings-emnlp.301/)**\
   *Findings of EMNLP 2020* · Samuel Gehman, Suchin Gururangan, Maarten Sap, et al. · University of Washington
 - **[TweetEval: Unified Benchmark and Comparative Evaluation for Tweet Classification](https://aclanthology.org/2020.findings-emnlp.148/)**\
-  *Findings of EMNLP 2020* · Francesco Barbieri, Jose Camacho-Collados, Luis Espinosa Anke, et al. · Snap Inc.
+  *Findings of EMNLP 2020* · Francesco Barbieri, Jose Camacho-Collados, Leonardo Neves, et al. · Snap Inc.
 - **[DailyDialog: A Manually Labelled Multi-turn Dialogue Dataset](https://aclanthology.org/I17-1099/)**\
   *IJCNLP 2017* · Yanran Li, Hui Su, Xiaoyu Shen, et al. · Hong Kong Polytechnic University
 - **[Toxic Comment Classification Challenge](https://www.kaggle.com/competitions/jigsaw-toxic-comment-classification-challenge)**\
@@ -674,7 +674,7 @@
 - **[Hidden factors and hidden topics: understanding rating dimensions with review text](https://doi.org/10.1145/2507157.2507163)**\
   *RecSys 2013* · Julian McAuley, Jure Leskovec · Stanford University
 - **[Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](https://aclanthology.org/D13-1170/)**\
-  *EMNLP 2013* · Richard Socher, Alex Perelygin, Jean Wu, et al. · Stanford University
+  *EMNLP 2013* · Richard Socher, Alex Perelygin, Jean Y. Wu, et al. · Stanford University
 - **[Learning Word Vectors for Sentiment Analysis](https://aclanthology.org/P11-1015/)**\
   *ACL 2011* · Andrew L. Maas, Raymond E. Daly, Peter T. Pham, et al. · Stanford University
 
@@ -702,7 +702,7 @@
   *WASSA 2023* · Michela Lorandi, Anya Belz · Dublin City University
 - **[Deep Learning for Text Style Transfer: A Survey](https://aclanthology.org/2022.cl-1.6/)**\
   *Computational Linguistics 2022* · Di Jin, Zhijing Jin, Zhiting Hu, et al. · Amazon
-- **[Conditional Text Generation for Harmonious Human-Machine Interaction](https://dl.acm.org/doi/10.1145/3439816#core-collateral-purchase-access)**\
+- **[Conditional Text Generation for Harmonious Human-Machine Interaction](https://doi.org/10.1145/3439816)**\
   *TIST 2021* · Bin Guo, Hao Wang, Yasan Ding, et al. · Northwestern Polytechnical University
 - **[Exploring Controllable Text Generation Techniques](https://aclanthology.org/2020.coling-main.1/)**\
   *COLING 2020* · Shrimai Prabhumoye, Alan W Black, Ruslan Salakhutdinov · Carnegie Mellon University
@@ -742,7 +742,7 @@
 - **[Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114)**\
   *ICLR 2014* · Diederik P Kingma, Max Welling · University of Amsterdam
 - **[Policy Gradient Methods for Reinforcement Learning with Function Approximation](https://proceedings.neurips.cc/paper_files/paper/1999/hash/464d828b85b0bed98e80ade0a5c43b0f-Abstract.html)**\
-  *NeurIPS 1999* · Richard S. Sutton, David A. McAllester, Satinder Singh, et al. · AT&T Labs
+  *NeurIPS 1999* · Richard S. Sutton, David McAllester, Satinder Singh, et al. · AT&T Labs
 - **[Long Short-Term Memory](https://doi.org/10.1162/neco.1997.9.8.1735)**\
   *Neural Computation 1997* · Sepp Hochreiter, Jürgen Schmidhuber · Technical University of Munich
 - **[Learning representations by back-propagating errors](https://doi.org/10.1038/323533a0)**\

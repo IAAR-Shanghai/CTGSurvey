@@ -84,7 +84,7 @@
 ## 1999
 
 - **[Policy Gradient Methods for Reinforcement Learning with Function Approximation](https://proceedings.neurips.cc/paper_files/paper/1999/hash/464d828b85b0bed98e80ade0a5c43b0f-Abstract.html)**\
-  Richard S. Sutton, David A. McAllester, Satinder Singh, et al.\
+  Richard S. Sutton, David McAllester, Satinder Singh, et al.\
   *AT&T Labs · NeurIPS*
 
 ## 1997

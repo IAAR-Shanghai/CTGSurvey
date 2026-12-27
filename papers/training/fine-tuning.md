@@ -69,7 +69,7 @@
   Chufan Shi, Deng Cai, Yujiu Yang\
   *Tsinghua University · arXiv*
 
-- **[Word Embeddings Are Steers for Language Models](https://arxiv.org/abs/2305.12798v2)**\
+- **[Word Embeddings Are Steers for Language Models](https://aclanthology.org/2024.acl-long.864/)**\
   Chi Han, Jialiang Xu, Manling Li, et al.\
   *University of Illinois Urbana-Champaign · ACL*
 
@@ -79,7 +79,7 @@
   Chujie Zheng, Pei Ke, Zheng Zhang, et al.\
   *Tsinghua University · Findings of ACL*
 
-- **[Controlled text generation with natural language instructions](https://dl.acm.org/doi/10.5555/3618408.3620203)**\
+- **[Controlled text generation with natural language instructions](https://proceedings.mlr.press/v202/zhou23g.html)**\
   Wangchunshu Zhou, Yuchen Eleanor Jiang, Ethan Wilcox, et al.\
   *ETH Zürich · ICML*
 
@@ -118,7 +118,7 @@
   *Microsoft · arXiv*
 
 - **[Finetuned Language Models are Zero-Shot Learners](https://openreview.net/forum?id=gEZrGCozdqR)**\
-  Jason Wei, Maarten Bosma, Vincent Zhao, et al.\
+  Jason Wei, Maarten Bosma, Vincent Y. Zhao, et al.\
   *Google · ICLR*
 
 - **[MReD: A Meta-Review Dataset for Structure-Controllable Text Generation](https://aclanthology.org/2022.findings-acl.198/)**\
