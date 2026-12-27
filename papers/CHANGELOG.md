@@ -1,5 +1,9 @@
 # Literature Catalog Corrections
 
+## Constrained translation
+
+[PR #4](https://github.com/IAAR-Shanghai/CTGSurvey/pull/4) by [@passionate11](https://github.com/passionate11) contributed [Translate-and-Revise](https://aclanthology.org/2024.ccl-1.82/) to Prompt Engineering. The author order and affiliations follow the [paper](https://aclanthology.org/2024.ccl-1.82.pdf). The ACL Anthology BibTeX export uses the catalog key `huang_ccl24_TAR` and omits the abstract.
+
 ## Bilingual survey and reading catalog
 
 Aligned the catalog with the survey tables for PPLM, CHRT, latent code search, DCG, DisCup, TARA, LM-Steer, FAST, and DiffLM. The notes retain secondary mechanisms for hybrid methods. The [search record](searches/README.md) links the bibliography, source checks, and dated screening files.

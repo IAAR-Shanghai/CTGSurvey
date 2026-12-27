@@ -49,6 +49,10 @@
   Zhian Yang, Hao Jiang, Aobo Deng, et al.\
   *Wuhan University · Journal of Signal Processing Systems*
 
+- **[Translate-and-Revise: Boosting Large Language Models for Constrained Translation](https://aclanthology.org/2024.ccl-1.82/)**\
+  Pengcheng Huang, Yongyu Mu, Yuzhang Wu, et al.\
+  *Northeastern University; NiuTrans Research; JP Morgan · CCL*
+
 - **[TrustAgent: Towards Safe and Trustworthy LLM-based Agents through Agent Constitution](https://arxiv.org/abs/2402.01586)**\
   Wenyue Hua, Xianjun Yang, Mingyu Jin, et al.\
   *University of California, Santa Barbara · arXiv*
