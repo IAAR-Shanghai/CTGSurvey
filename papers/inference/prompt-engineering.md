@@ -41,6 +41,10 @@
   Rohan Deepak Ajwani, Zining Zhu, Jonathan Rose, et al.\
   *University of Toronto · AAAI Workshop*
 
+- **[TARA: Token-level Attribute Relation Adaptation for Multi-Attribute Controllable Text Generation](https://aclanthology.org/2024.findings-emnlp.734/)**\
+  Yilin Cao, Jiahao Zhao, Ruike Zhang, et al.\
+  *Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences · Findings of EMNLP*
+
 - **[Topic-Oriented Controlled Text Generation for Social Networks](https://link.springer.com/article/10.1007/s11265-023-01907-2)**\
   Zhian Yang, Hao Jiang, Aobo Deng, et al.\
   *Wuhan University · Journal of Signal Processing Systems*
@@ -67,15 +71,15 @@
   Jingyu Zhang, James Glass, Tianxing He\
   *Johns Hopkins University; Massachusetts Institute of Technology; University of Washington · SEM*
 
+- **[Seen to Unseen: Exploring Compositional Generalization of Multi-Attribute Controllable Dialogue Generation](https://aclanthology.org/2023.acl-long.793/)**\
+  Weihao Zeng, Lulu Zhao, Keqing He, et al.\
+  *Beijing University of Posts and Telecommunications · ACL*
+
 - **[Tailor: A Soft-Prompt-Based Approach to Attribute-Based Controlled Text Generation](https://aclanthology.org/2023.acl-long.25/)**\
   Kexin Yang, Dayiheng Liu, Wenqiang Lei, et al.\
   *Alibaba · ACL*
 
 ## 2022
-
-- **[A Distributional Lens for Multi-Aspect Controllable Text Generation](https://aclanthology.org/2022.emnlp-main.67/)**\
-  Yuxuan Gu, Xiaocheng Feng, Sicheng Ma, et al.\
-  *Harbin Institute of Technology · EMNLP (Oral)*
 
 - **[Controllable Natural Language Generation with Contrastive Prefixes](https://aclanthology.org/2022.findings-acl.229/)**\
   Jing Qian, Li Dong, Yelong Shen, et al.\
@@ -84,6 +88,10 @@
 - **[Controlled Text Generation using T5 based Encoder-Decoder Soft Prompt Tuning and Analysis of the Utility of Generated Text in AI](https://arxiv.org/abs/2212.02924)**\
   Damith Chamalke Senadeera, Julia Ive\
   *Queen Mary University of London · arXiv*
+
+- **[DisCup: Discriminator Cooperative Unlikelihood Prompt-tuning for Controllable Text Generation](https://aclanthology.org/2022.emnlp-main.223/)**\
+  Hanqing Zhang, Dawei Song\
+  *Beijing Institute of Technology · EMNLP*
 
 - **[P-Tuning v2: Prompt Tuning Can Be Comparable to Fine-tuning Across Scales and Tasks](https://aclanthology.org/2022.acl-short.8/)**\
   Xiao Liu, Kaixuan Ji, Yicheng Fu, et al.\

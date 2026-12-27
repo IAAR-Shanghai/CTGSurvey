@@ -1,0 +1,50 @@
+\section{训练阶段方法}
+\label{sec:train_methods}
+表~\ref{tab:training_methods}比较了三类训练阶段方法的机制、学习信号和代表性研究。
+\input{chinese/tables/training}
+
+\subsection{重训练与模型重构}
+沿用 Zhang 等人~\cite{zhang_ACMCS23_CTGSurvey}的分类，这里讨论两种做法。一种是训练模型识别一组控制条件。例如，CTRL~\cite{keskar_arxiv19_Ctrl}在训练时学习控制码与领域、风格等属性的对应关系。使用时只要更换控制码，就能让同一模型按训练时见过的另一种风格写作，或生成其他领域的文本。另一种是重新设计生成流程。例如，规划器可以根据每篇文章的关键词安排它们出现的位置。训练好的规划器可以复用，但每次收到新请求时都需要重新规划。
+
+\subsubsection{属性控制}
+不同架构向生成器提供属性信息的方式各不相同。CoCon~\cite{chan_iclr21_CoCon}用另一段文本引导模型的隐藏状态。Non-Residual Prompting~\cite{carlsson_acl22_NRP}允许解码器在生成途中通过注意力机制读取新的提示。AlSeCond~\cite{zhu_2023_AlSeCond}用辅助分类器标注训练文本对不同方面表达的情感。Director~\cite{arora_aacl22_Director}联合训练语言建模头和分类头，生成时每一步都结合两者的预测。
+
+RegDiff~\cite{zhou_arxiv25_RegDiff}用属性信号监督潜扩散模型的训练，采样时无须另设分类器。这类模型的控制效果会受到训练数据中属性关联的影响。例如，若正面样本多涉及科学，负面样本多涉及经济，生成正面经济新闻时便可能偏离主题或情感要求（图~\ref{fig:spurious_correlation}）。Chai 等人~\cite{chai_arxiv22_fast}研究了两种应对方法，一种按倾向得分重采样，另一种使用筛选后的反事实样例进行反馈感知自训练（FAST）。两者都旨在减少模型把主题当作情感线索的倾向~\cite{zhiting_nips21_SCM,wang_2024_CausalCTG}。
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.72\textwidth]{figures/spurious_correlation.pdf}
+\caption{控制属性之间的虚假关联。}\Description{左图中，积极情感常与科学话题同时出现，消极情感常与经济话题同时出现。右图展示话题与情感的关联减弱后各类别的重叠情况。}
+\label{fig:spurious_correlation}
+\end{figure}
+
+\subsubsection{内容控制}
+指定一组必含词后，词语的顺序、位置和上下文仍有待确定。POINTER~\cite{zhang_emnlp20_POINTER}把这些词作为锚点，在其间插入文本。CBART~\cite{he_emnlp21_CBART}预测编辑操作，并行填充掩码位置。PAIR~\cite{hua_emnlp20_PAIR}先将关键短语分配到句子位置，再由 BART 生成并修改文本。不同设计允许系统在不同环节检查要求。固定锚点可以直接检查词汇覆盖情况，显式规划还可以检查预期顺序，但仍需核实最终文本是否遵循计划。PAIR 也说明，重构生成流程可以复用预训练模型。
+
+\subsection{微调}
+微调是用目标任务的样例继续训练预训练模型~\cite{dodge_arxiv20_finetuning}。全量微调更新基础模型的全部权重。参数高效微调只更新部分权重，或加入适配器等可训练组件~\cite{houlsby_plmr19_adapter}。更新哪些参数和采用哪种监督信号可以分别选择。例如，同一组指令数据既可以用来训练适配器，也可以用来微调整个模型。反过来，适配器既可以从示范中学习，也可以从成对的正反样例中学习。
+
+\subsubsection{可训练的控制模块}
+冻结基础模型后，可以在不同位置加入控制模块。Auxiliary Tuning~\cite{zeldes_arxiv20_AuxiliaryTuning}将辅助模型的下一词元 logits 与基础模型的 logits 相加。RMT~\cite{zhang_acl24_RMT}提供交叉注意力残差，PsPLUG~\cite{song_emnlp26_PsPLUG}在考虑指定风格后学习用户特有的残差。LM-Steer~\cite{han_acl24_LM-Steer}学习输出词嵌入的线性变换。模块的位置会影响部署成本。独立的预测器需要逐步运行，固定的线性变换则可以在生成前作用于输出矩阵。
+
+属性标签既可以表示类别，也可以表示程度。ADLM~\cite{kwak_acl23_ADML}学习一个投影，将有毒文本和无毒文本的表示分开。LiFi~\cite{shi_arxiv24_LiFi}用分类器为训练样例分配连续控制码，再将控制码传给适配器。这些控制码能反映属性强弱的差异，分类器的预测误差也会随之进入训练数据。
+
+\subsubsection{训练数据与学习目标}
+FLAN~\cite{wei_iclr22_FLAN}将多个任务写成指令，用来训练同一个模型。InstructCTG~\cite{zhou_icml23_InstructCTG}把输出约束写入指令，REI~\cite{zheng_aacl23_REI}采用受正则表达式启发的模式。LIMA~\cite{zhou_neurips23_LIMA}从精选示范中学习回答方式。为精确控制长度，DcLM~\cite{chen_acl26_DcLM}在训练时引入长度标记，生成时使用计数器。模型通过训练学习如何解读标记，计数器则提供当前请求剩余的长度预算。
+
+对比样例可以说明哪些输出需要避免。Click~\cite{zheng_acl23_Click}对比序列似然，CP~\cite{klein_arxiv24_CP}使用对比困惑度目标。标注不足时，DuNST~\cite{feng_acl23_DuNST}通过带噪自训练结合生成与分类。CoDa~\cite{evuru_arxiv24_CoDa}把约束转化为用于数据增强的指令。CTGGAN~\cite{yang_2024_CTGGAN}通过对抗训练，让判别器学习各项约束的权重，并指导带有 logits 偏置的生成器。
+
+对话系统可能在训练中见过某个主题，也见过某种语气，却从未见过二者同时出现。LingGen~\cite{elgaar_eacl26_LingGen}在训练时遮蔽部分语言特征，让模型接触不同的条件组合。CLMI~\cite{kangaslahti_arxiv24_CLMI}先针对各个属性分别微调模型，再对模型权重进行插值。LingConv~\cite{elgaar_emnlp25_LingConv}则在推理时进一步修订文本。几种方法所需的资源各有不同。CLMI 需要保留各个属性对应的权重，推理时修订文本则会增加每次请求的计算量。
+
+\subsection{强化学习与偏好优化}
+\label{subsec:rl}
+强化学习（RL）利用奖励优化生成策略~\cite{ranzato_arxiv16_rlrnn,yu_aaai17_SeqGAN,sutton_nips99_rm}。给定策略 \(\pi_\Theta\)、生成文本 \(X\) 和奖励 \(R\)，一个基本目标是 \(J(\Theta)=\mathbb{E}_{X\sim\pi_\Theta}[R(X)]\)。奖励可以评估整段输出，例如摘要的长度是否达标。奖励如何设计，会影响模型保留哪些信息。若只奖励长度，删掉关键事实后达到目标长度的摘要与准确且等长的摘要得到的奖励相同。偏好对提供了另一种监督信号，既可用于拟合强化学习的奖励模型，也可直接用于优化生成器。
+
+\subsubsection{自动反馈}
+规则和分类器可以在序列的不同位置提供奖励。DRL~\cite{upadhyay_arxiv22_DRL}为风格迁移提供稠密奖励，TOLE~\cite{li_arxiv24_TOLE}从分类器中提取词元级奖励。词元级奖励可以指出分数在何处发生变化，序列级奖励则评价整体结果。GDC~\cite{khalifa_iclr21_GDC}从分布出发，在指定约束下最小化相对于预训练分布的 KL 散度，得到基于能量的目标分布，再训练策略去逼近它。
+
+奖励可以用来训练生成器，也可以用来训练决定如何生成的其他模块。在 LengthPrompt~\cite{jie_acl24_LengthPrompt}中，提示提取器从指令中读出目标长度和限制类型。系统按规则比较实际长度和要求，据此计算奖励，用于微调生成器。AnchorDLM~\cite{qu_arxiv26_AnchorDLM}则利用冻结的扩散生成器提供的反馈，学习选择文本片段及其放置位置。在风格迁移中，STEER~\cite{hallinan_emnlp23_STEER}把专家解码生成的样例与细粒度奖励结合起来。De Langis 等人~\cite{delangis_arxiv24_MSC}在优化策略时动态调整各项风格奖励的权重。
+
+\subsubsection{从偏好中学习}
+摘要任务中的人类反馈强化学习（RLHF）~\cite{stiennon_neurips20_RLHF}利用人类比较结果拟合奖励模型。InstructGPT~\cite{ouyang_neurips22_InstructGPT}结合了示范和排序。Safe RLHF~\cite{dai_iclr24_SafeRLHF}分别学习有用性与安全性目标，利用拉格朗日乘子平衡奖励和成本。直接偏好优化（DPO）~\cite{rafailov_neurips23_DPO}利用偏好对直接拟合策略，省去了独立的奖励模型和在线强化学习循环。TDPO~\cite{zeng_arxiv24_TDPO}进一步在词元层面控制前向 KL 散度。
+
+判断两条回复哪一条更好，取决于控制目标。UltraGen~\cite{yun_arxiv25_UltraGen}将属性重构与全局偏好优化结合起来。VA-DPO~\cite{kim_arxiv26_VA-DPO}预测候选文本的情感效价和唤醒度，再按预测值与目标值的距离排序。自动排序能减少人工标注工作，但两段文本与情感目标的距离相同，切题程度仍可能相差很大。在个性化回复任务中，Poole 和 Jahanbakhsh~\cite{poole_emnlp26_ValueProfiles}从用户的价值观中选出与当前问题相关的部分，比较提示、激活引导和 DPO 的效果。

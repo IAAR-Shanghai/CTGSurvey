@@ -1,0 +1,13 @@
+\usepackage{tabularray}
+\UseTblrLibrary{booktabs}
+\NewTblrEnviron{surveytblr}
+\SetTblrInner[surveytblr]{
+  width=\linewidth,
+  colsep=3pt,
+  rowsep=0.7pt,
+  cells={halign=l,valign=m,font=\footnotesize},
+  row{1}={font=\footnotesize\bfseries},
+}
+\NewTableCommand\grouprule{\hline[0.5pt]}
+\NewTableCommand\subrule[1]{\cline[wd=0.3pt,fg=black!25]{#1}}
+\newcommand{\SurveyTableCaption}{\captionsetup{labelfont={color=black},textfont={color=black}}}

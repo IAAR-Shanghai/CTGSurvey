@@ -1,0 +1,42 @@
+\begin{table}[tbp]
+\centering
+\SurveyTableCaption
+\caption{Benchmarks for Controllable Text Generation}
+\label{tab:ctg_benchmarks}
+\begin{surveytblr}{colspec={Q[wd=72pt,l,m] Q[wd=18pt,c,m] Q[wd=33pt,c,m] Q[wd=40pt,l,m] X[l] Q[wd=54pt,l,m]},colsep=2.5pt}
+\toprule
+Benchmark & Year & Target & Setting & Control conditions & Evaluation \\
+\midrule
+\SetCell[c=6]{l} \textit{General Constraints} & & & & & \\
+\subrule{1-6}
+\mbox{IFEval~\cite{zhou_arxiv23_IFEval}} & 2023 & Content & Single-turn & Length, keywords, output format & Rules \\
+\mbox{COLLIE~\cite{yao_iclr24_COLLIE}} & 2024 & Content & Single-turn & Lexical constraints, hierarchies & Rules \\
+\mbox{CoDI-Eval~\cite{chen_AAAI24_CoDIEval}} & 2024 & Both & Single-turn & Length, keywords, topic, sentiment, toxicity & Rules; classifiers \\
+\mbox{ConGenBench~\cite{ashok_arxiv24_ConGenBench}} & 2024 & Both & Single-turn & Style, structure & Rules; human \\
+\mbox{FOFO~\cite{xia_acl24_fofo}} & 2024 & Content & Single-turn & Domain-specific output formats & LLM \\
+\mbox{FollowBench~\cite{jiang_acl24_FollowBench}} & 2024 & Both & Single-turn & Content, situation, style, format, examples & LLM \\
+\mbox{InFoBench~\cite{qin_acl24_InFoBench}} & 2024 & Both & Single-turn & Decomposed requirements & LLM \\
+\mbox{IFBench~\cite{pyatkin_neurips25_IFBench}} & 2025 & Content & Single-turn & Counts, format, words, characters & Rules \\
+\mbox{SteerEval~\cite{xu_acl26_SteerEval}} & 2026 & Both & Single-turn & Behavioral targets, required wording & LLM \\
+\grouprule
+\SetCell[c=6]{l} \textit{Constraint Composition} & & & & & \\
+\subrule{1-6}
+\mbox{CompMCTG~\cite{zhong_acl24_MCTG}} & 2024 & Attribute & Single-turn & Unseen attribute combinations & Classifiers \\
+\mbox{ComplexBench~\cite{wen_neurips24_ComplexBench}} & 2024 & Both & Single-turn & Constraint dependencies & Rules; LLM \\
+\mbox{CFBench~\cite{zhang_acl25_CFBench}} & 2025 & Both & Single-turn & Multiple requirements, priorities & LLM \\
+\mbox{ULTRABENCH~\cite{yun_emnlp25_ULTRABENCH}} & 2025 & Both & Single-turn & Dense style, explicit constraints & Rules; LLM \\
+\mbox{MOSAIC~\cite{purpura_eacl26_MOSAIC}} & 2026 & Both & Single-turn & Format, lexical, semantic, business rules & Rules; LLM \\
+\mbox{MulDimIF~\cite{ye_acl26_MulDimIF}} & 2026 & Content & Single-turn & Content, format, language, length & Rules \\
+\grouprule
+\SetCell[c=6]{l} \textit{Conversational, Multilingual, Document Tasks} & & & & & \\
+\subrule{1-6}
+\mbox{Multi-IF~\cite{he_arxiv24_Multi-IF}} & 2024 & Content & Multi-turn & Multi-turn constraints across languages & Rules \\
+\mbox{MultiChallenge~\cite{deshpande_acl25_MultiChallenge}} & 2025 & Both & Multi-turn & Instruction retention across turns & LLM \\
+\mbox{Meeseeks~\cite{wang_acl26_Meeseeks}} & 2026 & Both & Feedback & Constraint satisfaction after feedback & Rules; LLM \\
+\mbox{Meeseeks-Multi~\cite{wang_emnlp26_MeeseeksMultilingual}} & 2026 & Both & Feedback & General / regional language rules & Rules; LLM \\
+\mbox{IFMTBench~\cite{sun_emnlp26_IFMTBench}} & 2026 & Both & Single-turn & Translation: terms, format, register & Rules; LLM \\
+\mbox{Lift-Bench~\cite{goldstein_arxiv26_LIFT}} & 2026 & Both & Single-turn & Section-scoped document constraints & Rules; LLM \\
+\bottomrule
+\end{surveytblr}
+\par\smallskip{\footnotesize Targets follow Section~\ref{sec:ctg_tasks}. Both denotes content and attribute control. Feedback denotes iterative correction. The last column gives the main adherence checks.\par}
+\end{table}

@@ -1,0 +1,63 @@
+\usepackage{tcolorbox}
+\definecolor{exampleinput}{HTML}{34465A}
+\definecolor{exampleweak}{HTML}{963F26}
+\definecolor{examplestrong}{HTML}{12665B}
+\definecolor{examplenote}{HTML}{626262}
+\colorlet{exampleframe}{black!25}
+
+\tcbuselibrary{skins}
+\colorlet{exampleaccent}{exampleinput!80}
+\tcbset{ctgcompact/.style={enhanced,sharp corners,boxrule=0pt,
+  colframe=black!3,colback=black!3,colbacktitle=black!3,
+  borderline west={2pt}{0pt}{exampleaccent},
+  fonttitle=\footnotesize\bfseries,
+  left=7pt,right=6pt,top=1pt,bottom=3pt,
+  toptitle=3pt,bottomtitle=0pt,
+  before skip=6pt,after skip=6pt,
+}}
+\newtcolorbox{ctgexample}[2][]{title={#2},
+  colback=black!2,
+  colframe=exampleframe,
+  colbacktitle=black!6,
+  coltitle=black,
+  fonttitle=\small\bfseries,
+  fontupper=\small,
+  fontlower=\small,
+  boxrule=0.4pt,
+  arc=1.5pt,
+  left=7pt,right=7pt,top=5pt,bottom=5pt,
+  toptitle=4pt,bottomtitle=4pt,
+  before skip=8pt,after skip=8pt,
+  before upper={\color{black}},
+  before lower={\color{black}},
+  #1,
+}
+\newcommand{\ExampleRow}[5][exampleinput]{\par\noindent\hangindent=46pt\hangafter=1
+  \makebox[46pt][l]{\color{#1}\textbf{#2}}{\color{#1}#3}\ifx\relax#5\relax\else
+    \unskip\nobreak\hfil\penalty50\hskip1.5em\hbox{}\nobreak\hfil
+    {\color{#1}#4}\,{\footnotesize\color{examplenote}\textit{#5}}{\parfillskip=0pt\finalhyphendemerits=0\par}\fi
+  \par
+}
+
+\setcounter{topnumber}{1}
+\setcounter{bottomnumber}{1}
+\setcounter{totalnumber}{1}
+\setcounter{dbltopnumber}{1}
+\renewcommand{\topfraction}{0.82}
+\renewcommand{\bottomfraction}{0.65}
+\renewcommand{\textfraction}{0.15}
+\renewcommand{\floatpagefraction}{0.80}
+\renewcommand{\dbltopfraction}{0.82}
+\renewcommand{\dblfloatpagefraction}{0.80}
+\setlength{\textfloatsep}{11pt plus 2pt minus 2pt}
+\setlength{\floatsep}{11pt plus 2pt minus 2pt}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+\raggedbottom
+\makeatletter
+\setlength{\@fpsep}{\textheight}
+\setlength{\@dblfpsep}{\textheight}
+\setlength{\@fptop}{0pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\setlength{\@dblfptop}{0pt}
+\setlength{\@dblfpbot}{0pt plus 1fil}
+\makeatother

@@ -54,15 +54,13 @@ CSV 使用 UTF-8 编码。包含逗号的字段需要双引号包裹；用电子
 
 内容控制与属性控制可作为任务标签；约束的严格程度另行说明，避免将其与 hard/soft 的不同用法混为一谈。任务标签应有论文内容依据。
 
-扩散语言模型使用 `diffusion` 标签，按控制信号的实际介入机制归入上述六类；与原送审稿的具体对应关系见 [FRAMEWORK.md](FRAMEWORK.md)。不要因为使用了扩散架构，就将一篇论文直接归为重新训练；也不要将一般扩散预训练或推理提分自动视为可控生成研究。
+扩散语言模型使用 `diffusion` 标签，按控制信号的实际介入机制归入上述六类；与综述的具体对应关系见 [FRAMEWORK.md](FRAMEWORK.md)。不要因为使用了扩散架构，就将一篇论文直接归为重新训练；也不要将一般扩散预训练或推理提分自动视为可控生成研究。
 
 ## 与正文和后续文献检索的关系
 
-文献目录和 `latex/bib/`、[references.bib](references.bib) 通过 `bibtex_key` 对应。2026-11-04 的新增文献已同步到用户工作稿的 `CTG_Survey__CSUR_/bib/` 八个分类文件；这里的 `bibtex_key` 同时更新为工作稿使用的键。该工作稿目录位于当前仓库之外。
+文献目录通过 `bibtex_key` 对应正文引用键。新增键沿用 `首作者姓_渠道缩写+两位年份_方法或主题名`，例如 `lee_acl25_EdiText`。已有引用键保持稳定，版本更新时通过[映射表](sources/bibtex-2026-11-04/key-map.csv)追溯来源。
 
-新增 key 沿用 `首作者姓_渠道缩写+两位年份_方法或主题名`，如 `lee_acl25_EdiText`；已有工作稿 key 保留不变。`references.bib` 已替换为官方、DBLP 或 Crossref 导出的条目，保存当前仓库 `latex/bib/` 尚无的引用键。导出来源和旧新键对应见 [BibTeX 同步记录](sources/bibtex-2026-11-04/README.md)。
-
-不同版本的文献库可能为同一论文使用不同 key，例如 FOFO 的旧预印本 key 与当前工作稿 key。跨库合并时依据 key 对照表逐篇替换对应版本；更新稿直接使用工作稿中已整理好的八个分类文件。
+[排版书目](../latex/bib/)供两个语言版本共同使用。[完整书目](searches/references.bib)提供正文全部引文的完整作者名单。[目录增补书目](references.bib)保留检索时的导出记录。这三处有重复的引用键，编译时只加载排版书目。
 
 BibTeX 的 `year` 保留导出原值，新 key 中的年份与之对应。阅读目录仅有预印本时仍记录首发年份，因此部分 arXiv 修订版存在年份差异；两种年份均在来源记录中保留。
 
@@ -74,3 +72,9 @@ BibTeX 的 `year` 保留导出原值，新 key 中的年份与之对应。阅读
 
 - [原 README 文献清单](sources/readme-paper-list-original.md)
 - [原语雀文献表](https://www.yuque.com/matong-an7ob/qf04ed/yzs6n19swv6pipri)
+
+## 基准和综述补录
+
+补入 COLLIE、InFoBench、CFBench、Multi-IF。四条均采用官方导出，引用键与正文一致。原始导出与出处见 [复核补充记录](sources/bibtex-2026-11-04-followup/README.txt)，纳入依据见 [补充筛选记录](searches/2026-11-04-followup/protocol.txt)。
+
+文本风格迁移综述的补录记录见[相关综述导出清单](sources/bibtex-2026-11-06-surveys/manifest.csv)。各阶段的检索与核对资料见[检索记录总表](searches/README.md)。

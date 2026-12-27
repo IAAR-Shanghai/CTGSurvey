@@ -1,2 +1,5 @@
 # Preserve the archived README's Markdown hard line breaks.
 papers/sources/readme-paper-list-original.md whitespace=-blank-at-eol
+*.pdf binary
+*.png binary
+papers/sources/**/*.bib -text whitespace=-blank-at-eol,-blank-at-eof

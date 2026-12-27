@@ -119,6 +119,10 @@
   Yuxuan Gu, Xiaocheng Feng, Sicheng Ma, et al.\
   *Harbin Institute of Technology · ACL*
 
+- **[Controlled Text Generation with Hidden Representation Transformations](https://aclanthology.org/2023.findings-acl.602/)**\
+  Vaibhav Kumar, Hana Koorehdavoudi, Masud Moshtaghi, et al.\
+  *University of California, Los Angeles · Findings of ACL*
+
 - **[In-context Vectors: Making In Context Learning More Effective and Controllable Through Latent Space Steering](https://arxiv.org/abs/2311.06668)**\
   Sheng Liu, Haotian Ye, Lei Xing, et al.\
   *Stanford University · arXiv*
@@ -141,6 +145,10 @@
 
 ## 2022
 
+- **[A Distributional Lens for Multi-Aspect Controllable Text Generation](https://aclanthology.org/2022.emnlp-main.67/)**\
+  Yuxuan Gu, Xiaocheng Feng, Sicheng Ma, et al.\
+  *Harbin Institute of Technology · EMNLP (Oral)*
+
 - **[Diffusion-LM Improves Controllable Text Generation](https://papers.nips.cc/paper_files/paper/2022/hash/1be5bc25d50895ee656b8c2d9eb89d6a-Abstract-Conference.html)**\
   Xiang Lisa Li, John Thickstun, Ishaan Gulrajani, et al.\
   *Stanford University · NeurIPS*
@@ -154,3 +162,9 @@
 - **[Deep Extrapolation for Attribute-Enhanced Generation](https://openreview.net/forum?id=NCDMYD2y5kK)**\
   Alvin Chan, Ali Madani, Ben Krause, et al.\
   *Salesforce Research · NeurIPS*
+
+## 2020
+
+- **[Plug and Play Language Models: A Simple Approach to Controlled Text Generation](https://openreview.net/forum?id=H1edEyBKDS)**\
+  Sumanth Dathathri, Andrea Madotto, Janice Lan, et al.\
+  *California Institute of Technology · ICLR*

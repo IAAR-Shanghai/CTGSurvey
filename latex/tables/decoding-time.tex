@@ -1,25 +1,41 @@
-\begin{table}[htbp]
+\begin{table}[tbp]
 \centering
-\caption{Summary of Decoding-time Intervention Research Directions}
+\SurveyTableCaption
+\caption{Decoding-Time Control Signals and Representative Methods}
 \label{tab:decoding-time}
-\renewcommand{\arraystretch}{1.6}
-\footnotesize
-\begin{tabular}{m{0.2\textwidth}m{0.27\textwidth}m{0.43\textwidth}} 
-\hline
-\textbf{Category} & \textbf{Research Direction} & \textbf{Method} \\ \hline
-\multirow{5.5}{*}{\centering \makecell{\textbf{Classifier Guidance}}} 
-& Scoring Function Innovation & PPLM\cite{dathathri_iclr20_PPLM} (2020), FUDGE\cite{yang_acl21_fudge} (2021), CriticControl\cite{kim_acl23-CriticControl} (2023), RAD\cite{deng_acl23_rad} (2023), MIL-Decoding\cite{zhang_acl23_MIL-Decoding} (2023), SF-GEN\cite{cao_arxiv23_SF-GEN} (2023) \\ \cline{2-3} 
-& Intervention Method Innovation & BEAMR\cite{landsman_acl22_beamr} (2022), NEUROLOGIC\cite{lu_acl21_neurologic} (2021), NEUROLOGIC AFesque\cite{lu_acl22-neurologic-AFesque} (2022), CD\cite{mudgal_nips23_Controlled-Decoding} (2023), DATG\cite{liang_arxiv24_DATG} (2024) \\ \cline{2-3} 
-& Special Issue Resolution & CAT-PAW\cite{gu_acl22-CAT-PAW} (2022), Gemini Discriminator\cite{liu_arxiv22_Gemini} (2022), NADO\cite{meng_NIPS22_NADO} (2022), DECIDER\cite{xu_arxiv24_DECIDER} (2024), ILC\cite{zheng_acl23_ILC} (2023) \\ \hline
-\multirow{1}{*}{\centering \makecell{\textbf{CC-LM Guidance}}} & CC-LM Guidance & GeDi\cite{krause_emnlp21_gedi} (2021), DExperts\cite{liu_acl21_DExperts} (2021), MARCO\cite{hallinan_acl23_MARCO} (2023), Air-Decoding\cite{zhong_acl23_Air-Decoding} (2023), Arithmetic\cite{dekoninck_iclr24_Arithmetic} (2024) \\ \hline
-\multirow{2.5}{*}{\centering \makecell{\textbf{Model Self-Feedback}}} 
-& Inverse Prompting & Inverse Prompting\cite{zou_KDD21_Inverse-Prompting} (2021), Self-Diagnosis and Self-Debiasing (SD)\cite{schick_tacl21_SD} (2021) \\ \cline{2-3} 
-& Contrastive Decoding & PREADD\cite{pei_acl23_PREADD} (2023), COGNACGEN\cite{chen_arxiv22_COGNACGEN} (2022), ROSE\cite{zhong_arxiv24_ROSE} (2024) \\ \hline
-\multirow{3}{*}{\centering \makecell{\textbf{Energy-Based Model}}} 
-& Gradient Sampling & MUCOCO\cite{kumar_nips21_MUCOCO} (2021), MUCOLA\cite{kumar_emnlp22_MUCOLA} (2022), COLD\cite{qin_NEURIPS22_COLD} (2022), COLD-Attack\cite{guo_arxiv24_ColdAttack} (2024), BOLT\cite{liu_acl23_bolt} (2023) \\ \cline{2-3} 
-& Acceptance-Rejection Sampling & Mix\&Match\cite{mireshghallah_acl22_mixandmatch} (2022), BlockMH\cite{forristal_conll23_BlockMH} (2023), ScoPE\cite{yu_acl24_ScoPE} (2024) \\ \hline
-\multirow{3}{*}{\centering \makecell{\textbf{External Knowledge}}} 
-& Semantic Guidance & LM-Steer \cite{han_acl24_LM-Steer} (2024), K2T\cite{pascual_emnlp21_K2T} (2021) \\ \cline{2-3} 
-& Knowledge Retrieval & kNN-LM\cite{Khandelwal_iclr20_kNN-LM} (2020), kNN-SCG\cite{trotta_gem22_kNN-SCG} (2022), kNN-CTG\cite{nawezi_tllm23_kNN-CTG} (2023), MEGATRON-CNTRL\cite{xu_emnlp20_MEGATRON-CNTRL} (2020),  GRACE\cite{wen_acl23_GRACE} (2023), Goodtriever\cite{pozzobon_emnlp23_goodtriever} (2023) \\ \hline
-\end{tabular}
+\begin{surveytblr}{colspec={Q[wd=52pt,l] Q[wd=69pt,l] X[l]}}
+\toprule
+Control signal & Mechanism & Representative Studies (Year) \\
+\midrule
+\SetCell[r=5]{l,m} Learned scores & Attribute scores & \mbox{FUDGE~\cite{yang_acl21_fudge} (2021)}, \mbox{CAIF~\cite{sitdikov_arxiv22_CAIF} (2022)}, \newline \mbox{DASC~\cite{zhang_emnlp23_DASC} (2023)}, \mbox{MIL-Decoding~\cite{zhang_acl23_MIL-Decoding} (2023)} \\
+\subrule{2-3}
+ & Value and reward & \mbox{CriticControl~\cite{kim_acl23-CriticControl} (2023)}, \mbox{RAD~\cite{deng_acl23_rad} (2023)}, \mbox{SF-GEN~\cite{cao_arxiv23_SF-GEN} (2024)}, \newline \mbox{CD~\cite{mudgal_nips23_Controlled-Decoding} (2024)}, \mbox{ScoPE~\cite{yu_acl24_ScoPE} (2024)} \\
+\subrule{2-3}
+ & Adaptive weighting & \mbox{BeamR~\cite{landsman_acl22_beamr} (2022)}, \mbox{CAT-PAW~\cite{gu_acl22-CAT-PAW} (2022)}, \mbox{ECO~\cite{shin_emnlp25_ECO} (2025)} \\
+\subrule{2-3}
+ & Predictor design & \mbox{Gemini~\cite{liu_arxiv22_Gemini} (2022)}, \mbox{NADO~\cite{meng_NIPS22_NADO} (2022)}, \mbox{ILC~\cite{zheng_acl23_ILC} (2023)} \\
+\subrule{2-3}
+ & Diffusion guidance & \mbox{SSD-LM~\cite{han_acl23_SSD-LM} (2023)}, \mbox{CtrlDiff~\cite{huang_arxiv25_CtrlDiff} (2025)} \\
+\grouprule
+\SetCell[r=4]{l,m} Formal constraints & Lexical and logical & \mbox{GBS~\cite{hokamp_acl17_GBS} (2017)}, \mbox{DBA~\cite{post_naacl18_DBA} (2018)}, \mbox{NeuroLogic~\cite{lu_acl21_neurologic} (2021)}, \newline \mbox{NeuroLogic A*esque~\cite{lu_acl22-neurologic-AFesque} (2022)}, \mbox{DECIDER~\cite{xu_arxiv24_DECIDER} (2025)} \\
+\subrule{2-3}
+ & Grammar engines & \mbox{GCD~\cite{geng_emnlp23_GrammarDecoding} (2023)}, \mbox{DOMINO~\cite{beurer-kellner_icml24_DOMINO} (2024)}, \mbox{SynCode~\cite{ugare_tmlr25_SynCode} (2025)}, \newline \mbox{XGrammar~\cite{dong_mlsys25_XGrammar} (2025)}, \mbox{XGrammar-2~\cite{li_cais26_XGrammar2} (2026)}, \newline \mbox{Gram2Token~\cite{hua_icml26_Gram2Token} (2026)}, \mbox{CFGZIP~\cite{sullivan_emnlp26_CFGZIP} (2026)} \\
+\subrule{2-3}
+ & Sampling and drafting & \mbox{GAD~\cite{park_neurips24_GAD} (2024)}, \mbox{DCCD~\cite{reddy_icml26_DCCD} (2026)} \\
+\subrule{2-3}
+ & Parallel constraints & \mbox{Diffusion CFG~\cite{mundler_iclr26_DiffusionCFG} (2026)}, \mbox{Diffusion Automata~\cite{dang_arxiv26_DiffusionAutomata} (2026)} \\
+\grouprule
+Model scores & Class and expert scores & \mbox{GeDi~\cite{krause_emnlp21_gedi} (2021)}, \mbox{DExperts~\cite{liu_acl21_DExperts} (2021)}, \mbox{MaRCo~\cite{hallinan_acl23_MARCO} (2023)}, \newline \mbox{Air-Decoding~\cite{zhong_acl23_Air-Decoding} (2023)}, \mbox{Model Arithmetic~\cite{dekoninck_iclr24_Arithmetic} (2024)} \\
+\grouprule
+Self-feedback & Self-scoring & \mbox{Inverse Prompting~\cite{zou_KDD21_Inverse-Prompting} (2021)}, \mbox{SD~\cite{schick_tacl21_SD} (2021)}, \mbox{CognacGen~\cite{chen_arxiv22_COGNACGEN} (2022)}, \newline \mbox{PreAdd~\cite{pei_acl23_PREADD} (2023)}, \mbox{FPT~\cite{ma_acl23_FPT} (2023)}, \mbox{ROSE~\cite{zhong_arxiv24_ROSE} (2024)} \\
+\grouprule
+\SetCell[r=2]{l,m} Energy-based guidance & Gradient search & \mbox{MUCOCO~\cite{kumar_nips21_MUCOCO} (2021)}, \mbox{MUCOLA~\cite{kumar_emnlp22_MUCOLA} (2022)}, \mbox{COLD~\cite{qin_NEURIPS22_COLD} (2022)}, \mbox{COLD-Attack~\cite{guo_arxiv24_ColdAttack} (2024)}, \mbox{BOLT~\cite{liu_acl23_bolt} (2023)} \\
+\subrule{2-3}
+ & Discrete sampling & \mbox{Mix\&Match~\cite{mireshghallah_acl22_mixandmatch} (2022)}, \mbox{BlockMH~\cite{forristal_conll23_BlockMH} (2023)} \\
+\grouprule
+\SetCell[r=2]{l,m} Keywords and retrieval & Keywords & \mbox{K2T~\cite{pascual_emnlp21_K2T} (2021)}, \mbox{DATG~\cite{liang_arxiv24_DATG} (2024)} \\
+\subrule{2-3}
+ & Knowledge retrieval & \mbox{kNN-LM~\cite{Khandelwal_iclr20_kNN-LM} (2020)}, \mbox{MEGATRON-CNTRL~\cite{xu_emnlp20_MEGATRON-CNTRL} (2020)}, \newline \mbox{kNN-SCG~\cite{trotta_gem22_kNN-SCG} (2022)}, \mbox{kNN-CTG~\cite{nawezi_tllm23_kNN-CTG} (2023)}, \newline \mbox{GRACE~\cite{wen_acl23_GRACE} (2023)}, \mbox{Goodtriever~\cite{pozzobon_emnlp23_goodtriever} (2023)} \\
+\bottomrule
+\end{surveytblr}
 \end{table}

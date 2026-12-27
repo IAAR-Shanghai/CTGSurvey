@@ -1,0 +1,25 @@
+\begin{table}[tbp]
+\centering
+\SurveyTableCaption
+\caption{Prompt Representations and Control Mechanisms}
+\label{tab:prompt_summary}
+\begin{surveytblr}{colspec={Q[wd=40pt,l] Q[wd=67pt,l] X[l]}}
+\toprule
+Type & Mechanism & Representative Studies (Year) \\
+\midrule
+\SetCell[r=3]{l,m} Discrete & Text prompts & \mbox{AutoPrompt~\cite{shin_emnlp20_Autoprompt} (2020)}, \mbox{DAs~\cite{ramirez_sigdial23_DAs} (2023)}, \newline \mbox{PCFG~\cite{zhang_SEM23_PCFG} (2023)}, \mbox{URIAL~\cite{lin_iclr24_URIAL} (2024)} \\
+\subrule{2-3}
+ & Length markers & \mbox{MarkerGen~\cite{yuan_acl25_MarkerGen} (2025)} \\
+\subrule{2-3}
+ & Diffusion prompts & \mbox{Prompt-Guided Diffusion~\cite{mirbeygi_wnut25_PromptGuidedDiffusion} (2025)}, \mbox{TI~\cite{lee_acl26_TI} (2026)}, \mbox{S3~\cite{xiong_iclr26_S3} (2026)} \\
+\grouprule
+\SetCell[r=4]{l,m} Continuous & Prompt parameters & \mbox{Prompt Tuning~\cite{lester_emnlp21_PromptTuning} (2021)}, \mbox{Prefix Tuning~\cite{li_acl21_PrefixTuning} (2021)}, \newline \mbox{P-Tuning~\cite{liu_arxiv21_PTuning} (2024)}, \mbox{T5 Soft Prompts~\cite{senadeera_arxiv22_T5CTG} (2022)} \\
+\subrule{2-3}
+ & Control embeddings & \mbox{Attribute Alignment~\cite{yu_emnlp21_AttributeAlignment} (2021)}, \newline \mbox{Contrastive Prefixes~\cite{qian_acl22_ContrastivePrefixes} (2022)}, \mbox{UCTG~\cite{li_coling25_UCTG} (2025)} \\
+\subrule{2-3}
+ & Discriminator feedback & \mbox{DisCup~\cite{zhang_emnlp22_discup} (2022)}, \mbox{Prompt-PPC~\cite{wang_GEM23_PPC} (2023)}, \mbox{PPP~\cite{ajwani_arxiv24_PPP} (2024)} \\
+\subrule{2-3}
+ & Composition & \mbox{Tailor~\cite{yang_acl23_Tailor} (2023)}, \mbox{DCG~\cite{zeng_acl23_DCG} (2023)}, \newline \mbox{Prompt Gating~\cite{huang_acl23_PromptGating} (2023)}, \mbox{TARA~\cite{cao_emnlp24_TARA} (2024)} \\
+\bottomrule
+\end{surveytblr}
+\end{table}

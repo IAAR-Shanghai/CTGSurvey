@@ -1,26 +1,45 @@
-\begin{table}[htbp]
+\begin{table}[tbp]
 \centering
-\caption{Classification of Intervention Stages, Control Methods, Specific Methods, and Example Methods}
+\SurveyTableCaption
+\caption{Classification of CTG Methods and Representative Studies}
 \label{tab:classification}
-\renewcommand{\arraystretch}{1.6}
-\footnotesize
-\begin{tabular}{p{0.12\textwidth}p{0.13\textwidth}p{0.18\textwidth}p{0.47\textwidth}} % 调整列宽
-\hline
-\textbf{\makecell[l]{Intervention\\ Stage}}               & \textbf{\makecell[l]{Control\\ Method}}                     & \textbf{Specific Method} & \textbf{Example Methods}                                                                                                                                                                                               \\ \hline
-\multirow{6}{*}{\makecell[l]{Training \\ Stage}}  & \multirow{2}{*}{\makecell[l]{Retraining}}       & Attribute Control        & CTRL \cite{keskar_arxiv19_Ctrl}, CoCon \cite{chan_iclr21_CoCon}, Director \cite{arora_aacl22_Director} et al.                                                 \\ \cline{3-4} 
-                                          &                                             & Content Control          & POINTER \cite{zhang_emnlp20_POINTER}, CBART \cite{he_emnlp21_CBART}, PAIR \cite{hua_emnlp20_PAIR} et al.                                                      \\ \cline{2-4} 
-                                          & \multirow{2}{*}{\makecell[l]{Fine-\\Tuning}}                & Adapter-Based      & Auxiliary Tuning \cite{zeldes_arxiv20_AuxiliaryTuning}, DisCup \cite{zhang_emnlp22_discup}, RMT \cite{zhang_acl24_RMT} et al.                               \\ \cline{3-4} 
-                                          &                                             & Data-Driven  & FLAN \cite{wei_iclr22_FLAN}, InstructCTG \cite{zhou_icml23_InstructCTG}, REI \cite{zheng_aacl23_REI} et al.                                                   \\ \cline{2-4} 
-                                          & \multirow{2}{*}{\makecell[l]{Reinforcement\\ Learning}}     & Automated Feedback       & GDC \cite{khalifa_iclr21_GDC}, DRL \cite{upadhyay_arxiv22_DRL}, TDPO \cite{zeng_arxiv24_TDPO} et al.                                                          \\ \cline{3-4} 
-                                          &                                             & Human Feedback           & RLHF \cite{stiennon_neurips20_RLHF}, InstructGPT \cite{ouyang_neurips22_InstructGPT}, Safe RLHF \cite{dai_iclr24_SafeRLHF} et al.                             \\ \hline
-\multirow{9}{*}{\makecell[l]{Inference \\ Stage}} & \multirow{2}{*}{\makecell[l]{Prompt \\ Engineering}}         & Hard Prompt             & AutoPrompt \cite{shin_emnlp20_Autoprompt}, DAs \cite{ramirez_sigdial23_DAs}, PCFG \cite{zhang_SEM23_PCFG} et al.                                              \\ \cline{3-4} 
-                                          &                                             & Soft Prompt             & Prefix Tuning \cite{li_acl21_PrefixTuning}, Prompt Tuning \cite{lester_emnlp21_PromptTuning} et al. \\ \cline{2-4} 
-                                          & \multirow{2}{*}{\makecell[l]{Latent Space \\ Manipulation}}  & Learning-Based           & GENhance \cite{chan_nips21_GENhance}, Latent Vectors \cite{subramani_acl22_LatentStreeringVectors} et al.                                                     \\ \cline{3-4} 
-                                          &                                             & Contrastive-Based        & ICV \cite{liu_arxiv24_ICV}, ActAdd \cite{turner_arxiv24_actadd}, Style Vectors \cite{konen_acl24_StyleVectors} et al.                                         \\ \cline{2-4} 
-                                          & \multirow{5}{*}{\makecell[l]{Decoding-Time \\ Intervention}} & Classifier Guidance      & PPLM \cite{dathathri_iclr20_PPLM}, FUDGE \cite{yang_acl21_fudge}, CAIF \cite{sitdikov_arxiv22_CAIF} et al.                                                    \\ \cline{3-4} 
-                                          &                                             & CC-LM Guidance           & GeDi \cite{krause_emnlp21_gedi}, DExperts \cite{liu_acl21_DExperts}, MARCO \cite{hallinan_acl23_MARCO} et al.                                                 \\ \cline{3-4} 
-                                          &                                             & Self-Feedback            & Inverse Prompting \cite{zou_KDD21_Inverse-Prompting}, SD \cite{schick_tacl21_SD}, ROSE \cite{zhong_arxiv24_ROSE} et al.                                       \\ \cline{3-4} 
-                                          &                                             & Energy-Based Model       & MUCOCO \cite{kumar_nips21_MUCOCO}, MUCOLA \cite{kumar_emnlp22_MUCOLA}, Mix\&Match \cite{mireshghallah_acl22_mixandmatch} et al.                               \\ \cline{3-4} 
-                                          &                                             & External Knowledge       & kNN-LM \cite{Khandelwal_iclr20_kNN-LM}, GRACE \cite{wen_acl23_GRACE} et al.                                  \\ \hline
-\end{tabular}
+\begin{surveytblr}{colspec={Q[wd=32pt,l] Q[wd=52pt,l] Q[wd=56.5pt,l] X[l]},colsep=2.5pt}
+\toprule
+Stage & Family & Subtype & Representative Methods (Year) \\
+\midrule
+\SetCell[r=6]{l,m} Training stage & \SetCell[r=2]{l,m} Retraining and redesign & Attribute control & \mbox{CTRL~\cite{keskar_arxiv19_Ctrl} (2019)}, \mbox{CoCon~\cite{chan_iclr21_CoCon} (2021)}, \newline \mbox{Director~\cite{arora_aacl22_Director} (2022)}, \mbox{RegDiff~\cite{zhou_arxiv25_RegDiff} (2025)} \\
+\subrule{3-4}
+ &  & Content control & \mbox{POINTER~\cite{zhang_emnlp20_POINTER} (2020)}, \mbox{CBART~\cite{he_emnlp21_CBART} (2021)}, \mbox{PAIR~\cite{hua_emnlp20_PAIR} (2020)} \\
+\cline{2-4}
+ & \SetCell[r=2]{l,m} Fine-tuning & Modules & \mbox{Auxiliary Tuning~\cite{zeldes_arxiv20_AuxiliaryTuning} (2020)}, \mbox{RMT~\cite{zhang_acl24_RMT} (2024)}, \newline \mbox{LM-Steer~\cite{han_acl24_LM-Steer} (2024)}, \mbox{PsPLUG~\cite{song_emnlp26_PsPLUG} (2026)} \\
+\subrule{3-4}
+ &  & Supervision & \mbox{FLAN~\cite{wei_iclr22_FLAN} (2022)}, \mbox{InstructCTG~\cite{zhou_icml23_InstructCTG} (2023)}, \mbox{REI~\cite{zheng_aacl23_REI} (2023)}, \mbox{LingConv~\cite{elgaar_emnlp25_LingConv} (2025)}, \mbox{LingGen~\cite{elgaar_eacl26_LingGen} (2026)}, \mbox{DcLM~\cite{chen_acl26_DcLM} (2026)} \\
+\cline{2-4}
+ & \SetCell[r=2]{l,m} Reward and preference learning & Auto. rewards & \mbox{GDC~\cite{khalifa_iclr21_GDC} (2021)}, \mbox{DRL~\cite{upadhyay_arxiv22_DRL} (2022)}, \newline \mbox{TOLE~\cite{li_arxiv24_TOLE} (2024)}, \mbox{AnchorDLM~\cite{qu_arxiv26_AnchorDLM} (2026)} \\
+\subrule{3-4}
+ &  & Preferences & \mbox{RLHF~\cite{stiennon_neurips20_RLHF} (2020)}, \mbox{InstructGPT~\cite{ouyang_neurips22_InstructGPT} (2022)}, \mbox{DPO~\cite{rafailov_neurips23_DPO} (2023)}, \newline \mbox{Safe RLHF~\cite{dai_iclr24_SafeRLHF} (2024)}, \mbox{UltraGen~\cite{yun_arxiv25_UltraGen} (2025)}, \mbox{VA-DPO~\cite{kim_arxiv26_VA-DPO} (2026)} \\
+\grouprule
+\SetCell[r=11]{l,m} Inference stage & \SetCell[r=2]{l,m} Prompt engineering & Discrete & \mbox{AutoPrompt~\cite{shin_emnlp20_Autoprompt} (2020)}, \mbox{DAs~\cite{ramirez_sigdial23_DAs} (2023)}, \newline \mbox{TI~\cite{lee_acl26_TI} (2026)}, \mbox{MarkerGen~\cite{yuan_acl25_MarkerGen} (2025)} \\
+\subrule{3-4}
+ &  & Continuous & \mbox{Prefix Tuning~\cite{li_acl21_PrefixTuning} (2021)}, \mbox{Prompt Tuning~\cite{lester_emnlp21_PromptTuning} (2021)}, \newline \mbox{DisCup~\cite{zhang_emnlp22_discup} (2022)}, \mbox{UCTG~\cite{li_coling25_UCTG} (2025)} \\
+\cline{2-4}
+ & \SetCell[r=3]{l,m} Latent space manipulation & Activations & \mbox{PPLM~\cite{dathathri_iclr20_PPLM} (2020)}, \mbox{Latent Vectors~\cite{subramani_acl22_LatentStreeringVectors} (2022)}, \mbox{ReFT~\cite{wu_neurips24_ReFT} (2024)}, \mbox{ICV~\cite{liu_arxiv24_ICV} (2024)}, \mbox{CAA~\cite{rimsky_acl24_CAA} (2024)}, \mbox{CAST~\cite{lee_iclr25_CAST} (2025)}, \newline \mbox{FASB~\cite{cheng_neurips25_FASB} (2025)}, \mbox{PID Steering~\cite{nguyen_iclr26_PIDSteering} (2026)} \\
+\subrule{3-4}
+ &  & Latent codes & \mbox{GENhance~\cite{chan_nips21_GENhance} (2021)}, \mbox{PriorControl~\cite{gu_emnlp23_PriorControl} (2023)}, \mbox{MacLaSa~\cite{ding_acl23_maclasa} (2023)}, \mbox{MIRACLE~\cite{lu_acl23_miracle} (2023)}, \mbox{MAGIC~\cite{liu_acl24_MAGIC} (2024)} \\
+\subrule{3-4}
+ &  & Denoising states & \mbox{Diffusion-LM~\cite{li_neurips22_DiffusionLM} (2022)}, \mbox{EdiText~\cite{lee_acl25_EdiText} (2025)} \\
+\cline{2-4}
+ & \SetCell[r=6]{l,m} Decoding-time intervention & Learned scores & \mbox{FUDGE~\cite{yang_acl21_fudge} (2021)}, \mbox{CAIF~\cite{sitdikov_arxiv22_CAIF} (2022)}, \mbox{RAD~\cite{deng_acl23_rad} (2023)} \\
+\subrule{3-4}
+ &  & Formal constraints & \mbox{GBS~\cite{hokamp_acl17_GBS} (2017)}, \mbox{XGrammar~\cite{dong_mlsys25_XGrammar} (2025)}, \newline \mbox{Diffusion CFG~\cite{mundler_iclr26_DiffusionCFG} (2026)}, \mbox{Gram2Token~\cite{hua_icml26_Gram2Token} (2026)} \\
+\subrule{3-4}
+ &  & Model scores & \mbox{GeDi~\cite{krause_emnlp21_gedi} (2021)}, \mbox{DExperts~\cite{liu_acl21_DExperts} (2021)}, \mbox{MaRCo~\cite{hallinan_acl23_MARCO} (2023)} \\
+\subrule{3-4}
+ &  & Self-feedback & \mbox{Inverse Prompting~\cite{zou_KDD21_Inverse-Prompting} (2021)}, \mbox{SD~\cite{schick_tacl21_SD} (2021)}, \mbox{ROSE~\cite{zhong_arxiv24_ROSE} (2024)} \\
+\subrule{3-4}
+ &  & Energy-based & \mbox{MUCOCO~\cite{kumar_nips21_MUCOCO} (2021)}, \mbox{MUCOLA~\cite{kumar_emnlp22_MUCOLA} (2022)}, \mbox{Mix\&Match~\cite{mireshghallah_acl22_mixandmatch} (2022)} \\
+\subrule{3-4}
+ &  & Keywords and retrieval & \mbox{K2T~\cite{pascual_emnlp21_K2T} (2021)}, \mbox{kNN-LM~\cite{Khandelwal_iclr20_kNN-LM} (2020)}, \mbox{GRACE~\cite{wen_acl23_GRACE} (2023)} \\
+\bottomrule
+\end{surveytblr}
 \end{table}

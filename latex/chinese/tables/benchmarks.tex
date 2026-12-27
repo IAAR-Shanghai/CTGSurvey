@@ -1,0 +1,42 @@
+\begin{table}[tbp]
+\centering
+\SurveyTableCaption
+\caption{可控文本生成基准}
+\label{tab:ctg_benchmarks}
+\begin{surveytblr}{colspec={Q[wd=72pt,l,m] Q[wd=18pt,c,m] Q[wd=22pt,c,m] Q[wd=22pt,c,m] X[l] Q[wd=50pt,l,m]},colsep=2.5pt}
+\toprule
+基准 & 年份 & 目标 & 设置 & 控制条件 & 评估方式 \\
+\midrule
+\SetCell[c=6]{l} \textit{通用约束} & & & & & \\
+\subrule{1-6}
+\mbox{IFEval~\cite{zhou_arxiv23_IFEval}} & 2023 & 内容 & 单轮 & 长度、关键词、输出格式 & 规则 \\
+\mbox{COLLIE~\cite{yao_iclr24_COLLIE}} & 2024 & 内容 & 单轮 & 词汇约束、层级结构 & 规则 \\
+\mbox{CoDI-Eval~\cite{chen_AAAI24_CoDIEval}} & 2024 & 两者 & 单轮 & 长度、关键词、主题、情感、毒性 & 规则；分类器 \\
+\mbox{ConGenBench~\cite{ashok_arxiv24_ConGenBench}} & 2024 & 两者 & 单轮 & 风格、结构 & 规则；人工 \\
+\mbox{FOFO~\cite{xia_acl24_fofo}} & 2024 & 内容 & 单轮 & 领域特定输出格式 & LLM \\
+\mbox{FollowBench~\cite{jiang_acl24_FollowBench}} & 2024 & 两者 & 单轮 & 内容、情境、风格、格式、示例 & LLM \\
+\mbox{InFoBench~\cite{qin_acl24_InFoBench}} & 2024 & 两者 & 单轮 & 分解后的要求 & LLM \\
+\mbox{IFBench~\cite{pyatkin_neurips25_IFBench}} & 2025 & 内容 & 单轮 & 计数、格式、词语、字符 & 规则 \\
+\mbox{SteerEval~\cite{xu_acl26_SteerEval}} & 2026 & 两者 & 单轮 & 行为目标、指定措辞 & LLM \\
+\grouprule
+\SetCell[c=6]{l} \textit{约束组合} & & & & & \\
+\subrule{1-6}
+\mbox{CompMCTG~\cite{zhong_acl24_MCTG}} & 2024 & 属性 & 单轮 & 未见过的属性组合 & 分类器 \\
+\mbox{ComplexBench~\cite{wen_neurips24_ComplexBench}} & 2024 & 两者 & 单轮 & 约束依赖关系 & 规则；LLM \\
+\mbox{CFBench~\cite{zhang_acl25_CFBench}} & 2025 & 两者 & 单轮 & 多重要求、优先级 & LLM \\
+\mbox{ULTRABENCH~\cite{yun_emnlp25_ULTRABENCH}} & 2025 & 两者 & 单轮 & 密集风格、显式约束 & 规则；LLM \\
+\mbox{MOSAIC~\cite{purpura_eacl26_MOSAIC}} & 2026 & 两者 & 单轮 & 格式、词汇、语义、业务规则 & 规则；LLM \\
+\mbox{MulDimIF~\cite{ye_acl26_MulDimIF}} & 2026 & 内容 & 单轮 & 内容、格式、语言、长度 & 规则 \\
+\grouprule
+\SetCell[c=6]{l} \textit{对话、多语言与文档任务} & & & & & \\
+\subrule{1-6}
+\mbox{Multi-IF~\cite{he_arxiv24_Multi-IF}} & 2024 & 内容 & 多轮 & 跨语言的多轮约束 & 规则 \\
+\mbox{MultiChallenge~\cite{deshpande_acl25_MultiChallenge}} & 2025 & 两者 & 多轮 & 跨轮次的指令保持 & LLM \\
+\mbox{Meeseeks~\cite{wang_acl26_Meeseeks}} & 2026 & 两者 & 反馈 & 反馈后的约束满足 & 规则；LLM \\
+\mbox{Meeseeks-Multi~\cite{wang_emnlp26_MeeseeksMultilingual}} & 2026 & 两者 & 反馈 & 通用/地区语言规则 & 规则；LLM \\
+\mbox{IFMTBench~\cite{sun_emnlp26_IFMTBench}} & 2026 & 两者 & 单轮 & 翻译：术语、格式、语域 & 规则；LLM \\
+\mbox{Lift-Bench~\cite{goldstein_arxiv26_LIFT}} & 2026 & 两者 & 单轮 & 限定章节范围的文档约束 & 规则；LLM \\
+\bottomrule
+\end{surveytblr}
+\par\smallskip{\footnotesize 目标类别遵循第~\ref{sec:ctg_tasks}~节。“两者”包括内容控制与属性控制。“反馈”表示迭代修正。末列给出判断条件遵循度的主要方式。\par}
+\end{table}

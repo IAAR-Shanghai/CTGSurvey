@@ -1,0 +1,40 @@
+\begin{table}[tbp]
+\centering
+\SurveyTableCaption
+\caption{可控文本生成相关综述的比较}
+\label{tab:survey}
+\begin{surveytblr}{colspec={X[1.4,l] X[2.85,l] *{8}{X[0.75,c]}}}
+\toprule
+\SetCell[c=2]{l} 维度 &  & \cite{prabhumoye_COLING20_CTGSurvey} & \cite{guo_TIST21_HMI} & \cite{lorandi_WASSA23_sentimentCTG} & \cite{wang_2024_CausalCTG} & \cite{zhang_ACMCS23_CTGSurvey} & \cite{jin_cl22_StyleTransferSurvey} & \cite{urlana_acl24_CTSSurvey} & 本文 \\
+\midrule
+\SetCell[r=2]{l,m} 模型 & PLM & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & LLM（大规模 PLM） &  &  &  & \ding{51} &  &  & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=2]{l,m} 任务 & 属性控制 & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & 内容控制 &  &  &  &  & \ding{51} &  & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=3]{l,m} 训练阶段方法 & 重训练 & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & 微调 &  &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & 强化学习 &  &  &  &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=3]{l,m} 推理阶段方法 & 提示工程 & \ding{51} &  &  & \ding{51} & \ding{51} &  & \ding{51} & \ding{51} \\
+ & 潜空间操控 &  &  &  &  &  & \ding{51} &  & \ding{51} \\
+ & 解码时干预 & \ding{51} & \ding{51} & \ding{51} &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=3]{l,m} 评估 & 通用指标 &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & 任务特定指标 &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & 基准 &  &  &  &  &  & \ding{51} & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=2]{l,m} 应用 & 通用任务 &  & \ding{51} &  &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & 领域特定任务 &  &  &  &  &  &  &  & \ding{51} \\
+\grouprule
+\SetCell[r=4]{l,m} 讨论 & 控制机制 & \ding{51} &  &  &  &  & \ding{51} & \ding{51} & \ding{51} \\
+ & 控制质量 &  &  &  & \ding{51} &  & \ding{51} & \ding{51} & \ding{51} \\
+ & 当前挑战 & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & 未来方向 &  & \ding{51} &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[c=2]{l} 文献截止年份 &  & 2020 & 2020 & 2022 & 2023 & 2022 & 2021 & 2024 & 2026 \\
+\bottomrule
+\end{surveytblr}
+\par\smallskip{\footnotesize 勾号表示对该维度有实质性覆盖。本综述涵盖截至 2026 年 11 月 4 日可获得的文献。LLM 采用文献~\cite{zhao_arxiv23_LLMSurvey}中大规模 PLM 的定义。\par}
+\end{table}

@@ -17,7 +17,7 @@ START = "<!-- PAPER_INDEX_START -->"
 END = "<!-- PAPER_INDEX_END -->"
 CATEGORIES = {
     "training/retraining": (
-        "Training", "Retraining", "training/retraining.md",
+        "Training", "Retraining and Model Redesign", "training/retraining.md",
         "Control-oriented model training and architectural changes, following the survey taxonomy.",
     ),
     "training/fine-tuning": (
@@ -166,8 +166,8 @@ def render(records):
         "[← Survey repository](../README.md)\n\n"
         + category_navigation() + "\n\n"
         "## Resources\n\n"
-        "[Catalog](catalog.csv) · [Additional BibTeX](references.bib) · [Framework](FRAMEWORK.md)\n\n"
-        "[Search record](searches/2026-11-04/protocol.md) · [Maintenance](MAINTENANCE.md) · [Corrections](CHANGELOG.md)\n"
+        "[Catalog](catalog.csv) · [Manuscript BibTeX](searches/references.bib) · [Framework](FRAMEWORK.md)\n\n"
+        "[Search record](searches/README.md) · [Maintenance](MAINTENANCE.md) · [Corrections](CHANGELOG.md)\n"
     )
     readme = ROOT.parent / "README.md"
     original = readme.read_text(encoding="utf-8")

@@ -1,142 +1,60 @@
-<div align="center"><h2>Controllable Text Generation for Large Language Models: A Survey</h2></div>
+<h1 align="center">Controllable Text Generation for Large Language Models: A Survey</h1>
+<p align="center"><strong>面向大语言模型的可控文本生成综述</strong></p>
 
 <p align="center">
-    <!-- arxiv badges -->
-    <a href="https://arxiv.org/abs/2408.12599">
-        <img src="https://img.shields.io/badge/Paper-red?style=flat&logo=arxiv">
-    </a>
-    <!-- Chinese Version -->
-    <a href="./CTG_Survey_Chinese.pdf">
-        <img src="https://img.shields.io/badge/Chinese--Version-white?style=flat&logo=google-docs">
-    </a>
-    <!-- Github -->
-    <a href="https://github.com/IAAR-Shanghai/CTGSurvey">
-        <img src="https://img.shields.io/badge/Code-black?style=flat&logo=github">
-    </a>
-    <!-- HuggingFace -->
-    <a href="https://huggingface.co/papers/2408.12599">
-        <img src="https://img.shields.io/badge/-%F0%9F%A4%97%20Page-orange?style=flat"/>
-    </a>
+  <a href="CTG_Survey_English.pdf"><strong>English PDF</strong></a> ·
+  <a href="CTG_Survey_Chinese.pdf"><strong>中文 PDF</strong></a> ·
+  <a href="latex/">LaTeX</a> ·
+  <a href="papers/">Paper list</a> ·
+  <a href="papers/searches/references.bib">BibTeX</a> ·
+  <a href="https://arxiv.org/abs/2408.12599">arXiv</a> ·
+  <a href="https://huggingface.co/papers/2408.12599">Hugging Face</a>
 </p>
 
 <div align="center">
     <p>
-        <a href="https://scholar.google.com/citations?user=d0E7YlcAAAAJ">Xun Liang</a><sup>1*</sup>, 
-        <a href="https://scholar.google.com/citations?user=5LrD2HoAAAAJ">Hanyu Wang</a><sup>1*</sup>, 
+        <a href="https://scholar.google.com/citations?user=d0E7YlcAAAAJ">Xun Liang</a><sup>1*</sup>,
+        <a href="https://scholar.google.com/citations?user=5LrD2HoAAAAJ">Hanyu Wang</a><sup>1*</sup>,
         <a href="https://scholar.google.com/citations?user=EzKQkhwAAAAJ">Yezhaohui Wang</a><sup>2*</sup>, <br>
-        <a href="https://ki-seki.github.io/">Shichao Song</a><sup>1</sup>, 
-        <a href="https://github.com/J1awei-Yang">Jiawei Yang</a><sup>1</sup>, 
-        <a href="https://github.com/siminniu">Simin Niu</a><sup>1</sup>, 
-        Jie Hu<sup>3</sup>, 
-        Dan Liu<sup>3</sup>, 
-        Shunyu Yao<sup>3</sup>, 
-        <a href="https://scholar.google.com/citations?user=GOKgLdQAAAAJ">Feiyu Xiong</a><sup>2</sup>, 
-        <a href="https://www.semanticscholar.org/author/Zhiyu-Li/2268429641">Zhiyu Li</a><sup>2†</sup>
+        <a href="https://ki-seki.github.io/">Shichao Song</a><sup>1</sup>,
+        <a href="https://github.com/J1awei-Yang">Jiawei Yang</a><sup>1</sup>,
+        <a href="https://github.com/siminniu">Simin Niu</a><sup>1</sup>,
+        Jie Hu<sup>3</sup>,
+        Dan Liu<sup>3</sup>,
+        Shunyu Yao<sup>3</sup>,
+        <a href="https://scholar.google.com/citations?user=GOKgLdQAAAAJ">Feiyu Xiong</a><sup>4</sup>,
+        <a href="https://www.semanticscholar.org/author/Zhiyu-Li/2268429641">Zhiyu Li</a><sup>4†</sup>
     </p>
     <p>
-        <sup>1</sup><a href="https://en.ruc.edu.cn/">Renmin University of China</a> <br>
-        <sup>2</sup><a href="https://www.iaar.ac.cn/">Institute for Advanced Algorithms Research, Shanghai</a> <br>
-        <sup>3</sup><a href="https://www.chinatelecom.com.cn/">China Telecom Research Institute</a>
+        <sup>1</sup> <a href="https://en.ruc.edu.cn/">Renmin University of China</a> ·
+        <sup>2</sup> Jilin University<br>
+        <sup>3</sup> <a href="https://www.chinatelecom.com.cn/">China Telecom Research Institute</a> ·
+        <sup>4</sup> MemTensor (Shanghai) Technology Co., Ltd.
     </p>
+    <p><sup>*</sup> Equal contribution &nbsp; · &nbsp; <sup>†</sup> Corresponding author <a href="mailto:lizy@iaar.ac.cn">Zhiyu Li</a></p>
 </div>
 
-<div align="center"><small><sup>*</sup>Equal contribution.</small></div>
-<div align="center"><small><sup>†</sup>Corresponding author: Zhiyu Li (<a href="mailto:lizy@iaar.ac.cn">lizy@iaar.ac.cn</a>).</small></div>
+## Overview · 综述简介
 
-> \[!IMPORTANT\]
->
-> 🌟 **Star Us!** If you find our work helpful, please consider staring our GitHub to stay updated with the latest in Controllable Text Generation!🌟
+A summary can meet a word limit and still omit a key fact. How should a language model follow a control condition while preserving the quality of its response? The survey distinguishes **content control** over structure, length, and wording from **attribute control** over properties such as style, sentiment, and safety. It compares training and inference methods by where they intervene, then examines how benchmarks, human readers, and language models assess the results.
 
-## 📰 News
+一篇摘要即使符合字数限制，也可能遗漏关键事实。怎样让模型在满足控制条件的同时保留文本质量？本文从结构、长度、用词等**内容控制**任务和风格、情感、安全性等**属性控制**任务出发，按控制信号在训练和推理阶段的介入位置比较方法，并讨论如何结合基准、人工评测和大模型评判来衡量控制效果。
 
-- **[2024/08/26]** We have updated our paper list, which can now be accessed on our [GitHub page](https://github.com/IAAR-Shanghai/CTGSurvey).
-- **[2024/08/23]** Our paper is published on the arXiv platform: https://arxiv.org/abs/2408.12599.
-- **[2024/08/23]** Our paper secured the second position on Hugging Face's Daily Papers module: https://huggingface.co/papers/2408.12599.
+<p align="center">
+  <a href="latex/figures/framework.pdf"><img src="figures/framework.png" alt="Survey outline showing control tasks, training and inference methods, evaluation, applications and research directions" width="720"></a>
+</p>
 
-## 🔗 Introduction
+## Literature · 文献目录
 
-Welcome to the GitHub repository for our survey paper titled *"Controllable Text Generation for Large Language Models: A Survey."* This repository includes all the resources, code, and references related to the paper. Our objective is to provide a thorough overview of the techniques and methodologies used to control text generation in large language models (LLMs), with an emphasis on both theoretical underpinnings and practical implementations.
+The [reading catalog](papers/README.md) groups studies by their main contribution. The [manuscript bibliography](papers/searches/references.bib) includes all cited works with full author lists. The [search record](papers/searches/README.md) documents the November 4, 2026 cutoff, screening decisions, and source checks.
 
-<div align="center">
-    <img src="figures/framework.png" alt="Survey Framework" width="70%">
-</div>
-
-Our survey explores the following key areas:
-
-### 🎯 Demands of Controllable Text Generation
-
-Controllable Text Generation (CTG) must meet two main requirements:
-
-1. **Meeting Predefined Control Conditions**: 
-   Ensuring that the generated text adheres to specified criteria, such as thematic consistency, safety, and stylistic adherence.
-   
-2. **Maintaining Text Quality**: 
-   Ensuring that the text produced is fluent, helpful, and diverse while balancing control with overall quality.
-
-### 📜 Formal Definition of Controllable Text Generation
-
-We define CTG as follows:
-
-1. **Relationship with LLM Capabilities**:
-   CTG is an ability dimension that is orthogonal to the objective knowledge capabilities of LLMs, focusing on how information is presented to meet specific needs, such as style or sentiment.
-
-2. **Injection of Control Conditions**:
-   Control conditions can be integrated into the text generation process at various stages using resources like text corpora, graphs, or databases.
-
-3. **Quality of CTG**:
-   High-quality CTG strikes a balance between adherence to control conditions and maintaining fluency, coherence, and helpfulness in the generated text.
-
-### 🗂️ Classification of Controllable Text Generation Tasks
-
-CTG tasks are categorized into two main types:
-
-1. **Content Control (Linguistic Control/Hard Control)**: 
-   Focuses on managing content structure, such as format and vocabulary.
-
-2. **Attribute Control (Semantic Control/Soft Control)**: 
-   Focuses on managing attributes like sentiment, style, and safety.
-
-### 🔧 Controllable Text Generation Method Classification
-
-CTG methods are systematically categorized into two stages:
-
-1. **Training-Stage Methods**: 
-   Techniques such as model retraining, fine-tuning, and reinforcement learning that occur during the training phase.
-   
-2. **Inference-Stage Methods**: 
-   Techniques such as prompt engineering, latent space manipulation, and decoding-time intervention applied during inference.
-
-### 📊 Evaluation Methods and Applications
-
-We review the evaluation methods and their applications in CTG:
-
-1. **Evaluation Methods**: 
-   We introduce a range of automatic and human-based evaluation metrics, along with benchmarks that assess the effectiveness of CTG techniques, focusing on how well they balance control and text quality.
-
-2. **Applications**: 
-   We explore CTG applications across both specialized vertical domains and general tasks.
-
-### 🚀 Challenges and Future Directions
-
-This survey addresses key challenges in CTG research and suggests future directions:
-
-1. **Key Challenges**: 
-   Issues such as achieving precise control, maintaining fluency and coherence, and handling multi-attribute control in complex scenarios.
-
-2. **Proposed Appeals**: 
-   We advocate for a greater focus on real-world applications and the development of robust evaluation frameworks to advance CTG techniques.
-
-This paper aims to provide valuable insights and guidance for researchers and developers working in the field of Controllable Text Generation. All references, along with a Chinese version of this survey, are open-sourced and available at [https://github.com/IAAR-Shanghai/CTGSurvey](https://github.com/IAAR-Shanghai/CTGSurvey).
-
-## 📚 Paper List
-
-Browse the categorized literature collection in [papers/](papers/README.md).
+[阅读目录](papers/README.md)按主要贡献分类，收录范围与[正文参考文献](papers/searches/references.bib)有所不同。文献纳入截止日为 2026 年 11 月 4 日，详见[检索记录](papers/searches/README.md)和[分类说明](papers/FRAMEWORK.md)。
 
 <!-- PAPER_INDEX_START -->
 
 ### Training Stage
 
-- [Retraining](papers/training/retraining.md)
+- [Retraining and Model Redesign](papers/training/retraining.md)
 - [Fine-Tuning](papers/training/fine-tuning.md)
 - [Reinforcement Learning and Preference Optimization](papers/training/reinforcement-learning.md)
 
@@ -152,3 +70,22 @@ Browse the categorized literature collection in [papers/](papers/README.md).
 - [Surveys](papers/surveys.md)
 
 <!-- PAPER_INDEX_END -->
+
+## Build · 编译
+
+Run the following commands from the repository root with GNU Make and a full TeX Live installation. The English edition uses pdfLaTeX, the Chinese edition uses XeLaTeX with xeCJK and Fandol fonts, and both use BibTeX.
+
+在仓库根目录运行以下命令即可编译[英文稿](latex/main.tex)和[中文稿](latex/chinese/main-zh.tex)。生成的 PDF 位于仓库根目录，编译中间文件保存在 `latex/build/`。
+
+```sh
+make -C latex
+```
+
+Use `make -C latex en` or `make -C latex zh` to build a single edition. 只编译一版时可指定 `en` 或 `zh`。
+
+To update the literature pages, edit [catalog.csv](papers/catalog.csv) and regenerate the index. 修改文献目录后，运行以下命令更新并检查索引。
+
+```sh
+python3 papers/build_index.py
+python3 papers/build_index.py --check
+```

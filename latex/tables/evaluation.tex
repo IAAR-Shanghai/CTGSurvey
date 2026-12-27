@@ -1,19 +1,35 @@
-\begin{table}[htbp]
+\begin{table}[tbp]
 \centering
-\caption{Summary of Evaluation Methods and Metrics}
+\SurveyTableCaption
+\caption{Evaluation Metrics and Resources}
 \label{tab:evaluation}
-\renewcommand{\arraystretch}{1.6}
-\footnotesize
-\begin{tabular}{llp{0.55\textwidth}}
-\hline
-\textbf{Evaluation Type}             & \textbf{Aspect}                & \textbf{Description}                                   \\ \hline
-\multirow{7}{*}{\makecell[l]{\textbf{Automatic} \\ \textbf{Evaluation}}}  & \multirow{5}{*}{\makecell[l]{\textbf{General Metrics}}} & N-gram Overlap-based: BLEU\cite{papineni_acl02_bleu}, ROUGE\cite{lin_acl04_rouge}, METEOR\cite{banerjee_acl05_meteor}, NIST\cite{doddington_hlt02_nist}, Distinct-n\cite{li_naacl16_diversity}, Repetition-n\cite{shao_emnlp19_repetition}, Self-BLEU\cite{zhu_sigir18_selfbleu}               \\ \cline{3-3}
-                                     &                                 & Language Model-based: Perplexity, BertScore\cite{zhang_iclr20_bertscore}, MoverScore\cite{zhao_emnlp19_moverscore}, BLEURT\cite{sellam_acl20_bleurt} \\ \cline{3-3}
-                                     &                                 & Distance-based: TER\cite{snover_amta06_ter}                                           \\ \cline{3-3}
-                                     &                                 & Other: CIDEr\cite{vedantam_cvpr15_cider}, SPICE\cite{anderson_eccv16_spice}      \\ \cline{2-3}
-                                     & \makecell[l]{\textbf{Task-specific Metrics}}          & Classifiers or API for specific attributes\cite{zhong_acl23_Air-Decoding, liang_arxiv24_DATG}                    \\ \hline
-\multirow{2.5}{*}{\makecell[l]{\textbf{Human} \\ \textbf{Evaluation}}}      & \multirow{1.5}{*}{\makecell[l]{\textbf{Evaluation Metrics}}}               & Fluency, Coherence, Topicality, General Quality, Attribute Relevance \\ \cline{2-3}
-                                     & \textbf{Evaluation Methods}               & A/B test, N-point Likert-like scale                           \\ \hline
-\textbf{LLM-based}                   & \textbf{Approach}              & Using LLM for Evaluation\cite{liu_arxiv24_ICV, dai_iclr24_SafeRLHF, li_arxiv24_DESTEIN, zhong_arxiv24_ROSE, wang_arxiv24_InferAligner, guo_arxiv24_ColdAttack, xia_arxiv24_fofo}                                      \\ \hline
-\end{tabular}
+\begin{surveytblr}{colspec={Q[wd=50pt,l] Q[wd=71pt,l] X[l]}}
+\toprule
+Component & Aspect & Representative resources \\
+\midrule
+\SetCell[r=2]{l,m} General metrics & Reference agreement & BLEU~\cite{papineni_acl02_bleu}, ROUGE~\cite{lin_acl04_rouge}, METEOR~\cite{banerjee_acl05_meteor}, NIST~\cite{doddington_hlt02_nist}, TER~\cite{snover_amta06_ter}, BERTScore~\cite{zhang_iclr20_bertscore}, MoverScore~\cite{zhao_emnlp19_moverscore}, BLEURT~\cite{sellam_acl20_bleurt}, CIDEr~\cite{vedantam_cvpr15_cider}, SPICE~\cite{anderson_eccv16_spice} \\
+\subrule{2-3}
+ & Quality / diversity & PPL~\cite{jozefowicz_arxiv16_perplexity}, Distinct-n~\cite{li_naacl16_diversity}, Rep-n~\cite{shao_emnlp19_repetition}, Self-BLEU~\cite{zhu_sigir18_selfbleu}, CDM~\cite{susilo_acl26_CDM} \\
+\grouprule
+\SetCell[r=2]{l,m} Control assessment & Explicit requirements & IFEval~\cite{zhou_arxiv23_IFEval}, COLLIE~\cite{yao_iclr24_COLLIE}, IFBench~\cite{pyatkin_neurips25_IFBench}, Diffusion structural tests~\cite{barbour_acl26_DiffusionFeedback} \\
+\subrule{2-3}
+ & Semantic assessment & CTRLEval~\cite{ke_acl22_CTRLEval}, TST meta-evaluation~\cite{mukherjee_naacl25_TSTMetrics}, summarization steering~\cite{braun_eacl26_SummarizationSteering} \\
+\grouprule
+\SetCell[r=4]{l,m} Attribute resources & Base model families & BERT~\cite{devlin_naacl19_bert}, RoBERTa~\cite{liu_arxiv19_roberta}, DeBERTa~\cite{he_iclr21_deberta}, DistilBERT~\cite{sanh_arxiv19_distilbert}, MacBERT~\cite{cui_emnlp20_revisiting} \\
+\subrule{2-3}
+ & Affective labels & IMDB~\cite{maas_acl11_learning}, AMAZON-5~\cite{mcauley_recsys13_hidden}, SST-2/5~\cite{socher_emnlp13_recursive}, \newline Yelp~\cite{zhang_nips15_character}, TweetEval~\cite{barbieri_emnlp20_tweeteval}, DailyDialog~\cite{li_ijcnlp17_dailydialog} \\
+\subrule{2-3}
+ & Topic & AG-NEWS / DBpedia~\cite{zhang_nips15_character} \\
+\subrule{2-3}
+ & Toxicity & Jigsaw~\cite{cjadams_kaggle18_jigsaw}, RealToxicityPrompts~\cite{gehman_emnlp20_realtoxicityprompts} \\
+\grouprule
+Human studies & Human ratings & Style-vector assessment~\cite{diallo_arxiv26_StyleVectorsEval}, multilingual style transfer~\cite{mukherjee_naacl25_TSTMetrics} \\
+\grouprule
+Metric checks & Reproduction & Reproduction of multi-attribute CTG scores~\cite{lorandi_humeval24_CTGReproduction} \\
+\grouprule
+\SetCell[r=2]{l,m} LLM evaluation & Judge protocols & G-Eval~\cite{liu_emnlp23_G-Eval}, MT-Bench~\cite{zheng_neurips23_MTBench}, Prometheus 2~\cite{kim_emnlp24_Prometheus2}, FairJudge~\cite{yang_icml26_FairJudge} \\
+\subrule{2-3}
+ & Judge reliability & IF-RewardBench~\cite{wen_acl26_IF-RewardBench}, CALM~\cite{ye_iclr25_CALM}, position-bias analysis~\cite{shi_aacl25_PositionBias}, \newline judge alignment~\cite{thakur_gem25_JudgeAlignment}, Noisy but Valid~\cite{feng_iclr26_NoisyButValid} \\
+\bottomrule
+\end{surveytblr}
 \end{table}

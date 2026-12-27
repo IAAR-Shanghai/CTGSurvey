@@ -1,0 +1,35 @@
+\begin{table}[tbp]
+\centering
+\SurveyTableCaption
+\caption{评估指标与资源}
+\label{tab:evaluation}
+\begin{surveytblr}{colspec={Q[wd=50pt,l] Q[wd=71pt,l] X[l]}}
+\toprule
+组成部分 & 方面 & 代表性资源 \\
+\midrule
+\SetCell[r=2]{l,m} 通用指标 & 与参考文本一致性 & BLEU~\cite{papineni_acl02_bleu}, ROUGE~\cite{lin_acl04_rouge}, METEOR~\cite{banerjee_acl05_meteor}, NIST~\cite{doddington_hlt02_nist}, TER~\cite{snover_amta06_ter}, BERTScore~\cite{zhang_iclr20_bertscore}, MoverScore~\cite{zhao_emnlp19_moverscore}, BLEURT~\cite{sellam_acl20_bleurt}, CIDEr~\cite{vedantam_cvpr15_cider}, SPICE~\cite{anderson_eccv16_spice} \\
+\subrule{2-3}
+ & 质量/多样性 & PPL~\cite{jozefowicz_arxiv16_perplexity}, Distinct-n~\cite{li_naacl16_diversity}, Rep-n~\cite{shao_emnlp19_repetition}, Self-BLEU~\cite{zhu_sigir18_selfbleu}, CDM~\cite{susilo_acl26_CDM} \\
+\grouprule
+\SetCell[r=2]{l,m} 控制评估 & 显式要求 & IFEval~\cite{zhou_arxiv23_IFEval}, COLLIE~\cite{yao_iclr24_COLLIE}, IFBench~\cite{pyatkin_neurips25_IFBench}, 扩散结构测试~\cite{barbour_acl26_DiffusionFeedback} \\
+\subrule{2-3}
+ & 语义评估 & CTRLEval~\cite{ke_acl22_CTRLEval}, TST 元评估~\cite{mukherjee_naacl25_TSTMetrics}, 摘要引导~\cite{braun_eacl26_SummarizationSteering} \\
+\grouprule
+\SetCell[r=4]{l,m} 属性评估资源 & 基础模型家族 & BERT~\cite{devlin_naacl19_bert}, RoBERTa~\cite{liu_arxiv19_roberta}, DeBERTa~\cite{he_iclr21_deberta}, DistilBERT~\cite{sanh_arxiv19_distilbert}, MacBERT~\cite{cui_emnlp20_revisiting} \\
+\subrule{2-3}
+ & 情感类标签 & IMDB~\cite{maas_acl11_learning}, AMAZON-5~\cite{mcauley_recsys13_hidden}, SST-2/5~\cite{socher_emnlp13_recursive}, \newline Yelp~\cite{zhang_nips15_character}, TweetEval~\cite{barbieri_emnlp20_tweeteval}, DailyDialog~\cite{li_ijcnlp17_dailydialog} \\
+\subrule{2-3}
+ & 主题 & AG-NEWS / DBpedia~\cite{zhang_nips15_character} \\
+\subrule{2-3}
+ & 毒性 & Jigsaw~\cite{cjadams_kaggle18_jigsaw}, RealToxicityPrompts~\cite{gehman_emnlp20_realtoxicityprompts} \\
+\grouprule
+人工研究 & 人工评分 & 风格向量评估~\cite{diallo_arxiv26_StyleVectorsEval}，多语言风格迁移~\cite{mukherjee_naacl25_TSTMetrics} \\
+\grouprule
+指标核对 & 复现研究 & 多属性可控文本生成的自动评分复现~\cite{lorandi_humeval24_CTGReproduction} \\
+\grouprule
+\SetCell[r=2]{l,m} LLM 评估 & 评判协议 & G-Eval~\cite{liu_emnlp23_G-Eval}, MT-Bench~\cite{zheng_neurips23_MTBench}, Prometheus 2~\cite{kim_emnlp24_Prometheus2}, FairJudge~\cite{yang_icml26_FairJudge} \\
+\subrule{2-3}
+ & 评判可靠性 & IF-RewardBench~\cite{wen_acl26_IF-RewardBench}, CALM~\cite{ye_iclr25_CALM}, 位置偏差分析~\cite{shi_aacl25_PositionBias}, \newline 评判器对齐~\cite{thakur_gem25_JudgeAlignment}, Noisy but Valid~\cite{feng_iclr26_NoisyButValid} \\
+\bottomrule
+\end{surveytblr}
+\end{table}

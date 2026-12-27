@@ -1,0 +1,142 @@
+\documentclass[acmsmall]{acmart}
+
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{graphicx}
+\usepackage{pifont}
+\usepackage{array}
+\usepackage{xeCJK}
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf,ItalicFont=FandolKai-Regular.otf]
+\setCJKmonofont{FandolFang-Regular.otf}
+\setlength{\emergencystretch}{2em}
+\usepackage{xcolor}
+\input{tables/layout}
+\input{layout}
+
+\AtBeginDocument{
+  \providecommand\BibTeX{{Bib\TeX}}
+  \renewcommand{\figurename}{图}
+  \renewcommand{\tablename}{表}
+  \renewcommand{\refname}{参考文献}
+}
+
+\acmJournal{CSUR}
+\setcopyright{none}
+\acmDOI{}
+\acmISBN{}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+\hyphenation{MemTensor Renmin}
+\begin{document}
+
+\title{面向大语言模型的可控文本生成综述}
+
+\author{Xun Liang}
+\authornote{These authors contributed equally to this research.}
+\affiliation{
+  \institution{Renmin University of China}
+  \city{Beijing}
+  \country{China}
+}
+\author{Hanyu Wang}
+\authornotemark[1]
+\affiliation{
+  \institution{Renmin University of China}
+  \city{Beijing}
+  \country{China}
+}
+\author{Yezhaohui Wang}
+\authornotemark[1]
+\affiliation{
+  \institution{Jilin University}
+  \city{Changchun}
+  \country{China}
+}
+\author{Shichao Song}
+\affiliation{
+  \institution{Renmin University of China}
+  \city{Beijing}
+  \country{China}
+}
+\author{Jiawei Yang}
+\affiliation{
+  \institution{Renmin University of China}
+  \city{Beijing}
+  \country{China}
+}
+\author{Simin Niu}
+\affiliation{
+  \institution{Renmin University of China}
+  \city{Beijing}
+  \country{China}
+}
+\author{Jie Hu}
+\affiliation{
+  \institution{China Telecom Research Institute}
+  \city{Beijing}
+  \country{China}
+}
+\author{Dan Liu}
+\affiliation{
+  \institution{China Telecom Research Institute}
+  \city{Beijing}
+  \country{China}
+}
+\author{Shunyu Yao}
+\affiliation{
+  \institution{China Telecom Research Institute}
+  \city{Beijing}
+  \country{China}
+}
+\author{Feiyu Xiong}
+\affiliation{
+  \institution{MemTensor (Shanghai) Technology Co., Ltd.}
+  \city{Shanghai}
+  \country{China}}
+\author{Zhiyu Li}
+\authornote{Corresponding author: lizy@iaar.ac.cn.}
+\affiliation{
+  \institution{MemTensor (Shanghai) Technology Co., Ltd.}
+  \city{Shanghai}
+  \country{China}}
+
+\renewcommand{\shortauthors}{Liang et al.}
+
+\begin{abstract}
+大语言模型（LLMs）能够生成高质量的文本，但实际应用对其提出了日益复杂的要求。除了避免生成误导性或不恰当的内容，LLM 还需满足用户的特定需求，例如模仿某种写作风格或创作诗歌。这些需求推动了可控文本生成（CTG）的发展。CTG 旨在满足安全性、情感、主题和风格等方面的预设要求，同时保持文本的流畅性、有用性和多样性。本综述按控制目标将任务分为内容控制和属性控制，并按干预阶段对方法进行分类。训练阶段的方法包括重训练、微调和强化学习。推理阶段的方法包括提示工程、潜空间操控和解码时干预。本综述从控制精度、模型访问权限等多个方面比较这些方法，涵盖面向扩散语言模型的控制方法。随后，文章梳理评测基准和评估方法，包括显式检查、属性指标、人工评估和大语言模型评判。最后，文章讨论可控文本生成在专业领域写作和对话中的应用，并展望文本质量、组合控制、高效部署和可靠评估等方面的研究方向。
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+   <concept>
+       <concept_id>10010147.10010178.10010179.10010182</concept_id>
+       <concept_desc>Computing methodologies~Natural language generation</concept_desc>
+       <concept_significance>500</concept_significance>
+       </concept>
+   <concept>
+       <concept_id>10002944.10011122.10002945</concept_id>
+       <concept_desc>General and reference~Surveys and overviews</concept_desc>
+       <concept_significance>500</concept_significance>
+       </concept>
+ </ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Computing methodologies~Natural language generation}
+\ccsdesc[500]{General and reference~Surveys and overviews}
+
+\keywords{大语言模型，可控文本生成，受控文本生成，激活引导，约束解码}
+
+\maketitle
+
+\input{chinese/sec-intro}
+\input{chinese/sec-training}
+\input{chinese/sec-inference}
+\input{chinese/sec-evaluation}
+
+\section*{致谢}
+本研究得到了国家自然科学基金（62072463、71531012、62676419、72631007）、中央高校基本科研业务费专项资金和中国人民大学科学研究基金（24XNKJ31）以及国家社会科学基金（18ZDA309、25\&ZD215）的资助。
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{bib/retrain,bib/ft,bib/rl,bib/prompt,bib/latent,bib/decoding,bib/evaluation,bib/others}
+\end{document}

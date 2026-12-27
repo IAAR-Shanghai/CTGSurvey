@@ -1,0 +1,5 @@
+key,year,primary_url,export_url,decision,reason,verified_on
+yao_iclr24_COLLIE,2024,https://proceedings.iclr.cc/paper_files/paper/2024/hash/a77eadda332b6d4a9ae1e0e4024555f2-Abstract-Conference.html,https://proceedings.iclr.cc/paper_files/paper/2024/file/a77eadda332b6d4a9ae1e0e4024555f2-Bibtex-Conference.bib,include,Benchmark explicitly evaluates generation control requirements; absent from the previous catalog,2026-11-04
+qin_acl24_InFoBench,2024,https://aclanthology.org/2024.findings-acl.772/,https://aclanthology.org/2024.findings-acl.772.bib,include,Benchmark explicitly evaluates generation control requirements; absent from the previous catalog,2026-11-04
+zhang_acl25_CFBench,2025,https://aclanthology.org/2025.acl-long.1581/,https://aclanthology.org/2025.acl-long.1581.bib,include,Benchmark explicitly evaluates generation control requirements; absent from the previous catalog,2026-11-04
+he_arxiv24_Multi-IF,2024,https://arxiv.org/abs/2410.15553,https://arxiv.org/bibtex/2410.15553,include,Benchmark explicitly evaluates generation control requirements; absent from the previous catalog,2026-11-04

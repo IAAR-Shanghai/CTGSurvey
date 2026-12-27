@@ -1,0 +1,43 @@
+\begin{table}[tbp]
+\centering
+\SurveyTableCaption
+\caption{Training-Stage Methods for Controllable Text Generation}
+\label{tab:training_methods}
+\begin{surveytblr}{colspec={Q[wd=40pt,l] Q[wd=73pt,l] X[l]}}
+\toprule
+Family & Mechanism & Representative Studies (Year) \\
+\midrule
+\SetCell[r=3]{l,m} Retraining and redesign & Conditional modeling & \mbox{CTRL~\cite{keskar_arxiv19_Ctrl} (2019)}, \mbox{CoCon~\cite{chan_iclr21_CoCon} (2021)}, \mbox{Director~\cite{arora_aacl22_Director} (2022)} \\
+\subrule{2-3}
+ & Planning and editing & \mbox{POINTER~\cite{zhang_emnlp20_POINTER} (2020)}, \mbox{CBART~\cite{he_emnlp21_CBART} (2021)}, \mbox{PAIR~\cite{hua_emnlp20_PAIR} (2020)} \\
+\subrule{2-3}
+ & Latent diffusion & \mbox{RegDiff~\cite{zhou_arxiv25_RegDiff} (2025)}, \mbox{DiffLM~\cite{zhou_acl25_DiffLM} (2025)} \\
+\grouprule
+\SetCell[r=7]{l,m} Fine-tuning & Control modules & \mbox{Auxiliary Tuning~\cite{zeldes_arxiv20_AuxiliaryTuning} (2020)}, \mbox{ADLM~\cite{kwak_acl23_ADML} (2023)}, \mbox{RMT~\cite{zhang_acl24_RMT} (2024)}, \newline \mbox{LM-Steer~\cite{han_acl24_LM-Steer} (2024)}, \mbox{LiFi~\cite{shi_arxiv24_LiFi} (2024)}, \mbox{PsPLUG~\cite{song_emnlp26_PsPLUG} (2026)} \\
+\subrule{2-3}
+ & Instruction tuning & \mbox{FLAN~\cite{wei_iclr22_FLAN} (2022)}, \mbox{InstructCTG~\cite{zhou_icml23_InstructCTG} (2023)}, \newline \mbox{REI~\cite{zheng_aacl23_REI} (2023)}, \mbox{Lightweight MCTG~\cite{zhang_trustnlp25_LightweightMCTG} (2025)} \\
+\subrule{2-3}
+ & Contrastive learning & \mbox{Click~\cite{zheng_acl23_Click} (2023)}, \mbox{CP~\cite{klein_arxiv24_CP} (2025)} \\
+\subrule{2-3}
+ & Data augmentation & \mbox{FAST~\cite{chai_arxiv22_fast} (2022)}, \mbox{DuNST~\cite{feng_acl23_DuNST} (2023)}, \mbox{CoDa~\cite{evuru_arxiv24_CoDa} (2024)} \\
+\subrule{2-3}
+ & Adversarial learning & \mbox{CTGGAN~\cite{yang_2024_CTGGAN} (2024)} \\
+\subrule{2-3}
+ & Model composition & \mbox{CLMI~\cite{kangaslahti_arxiv24_CLMI} (2025)} \\
+\subrule{2-3}
+ & Linguistic constraints & \mbox{LingConv~\cite{elgaar_emnlp25_LingConv} (2025)}, \mbox{LingGen~\cite{elgaar_eacl26_LingGen} (2026)}, \mbox{DcLM~\cite{chen_acl26_DcLM} (2026)} \\
+\grouprule
+\SetCell[r=6]{l,m} Reward and preference learning & Distribution matching & \mbox{GDC~\cite{khalifa_iclr21_GDC} (2021)} \\
+\subrule{2-3}
+ & Token rewards & \mbox{DRL~\cite{upadhyay_arxiv22_DRL} (2022)}, \mbox{TOLE~\cite{li_arxiv24_TOLE} (2024)} \\
+\subrule{2-3}
+ & Style rewards & \mbox{STEER~\cite{hallinan_emnlp23_STEER} (2023)}, \mbox{Multi-style RL~\cite{delangis_arxiv24_MSC} (2024)} \\
+\subrule{2-3}
+ & Constraint rewards & \mbox{LengthPrompt~\cite{jie_acl24_LengthPrompt} (2024)}, \mbox{AnchorDLM~\cite{qu_arxiv26_AnchorDLM} (2026)} \\
+\subrule{2-3}
+ & Human comparisons & \mbox{RLHF~\cite{stiennon_neurips20_RLHF} (2020)}, \mbox{InstructGPT~\cite{ouyang_neurips22_InstructGPT} (2022)}, \mbox{Safe RLHF~\cite{dai_iclr24_SafeRLHF} (2024)} \\
+\subrule{2-3}
+ & Preference objectives & \mbox{DPO~\cite{rafailov_neurips23_DPO} (2023)}, \mbox{TDPO~\cite{zeng_arxiv24_TDPO} (2024)}, \mbox{UltraGen~\cite{yun_arxiv25_UltraGen} (2025)}, \newline \mbox{VA-DPO~\cite{kim_arxiv26_VA-DPO} (2026)}, \mbox{Value Profiles~\cite{poole_emnlp26_ValueProfiles} (2026)} \\
+\bottomrule
+\end{surveytblr}
+\end{table}

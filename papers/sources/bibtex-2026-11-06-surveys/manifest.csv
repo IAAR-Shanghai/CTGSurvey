@@ -1,0 +1,2 @@
+title,key,target_file,action,source_type,export_url,export_locator,source_key,catalog_year,citation_year,omitted_fields,fallback_reason,export_sha256,archived_metadata_sha256,verified_on
+Deep Learning for Text Style Transfer: A Survey,jin_cl22_StyleTransferSurvey,others.bib,add,official,https://aclanthology.org/2022.cl-1.6.bib,,jin-etal-2022-deep,2022,2022,,,275476f2c150ca6dfdd0a2f4dfbb1b4d3da36ac24c0a23c2ef3572ffe0e56b5f,275476f2c150ca6dfdd0a2f4dfbb1b4d3da36ac24c0a23c2ef3572ffe0e56b5f,2026-11-06

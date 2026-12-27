@@ -27,10 +27,6 @@
   Chenyang Zhang, Jiayi Lin, Haibo Tong, et al.\
   *Tongji University · TrustNLP*
 
-- **[DiffLM: Controllable Synthetic Data Generation via Diffusion Language Models](https://aclanthology.org/2025.findings-acl.1061/)**\
-  Ying Zhou, Xinyao Wang, Yulei Niu, et al.\
-  *University of Chinese Academy of Sciences; Institute of Software, Chinese Academy of Sciences; ByteDance · Findings of ACL*
-
 - **[LingConv: An Interactive Toolkit for Controlled Paraphrase Generation with Linguistic Attribute Control](https://aclanthology.org/2025.emnlp-demos.4/)**\
   Mohamed Elgaar, Hadi Amiri\
   *University of Massachusetts Lowell · EMNLP*
@@ -73,15 +69,15 @@
   Chufan Shi, Deng Cai, Yujiu Yang\
   *Tsinghua University · arXiv*
 
+- **[Word Embeddings Are Steers for Language Models](https://arxiv.org/abs/2305.12798v2)**\
+  Chi Han, Jialiang Xu, Manling Li, et al.\
+  *University of Illinois Urbana-Champaign · ACL*
+
 ## 2023
 
 - **[Click: Controllable Text Generation with Sequence Likelihood Contrastive Learning](https://aclanthology.org/2023.findings-acl.65/)**\
   Chujie Zheng, Pei Ke, Zheng Zhang, et al.\
   *Tsinghua University · Findings of ACL*
-
-- **[Controlled Text Generation with Hidden Representation Transformations](https://aclanthology.org/2023.findings-acl.602/)**\
-  Vaibhav Kumar, Hana Koorehdavoudi, Masud Moshtaghi, et al.\
-  *University of California, Los Angeles · Findings of ACL*
 
 - **[Controlled text generation with natural language instructions](https://dl.acm.org/doi/10.5555/3618408.3620203)**\
   Wangchunshu Zhou, Yuchen Eleanor Jiang, Ethan Wilcox, et al.\
@@ -103,10 +99,6 @@
   Jin Myung Kwak, Minseon Kim, Sung Ju Hwang\
   *Korea Advanced Institute of Science and Technology (KAIST) · ACL*
 
-- **[Seen to Unseen: Exploring Compositional Generalization of Multi-Attribute Controllable Dialogue Generation](https://aclanthology.org/2023.acl-long.793/)**\
-  Weihao Zeng, Lulu Zhao, Keqing He, et al.\
-  *Beijing University of Posts and Telecommunications · ACL*
-
 - **[Toward Unified Controllable Text Generation via Regular Expression Instruction](https://aclanthology.org/2023.ijcnlp-main.1/)**\
   Xin Zheng, Hongyu Lin, Xianpei Han, et al.\
   *Institute of Software, Chinese Academy of Sciences · IJCNLP-AACL*
@@ -117,9 +109,9 @@
   Junxian He, Wojciech Kryscinski, Bryan McCann, et al.\
   *Carnegie Mellon University; Salesforce Research · EMNLP*
 
-- **[DisCup: Discriminator Cooperative Unlikelihood Prompt-tuning for Controllable Text Generation](https://aclanthology.org/2022.emnlp-main.223/)**\
-  Hanqing Zhang, Dawei Song\
-  *Beijing Institute of Technology · EMNLP*
+- **[FAST: Improving Controllability for Text Generation with Feedback Aware Self-Training](https://arxiv.org/abs/2210.03167)**\
+  Junyi Chai, Reid Pryzant, Victor Ye Dong, et al.\
+  *Microsoft · arXiv*
 
 - **[Finetuned Language Models are Zero-Shot Learners](https://openreview.net/forum?id=gEZrGCozdqR)**\
   Jason Wei, Maarten Bosma, Vincent Zhao, et al.\

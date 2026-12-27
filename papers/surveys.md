@@ -33,6 +33,12 @@
   Michela Lorandi, Anya Belz\
   *Dublin City University · WASSA*
 
+## 2022
+
+- **[Deep Learning for Text Style Transfer: A Survey](https://aclanthology.org/2022.cl-1.6/)**\
+  Di Jin, Zhijing Jin, Zhiting Hu, et al.\
+  *Amazon; Max Planck Institute for Intelligent Systems; ETH Zurich; University of California San Diego; University of Waterloo; University of Michigan · Computational Linguistics*
+
 ## 2021
 
 - **[Conditional Text Generation for Harmonious Human-Machine Interaction](https://dl.acm.org/doi/10.1145/3439816#core-collateral-purchase-access)**\

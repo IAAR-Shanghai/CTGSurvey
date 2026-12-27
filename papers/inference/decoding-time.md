@@ -109,17 +109,9 @@
   Yifan Wang, Vera Demberg\
   *Saarland University · EMNLP*
 
-- **[TARA: Token-level Attribute Relation Adaptation for Multi-Attribute Controllable Text Generation](https://aclanthology.org/2024.findings-emnlp.734/)**\
-  Yilin Cao, Jiahao Zhao, Ruike Zhang, et al.\
-  *Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences · Findings of EMNLP*
-
 - **[Uncertainty is Fragile: Manipulating Uncertainty in Large Language Models](https://arxiv.org/abs/2407.11282)**\
   Qingcheng Zeng, Mingyu Jin, Qinkai Yu, et al.\
   *Rutgers University · arXiv*
-
-- **[Word Embeddings Are Steers for Language Models](https://arxiv.org/abs/2305.12798v2)**\
-  Chi Han, Jialiang Xu, Manling Li, et al.\
-  *University of Illinois Urbana-Champaign · ACL*
 
 ## 2023
 
@@ -320,10 +312,6 @@
 - **[MEGATRON-CNTRL: Controllable Story Generation with External Knowledge Using Large-Scale Language Models](https://aclanthology.org/2020.emnlp-main.226/)**\
   Peng Xu, Mostofa Patwary, Mohammad Shoeybi, et al.\
   *The Hong Kong University of Science and Technology · EMNLP*
-
-- **[Plug and Play Language Models: A Simple Approach to Controlled Text Generation](https://openreview.net/forum?id=H1edEyBKDS)**\
-  Sumanth Dathathri, Andrea Madotto, Janice Lan, et al.\
-  *California Institute of Technology · ICLR*
 
 - **[Plug-and-Play Conversational Models](https://aclanthology.org/2020.findings-emnlp.219/)**\
   Andrea Madotto, Etsuko Ishii, Zhaojiang Lin, et al.\

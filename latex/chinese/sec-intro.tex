@@ -1,0 +1,76 @@
+\section{引言}
+只需一段简短的提示，大语言模型（Large Language Models, LLMs）就能生成流畅的文字~\cite{zhao_arxiv23_LLMSurvey}。在金融~\cite{lee_arxiv24_surveyFinLLMs}和新闻报道~\cite{liang_arxiv24_UHGEval}等领域，作者通常还要同时满足多项要求。例如，一则财经简讯可能要列出涉及的公司，隐去个人姓名，并在限定字数内使用正式语体。即使全部达标，简讯仍可能把交易中的买卖双方弄反，也可能延续有害的刻板印象~\cite{bender_FACCT21_dangers}。可控文本生成（Controllable Text Generation, CTG）的目标是在满足指定要求的同时保持文本质量。\footnote{参考文献列表与相关资源：\url{https://github.com/IAAR-Shanghai/CTGSurvey}。安全相关示例可能包含冒犯性语言。}
+
+有些条件由用户在请求中明说，有些则隐含在应用场景中。编辑可以指定文章的写作风格~\cite{tao_arxiv24_CAT}，刊物也可能对所有稿件都有统一的风格要求。同样，用户无须在每次提问时都提醒客服助手保持礼貌。隐式条件也可能是硬性要求。例如，即使记者只要求生成摘要，编辑部也可能规定不得透露未成年人的姓名。
+
+不同要求的检查方式也不同。程序可以统计简讯的字数，剔除超出篇幅限制的草稿。判断语体是否正式则要结合语境考察措辞。“股价大幅下跌”和“股票跌惨了”描述的事件相似，语体却有差别。选择控制方法时，还要考虑模型的能力~\cite{liang_arxiv24_ICSF}、能够访问模型的哪些部分、可用的训练数据以及生成成本。本综述据此从两个角度展开，分别讨论控制对象和干预阶段。
+
+\subsection{可控文本生成的需求}
+\label{sec:ctg_dim}
+一条回复既要满足指定条件，也要解决用户的问题~\cite{zhang_ACMCS23_CTGSurvey}。按照这两项标准，同一条回复可能得到截然不同的评价。例如，客户抱怨包裹迟迟未到，客服助手如果一律回复“感谢您的联系”，语气固然礼貌，客户却仍不了解订单进展。告知客户预计送达时间和退款申请方式，才能更直接地回应投诉。
+
+各项质量指标考查的内容也不同。流畅性关注文字读起来是否自然。有用性取决于用户的具体请求，流畅的答复也可能对用户毫无帮助。多样性关注一段文字内部或多次输出之间的变化。系统把同一条建议改写十次，措辞可以丰富多样，观点却始终只有一个。这种多样性是否有用取决于任务。编辑可能希望看到同一篇报道的几种标题写法，而征求多种解决方案的用户则希望收到不同的建议。在下面的例子中，两种回答都传达了愉悦的情绪，但只有第二种回答给出了流畅的建议。第~\ref{sec:ctg_eval}~节讨论如何分别衡量条件遵循度和文本质量。
+\begin{ctgexample}[ctgcompact]{示例：情感遵循与流畅性}
+\ExampleRow{控制条件}{情感控制：保持积极、愉悦的语气}{}{}
+\ExampleRow{输入}{“我需要一些关于种番茄的建议。”}{}{}
+\ExampleRow[exampleweak]{输出 1}{“番茄好开心，阳光水分长得棒，耶！”}{\ding{55}}{愉悦；不合语法}
+\ExampleRow[examplestrong]{输出 2}{“种番茄真是一件乐事！给它们充足的阳光并定期浇水。”}{\ding{51}}{愉悦；流畅}
+\end{ctgexample}
+
+\subsection{相关综述}
+已有综述大致可分为三类（表~\ref{tab:survey}）。在通用综述中，Prabhumoye 等人~\cite{prabhumoye_COLING20_CTGSurvey}将 CTG 描述为由多个模块组成的生成流程，Guo 等人~\cite{guo_TIST21_HMI}则从情感交互和个性化交互的角度讨论 CTG。两篇综述都讨论了较早的模型架构，包括循环神经网络~\cite{rumelhart_1986_rnn}、长短期记忆网络~\cite{hochreiter_1997_lstm}、生成对抗网络~\cite{DBLP:journals/corr/RadfordMC15}和变分自编码器~\cite{kingma_arxiv13_vae}。Zhang 等人~\cite{zhang_ACMCS23_CTGSurvey}将基于 Transformer 的方法分为微调、重训练或重构、后处理三类，同时讨论表格到文本等一般生成任务和带有显式控制要求的任务。其文献覆盖截至 2022 年，第~\ref{sec:latent_manipulation}~节讨论的大部分激活引导研究发表于此后。第二类综述聚焦单一任务，包括情感控制~\cite{lorandi_WASSA23_sentimentCTG}、风格迁移~\cite{jin_cl22_StyleTransferSurvey}和可控摘要~\cite{urlana_acl24_CTSSurvey}。第三类以 Wang 等人~\cite{wang_2024_CausalCTG}的工作为代表，从因果角度分析虚假关联与属性解耦。
+
+表~\ref{tab:survey}从模型规模、控制任务、干预阶段、评估、应用和研究问题几个方面比较这些综述。有些方法涉及以往分类中的多个类别。例如，提示可以直接引导生成，也可以作为估计激活方向的样例~\cite{turner_arxiv24_actadd}。两种用法所需的模型访问权限不同。
+
+表~\ref{tab:survey}中已有综述的文献最晚覆盖至 2024 年。本文将范围扩展至 2026 年，涵盖激活引导、解码中的精确约束和扩散语言模型。我们根据要控制的文本性质划分任务，按干预阶段组织方法。对于同一项任务，可以据此比较各类方法的训练成本、所需的模型访问权限和每次请求的计算开销。我们还考察基准测试、人工评估和 LLM 评判如何衡量控制效果，以及这些评估能否反映具体应用的需求。
+\input{chinese/tables/survey}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/framework.pdf}
+\caption{综述框架。}\Description{框架图从满足控制条件和保持文本质量两个目标出发，区分内容控制与属性控制两类任务，再按干预阶段整理方法，最后概述评估、应用和研究方向。}
+\label{fig:framework}
+\end{figure}
+
+\subsection{综述范围与文献选择}
+\label{sec:survey_scope}
+本文考察生成文本需要满足的条件、实现这些条件的方法，以及研究者如何评估生成结果。我们沿用 Zhao 等人~\cite{zhao_arxiv23_LLMSurvey}对大语言模型的界定，重点关注 GPT~\cite{tom_nips20_gpt}和 Llama~\cite{touvron_arxiv23_llama}等大规模预训练语言模型。文献截止日期为 2026 年 11 月 4 日。
+
+我们以原有参考文献为起点，检索了谷歌学术（Google Scholar）、DBLP、arXiv、Web of Science 以及各主要会议的在线论文库，并核查了检索到的论文所引用的文献。检索式将“controllable text generation”“multi-attribute”“activation steering”“constrained decoding”或“instruction following”与年份和任务术语组合。例如，我们使用了 \texttt{``controllable text generation'' 2026} 和 \texttt{``constrained decoding'' 2025 grammar structured generation}。随后，我们在 ACL Anthology、OpenReview、ICLR 和 NeurIPS 会议论文集、机器学习研究论文集（Proceedings of Machine Learning Research, PMLR）或出版商网站上逐篇核对候选文献的出版记录。
+
+我们纳入的方法须针对输出文本的某项明确要求，并对生成过程施加干预。评估研究须考察输出是否满足条件、文本质量如何，或评估结果是否可靠。扩散模型采用同一标准。仅探测内部表示、仅为给定选项打分，或只生成非文本内容且未验证文本控制效果的研究不在范围内。同一研究只保留一条记录，优先采用正式发表的版本，并注明标题变更和相关报告。随文提供的补充检索记录（Supplementary Search Record）区分原始文献集和本次更新，列出了检索式、筛选决定、所选版本及文献来源。
+
+\subsection{论文结构}
+图~\ref{fig:framework}展示了全文结构。第~\ref{sec:ctg_def}~节根据第~\ref{sec:ctg_dim}~节提出的要求定义 CTG。第~\ref{sec:ctg_tasks}~节和第~\ref{sec:ctg_methods}~节分别介绍任务和方法的分类。第~\ref{sec:train_methods}~节和第~\ref{sec:infer_methods}~节分别比较训练和推理阶段的控制方法。第~\ref{sec:ctg_eval}~节讨论评估指标、人工评估、LLM 评判和基准。第~\ref{sec:ctg_app}~节介绍新闻生成、对话和降低毒性等应用。第~\ref{sec:ctg_c&a}~节分析文本质量、属性干扰、部署、评估以及扩散模型与混合控制中的研究问题。第~\ref{sec:conclusion}~节总结全文。
+
+\section{定义}
+\label{sec:ctg_def}
+\subsection{条件生成}
+对于词元序列 \(X=(x_1,\ldots,x_n)\) 和控制条件 \(C\)，自回归 Transformer~\cite{vaswani_nips17_transformer}将序列的条件概率表示为
+\begin{equation}
+P(X\mid C)=\prod_{i=1}^{n}P(x_i\mid x_{<i},C),
+\label{eq:conditional_generation}
+\end{equation}
+其中 \(x_{<i}\) 表示此前的词元。根据概率链式法则，任意序列分布都可以这样分解。自回归模型生成文本时也遵循这一顺序，给定前缀和 \(C\) 后逐个采样词元。在相同的控制条件下，扩散模型可以通过逐步去除序列表示中的噪声来生成文本~\cite{li_neurips22_DiffusionLM}。例如，指定短语可以引导模型选择下一个词元，也可以约束多个位置的同步更新。第~\ref{sec:ctg_methods}~节讨论如何让模型在训练时学会满足条件，以及如何在推理时引导生成。
+
+\subsection{表示空间中的控制}
+模型在多个层次上表示文本。控制器可以修改某一层的激活、提供给解码器的潜在编码，或扩散过程中的中间状态（第~\ref{sec:latent_manipulation}~节）。若不同属性共享部分特征，改变其中一个属性也可能影响其他属性。例如，缓和投诉信的语气时，应保留原文所述的问题和责任归属。评估时既要检查语气是否改变，也要核实这些细节是否保留。
+
+\section{可控文本生成中的任务}
+\label{sec:ctg_tasks}
+内容控制和属性控制的区别，可以用两种评论写作要求来说明。要求一条评论必须出现“优秀”一词，属于词汇要求。要求评论表达赞许，属于情感目标，即使全文没有出现“优秀”也可能满足。这两种要求可以同时存在。本文用“硬”和“软”描述约束的严格程度，这个维度独立于控制目标。硬约束规定哪些输出可以接受，软约束表达偏好。既可以用约束搜索强制包含关键词~\cite{hokamp_acl17_GBS}，也可以用能量项鼓励其出现~\cite{qin_NEURIPS22_COLD}。同样，可以把情感分类器的阈值设为硬性验收规则，但分类器仍可能误判情感。
+
+\subsection{内容控制}
+内容控制规定输出的结构、长度或措辞。例如，诗歌有形式要求~\cite{yang_acl21_fudge,zou_KDD21_Inverse-Prompting}，食谱有内容规划~\cite{liu_acl22_RecipeWithPlans}，长文本可以指定关键短语的位置~\cite{hua_emnlp20_PAIR,sasazawa_siggen23_KeywordPosition}。长度要求可以是目标长度或长度上限~\cite{chai_arxiv22_fast,juseon_acl24_instructcmp,jie_acl24_LengthPrompt}。词汇要求可以指定必须出现的词~\cite{zhang_emnlp20_POINTER,he_emnlp21_CBART}，也可以排除禁用词~\cite{lu_acl22-neurologic-AFesque}。
+
+\subsection{属性控制}
+属性控制涉及安全性、情感、风格和主题等性质，通常由分类器、读者或 LLM 评判器评估。安全要求涉及有害或歧视性内容~\cite{schick_tacl21_SD,dai_iclr24_SafeRLHF}以及隐私~\cite{bai_arxiv22_constitutionalai}。情感控制指定情感倾向~\cite{dathathri_iclr20_PPLM,zeldes_arxiv20_AuxiliaryTuning,chan_iclr21_CoCon,krause_emnlp21_gedi}。风格目标包括语域~\cite{keskar_arxiv19_Ctrl}、正式程度~\cite{upadhyay_arxiv22_DRL}、礼貌程度~\cite{saha_ijcai22_CounterGeDi,trotta_gem22_kNN-SCG}和特定作者的写作风格~\cite{tao_arxiv24_CAT}。主题控制引导文本讨论的内容~\cite{dathathri_iclr20_PPLM,chan_iclr21_CoCon}。例如，一个故事可以融合两个主题~\cite{lin_nuse21_PlugandBlend}，而无须直接点明任何一个。
+
+\section{可控文本生成方法的分类}
+\label{sec:ctg_methods}
+通过训练，可以改变模型表示条件的方式、生成文本的过程，或模型对不同输出的偏好（表~\ref{tab:classification}）。重训练与模型重构把条件纳入生成器或生成流程。微调通过更新参数或引入附加模块来适配预训练模型。强化学习和偏好优化利用奖励或比较数据调整模型行为。这些做法可以结合使用。例如，模型可以先学习示范样例，再根据偏好反馈改进。
+
+推理阶段的方法按控制器直接修改的对象划分。提示工程提供指令、示例或学习得到的上下文。潜空间操控修改内部表示。解码时干预对候选续写打分或进行筛选。文字指令只需文本接口，引导向量则需要访问选定的激活。
+
+有些方法横跨训练和推理两个阶段。软提示需要预先训练，使用时通过输入嵌入或前缀引导生成，因此归入提示工程。长度标记也可以出现在提示中，微调一节关注的是模型怎样学会解读这个标记。比较这两种方法时，需要区分训练成本和处理单次请求的成本。
+\input{chinese/tables/classification}

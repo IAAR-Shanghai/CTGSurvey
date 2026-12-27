@@ -83,6 +83,10 @@
 
 ## 2025
 
+- **[CFBench: A Comprehensive Constraints-Following Benchmark for LLMs](https://aclanthology.org/2025.acl-long.1581/)**\
+  Tao Zhang, Chenglin Zhu, Yanjun Shen, et al.\
+  *Baichuan Inc.; Peking University; Zhongguancun Academy · ACL*
+
 - **[Evaluating Text Style Transfer Evaluation: Are There Any Reliable Metrics?](https://aclanthology.org/2025.naacl-srw.41/)**\
   Sourabrata Mukherjee, Atul Kr. Ojha, John P. McCrae, et al.\
   *Charles University; University of Galway · NAACL (Student Research Workshop)*
@@ -133,6 +137,10 @@
   Yihan Chen, Benfeng Xu, Quan Wang, et al.\
   *University of Science and Technology of China; Beijing University of Posts and Telecommunications; People's Daily Online · AAAI*
 
+- **[COLLIE: Systematic Construction of Constrained Text Generation Tasks](https://proceedings.iclr.cc/paper_files/paper/2024/hash/a77eadda332b6d4a9ae1e0e4024555f2-Abstract-Conference.html)**\
+  Shunyu Yao, Howard Chen, Austin W. Hanjie, et al.\
+  *Princeton University · ICLR*
+
 - **[Controllable Text Generation in the Instruction-Tuning Era](https://arxiv.org/abs/2405.01490)**\
   Dhananjay Ashok, Barnabas Poczos\
   *Carnegie Mellon University · arXiv*
@@ -144,6 +152,14 @@
 - **[FollowBench: A Multi-level Fine-grained Constraints Following Benchmark for Large Language Models](https://aclanthology.org/2024.acl-long.257/)**\
   Yuxin Jiang, Yufei Wang, Xingshan Zeng, et al.\
   *The Hong Kong University of Science and Technology (Guangzhou); The Hong Kong University of Science and Technology; Huawei Noah’s Ark Lab · ACL*
+
+- **[InFoBench: Evaluating Instruction Following Ability in Large Language Models](https://aclanthology.org/2024.findings-acl.772/)**\
+  Yiwei Qin, Kaiqiang Song, Yebowen Hu, et al.\
+  *Tencent AI Lab; University of Central Florida; Emory University; University of Georgia; Shanghai Jiao Tong University · ACL Findings*
+
+- **[Multi-IF: Benchmarking LLMs on Multi-Turn and Multilingual Instructions Following](https://arxiv.org/abs/2410.15553)**\
+  Yun He, Di Jin, Chaoqi Wang, et al.\
+  *Meta GenAI · arXiv*
 
 - **[Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models](https://aclanthology.org/2024.emnlp-main.248/)**\
   Seungone Kim, Juyoung Suk, Shayne Longpre, et al.\

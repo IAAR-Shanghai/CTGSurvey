@@ -1,0 +1,6 @@
+queried_on,query,outcome
+2026-11-06,"""controllable text generation"" survey 2025 2026 -site:github.com -Liang",Direct related surveys checked; no broad expansion admitted after author steering.
+2026-11-06,"""Controllable Text Summarization"" survey ACL 2024",Existing official Urlana et al. 2024 entry activated.
+2026-11-06,"""text style transfer"" ""survey"" 2022 Jin",Jin et al. 2022 admitted using official ACL BibTeX; primary PDF checked.
+2026-11-06,"""diffusion language models"" ""survey"" 2025 2026","Related background retrieved but not added to the manuscript, table, or working bibliography."
+2026-11-06,"""Instruction Tuning for Large Language Models: A Survey"" bibtex","Related background retrieved but not added to the manuscript, table, or working bibliography."

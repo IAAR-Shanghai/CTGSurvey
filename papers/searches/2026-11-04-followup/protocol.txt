@@ -1,0 +1,13 @@
+Benchmark coverage follow-up, 2026-11-04
+Cutoff remains 2026-11-04.
+
+This is a targeted omission check prompted by comparison with related CSUR surveys and the previously collected evaluation papers. It supplements the initial search record rather than representing a new exhaustive database search.
+
+Executed discovery/verification expressions included:
+"InFoBench" ACL 2024
+"COLLIE" "benchmark" controllable text generation ACL
+"CFBench" benchmark paper
+"Multi-IF" benchmark paper
+"COLLIE: Systematic Construction" site:proceedings.iclr.cc
+
+Four previously absent benchmark studies were included because they explicitly assess text-generation control conditions. COLLIE is recorded under its formal ICLR 2024 version; InFoBench under Findings of ACL 2024; CFBench under ACL 2025; Multi-IF under arXiv 2024. These older omissions are eligible under the unchanged cutoff. Primary paper records and official exports are linked in screening.csv and the follow-up bibliography manifest. Institutional affiliations were checked against paper first pages. This record does not assign paper-screening counts to discovery URLs.

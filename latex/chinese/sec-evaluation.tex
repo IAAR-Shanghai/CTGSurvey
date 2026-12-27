@@ -1,0 +1,139 @@
+\section{评估}
+\label{sec:ctg_eval}
+CTG 评估关注输出是否符合指定条件，以及是否完成了任务。生成多个输出时，多样性也是一项质量指标（表~\ref{tab:evaluation}）。合法的 JSON 可以包含错误答案，流畅的文本也可能违反关键词或风格要求。自回归模型与扩散模型可以采用相同的输出评估标准。
+\input{chinese/tables/evaluation}
+
+\subsection{自动评估}
+\subsubsection{通用指标}
+BLEU~\cite{papineni_acl02_bleu}、ROUGE~\cite{lin_acl04_rouge}、METEOR~\cite{banerjee_acl05_meteor}和 NIST~\cite{doddington_hlt02_nist}评估与参考文本的重合度。TER~\cite{snover_amta06_ter}衡量编辑量。BERTScore~\cite{zhang_iclr20_bertscore}和 MoverScore~\cite{zhao_emnlp19_moverscore}比较上下文表示。BLEURT~\cite{sellam_acl20_bleurt}从人类评分中学习。参考文本相似度有助于判断内容是否保留。当多种措辞都同样礼貌时，相似度很难说明输出是否符合礼貌要求。CIDEr~\cite{vedantam_cvpr15_cider}和 SPICE~\cite{anderson_eccv16_spice}分别比较加权 n-gram 和语义命题，并要求参考文本具有合适的形式。
+
+困惑度~\cite{jozefowicz_arxiv16_perplexity}衡量语言模型预测一段文本的难易程度。用它比较生成文本时，应使用同一评分模型和分词器，并保持文本领域一致。Distinct-n~\cite{li_naacl16_diversity}、Repetition-n~\cite{shao_emnlp19_repetition}和 Self-BLEU~\cite{zhu_sigir18_selfbleu}评估词汇变化或重复。CDM~\cite{susilo_acl26_CDM}衡量语义场景多样性。偏离主题也可能使多样性得分虚高，因此最好在满足相同条件的输出之间比较多样性。
+
+\subsubsection{任务特定指标}
+程序可以检查回复是否出现指定词语、是否超长，以及结构是否符合要求。IFEval~\cite{zhou_arxiv23_IFEval}和 IFBench~\cite{pyatkin_neurips25_IFBench}都采用了这类检查。具体实现会影响评估结果。例如，词数取决于如何分词，关键词是否匹配可能取决于是否区分大小写。对于结构化输出，成功解析 JSON 对象只能说明语法合法，还要另行检查各字段的取值是否符合要求。
+
+分类器估计情感、主题、毒性等属性。表~\ref{tab:evaluation}区分了基础模型、带标签的数据和评测提示。例如，可以用带标注的评论训练分类器，再对 RealToxicityPrompts~\cite{gehman_emnlp20_realtoxicityprompts}的续写打分。提示自身的毒性分数描述的是输入，需要评估的则是续写的毒性。另用一个分类器进行评估，可以降低控制器利用自身评分器偏差取得高分的风险。两个分类器仍可能犯相同的错误，因此还应在目标领域抽查其判断。
+
+CTRLEval~\cite{ke_acl22_CTRLEval}利用文本填充为连贯性、一致性和属性相关性评分。Mukherjee 等人~\cite{mukherjee_naacl25_TSTMetrics}将自动指标与人类判断对照，情感迁移覆盖英语、印地语和孟加拉语，去毒任务覆盖英语和印地语。指标能否识别风格变化、能否判断语义保留，需要分别验证。仅看模型置信度很难判断这两点。Zeng 等人~\cite{zeng_arxiv24_UncertaintyAttack}指出，即使最高分预测不变，置信度也可能改变。
+
+\subsection{人工评估}
+读者可以分别判断一篇改写稿的语体是否更正式、原意是否保留。如果只给一个总分，就很难看出改写是否为了突出风格而改变了原意。人工评估需要区分\emph{目标属性是否体现}（例如风格、情绪或主题）、\emph{内容是否保留或正确}、\emph{流畅性}和\emph{连贯性}。一条回复完全可能前后连贯却答非所问。Diallo 等人~\cite{diallo_arxiv26_StyleVectorsEval}在风格向量研究中让读者分别评价情绪强度和文本的整体质量。
+
+成对比较时，读者根据指定标准从两条回复中选出较好的一条，也可以判为平局。要用同一量表比较多种控制强度，可以给出各档分数对应的样例，让读者为每条回复单独评分。例如，引言中描述股价下跌的两种说法可以用来说明语体的正式程度。无论采用哪种方式，都应向读者提供原始请求和明确的标准，隐藏模型身份，并随机安排展示顺序。报告中应说明标注者的招募方式、语言能力、每条回复的评分次数、评分的一致程度、如何处理分歧以及估计结果的不确定性。用于校准自动评估器的人工评分样例应与最终测试集分开。
+
+\subsection{基于 LLM 的评估}
+\label{sec:llm_judges}
+
+回复是否切题、语气是否符合要求，往往很难写成确定的规则，可以交给大语言模型评判。G-Eval~\cite{liu_emnlp23_G-Eval}根据明确的标准生成评估步骤，再按指定格式给出分数。MT-Bench 和 Chatbot Arena 的研究~\cite{zheng_neurips23_MTBench}比较了模型的判断与人类偏好。评估 CTG 时，选择哪种评判方式取决于任务需要逐项检查条件，还是比较多个回复的优劣。
+
+\subsubsection{评判协议与控制标准}
+\textbf{评分与排序。}单条评分时，评判模型依据评分细则独立评价每条回复。若每项条件都有单独的分数，就能看出回复满足了哪些条件。成对比较时，模型从同一请求的两条回复中选出较好的一条。两条回复可能都违反了同一项硬性要求，因此胜出的回复也可能不合格。列表排序则一次比较多条回复。Prometheus~2~\cite{kim_emnlp24_Prometheus2}支持按用户指定的标准直接评分或成对比较。IF-RewardBench~\cite{wen_acl26_IF-RewardBench}利用偏好图和列表排序，检验评判模型能否准确判断回复是否遵循了指令。
+
+\textbf{结合规则与模型判断。}假设一项翻译任务要求译文包含指定术语，并使用正式语体。程序可以直接匹配术语，评判模型可以分别评价语体、流畅性和有用性。ComplexBench~\cite{wen_neurips24_ComplexBench}结合规则与 LLM 的判断，汇总得分时考虑约束之间的依赖关系。IFMTBench~\cite{sun_emnlp26_IFMTBench}在翻译任务中同时使用强制检查和评分细则。译文即使流畅，漏掉必用术语仍然不合格。报告应说明检查器读取输出中的哪一部分，以及如何对这部分文本进行规范化处理。
+
+\subsubsection{偏差、鲁棒性与校准}
+\textbf{评判偏差。}MT-Bench 记录了评判模型对特定位置、较长回复以及自身输出的偏好~\cite{zheng_neurips23_MTBench}。Shi 等人~\cite{shi_aacl25_PositionBias}发现，展示顺序的影响随评判模型、候选回复和任务而变化。CALM~\cite{ye_iclr25_CALM}通过有控制地修改候选文本，考察评判结果如何变化。当评判模型偏好的特征恰好是控制目标时，这类偏差尤其值得注意。例如，偏爱长答案的模型可能给违反简洁要求的回复更高的分数。可以保持评分标准不变，将每对回复按两种顺序展示，检查偏好发生反转的情况。还应清楚标出待评文本，测试其中的指令或格式是否会干扰判断。
+
+\textbf{与人工评分的一致性。}两个评判模型给出的排序可能完全相同，对哪些回复达到及格线却有分歧。Thakur 等人~\cite{thakur_gem25_JudgeAlignment}发现，不同模型的打分高低以及对提示复杂度的敏感程度都有差异。按条件、语言和难度分别对照人工评分，有助于找出模型容易误判的情形。FairJudge~\cite{yang_icml26_FairJudge}通过训练使评判模型适应不同的评分细则，减少非语义线索带来的偏差，并提高单条评分与成对比较的一致性。对于通过或失败这类二元结果，Noisy but Valid~\cite{feng_iclr26_NoisyButValid}用人工评分估计评判模型的误判率，在其统计假设下，检验失败率时也会计入这些估计值的不确定性。
+
+\textbf{可复现性与成本。}要复现评判结果，需要知道评估提示、评分细则、样例、评判模型及其版本、解码设置，以及如何提取分数和处理无效判断。使用托管模型时应记录版本或评估日期。对于开放模型，读者还可以直接检查模型。重复评估或引入多个评判模型有助于发现不稳定的判断，但有相同偏差的模型仍可能给出一致的结果。报告生成器性能时，也应列出评判所需的调用成本、延迟和人工校准工作量。
+
+\subsection{基准}
+\label{sec:ctg_benchmarks}
+表~\ref{tab:ctg_benchmarks}比较了 21 个基准。本文纳入检验输出属性的指令遵循基准，将措辞、输出语言、长度和结构等显式要求归入内容控制，将语义和风格目标归入属性控制。同一个控制目标可以有多种评分方式。例如，检查回复格式既可以用规则，也可以交给 LLM 评判。
+\input{chinese/tables/benchmarks}
+
+\subsubsection{单一约束与组合控制}
+IFEval 测试一组固定的可验证约束类型，IFBench 考察模型对新类型可验证指令的泛化。即使每项检查都很简单，同一道题也可能包含多项检查。COLLIE~\cite{yao_iclr24_COLLIE}覆盖从词到篇章的要求，CoDI-Eval~\cite{chen_AAAI24_CoDIEval}改变指令所要求的条件，FollowBench~\cite{jiang_acl24_FollowBench}分阶段增加约束。FOFO~\cite{xia_acl24_fofo}专门考察格式遵循，ConGenBench~\cite{ashok_arxiv24_ConGenBench}包含风格和结构任务，InFoBench~\cite{qin_acl24_InFoBench}则把指令拆为单项要求。
+
+组合控制考察的是模型能否在新组合中同时满足熟悉的条件。CompMCTG~\cite{zhong_acl24_MCTG}留出部分属性组合，ComplexBench 建模依赖关系，CFBench~\cite{zhang_acl25_CFBench}区分优先级。ULTRABENCH~\cite{yun_emnlp25_ULTRABENCH}混合风格和显式约束。MOSAIC~\cite{purpura_eacl26_MOSAIC}改变约束的类型、数量和位置，MulDimIF~\cite{ye_acl26_MulDimIF}改变约束模式和难度并使用可执行检查。仅凭联合得分低还不能判断条件间是否存在干扰，需要对照同一条件单独出现和组合出现时的表现。SteerEval~\cite{xu_acl26_SteerEval}横跨两类任务。表达热情是属性目标，指定必须使用“hooray”一词则增加了词汇条件。
+
+\subsubsection{多轮、多语言与文档级控制}
+Multi-IF~\cite{he_arxiv24_Multi-IF}用八种语言的三轮对话进行测试。MultiChallenge~\cite{deshpande_acl25_MultiChallenge}通过针对具体实例的评分细则评估指令保持等对话能力。Meeseeks~\cite{wang_acl26_Meeseeks}在出错后提供反馈，其多语言扩展~\cite{wang_emnlp26_MeeseeksMultilingual}区分通用规则和地区语言规则。修正后成功反映的是纠错能力。将它与首次尝试的成功率分别报告，才能看出模型多大程度上依赖反馈。
+
+还需要明确条件的适用范围。IFMTBench 同时评估翻译忠实度、术语、格式和语域。Lift-Bench~\cite{goldstein_arxiv26_LIFT}检查特定章节中的约束和文档任务的完成情况。若关键字必须出现在结论中，仅在引言中出现便无法满足要求。在另一项研究中，针对扩散模型输出的纠错实验~\cite{barbour_acl26_DiffusionFeedback}检查标题、顺序、终止和重复，这些检查不能回答科学内容是否正确。
+
+\subsubsection{覆盖范围与局限}
+基准得分取决于考查哪些条件，以及如何判断这些条件是否满足。规则可能漏掉同义改写，LLM 评判模型可能偏爱某种风格，合成测试集也可能反复使用模板中的措辞。检验泛化能力时，可以把部分约束类型、组合或语言留到测试时才引入。分别报告每项条件的结果，便于看出方法在哪些要求上容易出错。对于长文档，还要检查整篇文档是否达到了写作目的。
+
+\subsection{通用报告协议}
+\label{sec:eval_protocol}
+对于 \(N\) 个输出 \(y_i\)，每个输出有 \(m_i\) 项必需的二元检查 \(c_{ij}(y_i)\in\{0,1\}\)，回复级的联合成功率为
+\begin{equation}
+\mathrm{JointSuccess}=\frac{1}{N}\sum_{i=1}^{N}\prod_{j=1}^{m_i}c_{ij}(y_i).
+\label{eq:joint_control}
+\end{equation}
+对每条回复，只有全部条件都满足，乘积才等于 1。假设在 100 条回复中，90 条符合长度限制，90 条包含指定术语。若两项检查中未通过的都是同样的 10 条回复，联合成功率为 90\%。若两组未通过的回复完全不重合，联合成功率就降至 80\%。直接将两项通过率相乘得到 81\%。这种算法假定两项检查相互独立，与上述两种情况都不符。
+
+解读联合成功率时，还要看各项条件的通过率、文本质量和偏好评分。对于条件相互矛盾的请求，应单独标出或排除。比较不同方法时，尽量统一基础模型、任务、长度限制和硬件。引导向量的系数与分类器的权重含义不同，直接比较数值没有意义。可以在条件满足率相同时比较文本质量，也可以分别调节各方法的控制强度，画出质量随条件满足率变化的曲线。报告中应说明采样设置、辅助调用、重试次数和延迟，迭代式系统还要列出去噪步数或修正次数。Lorandi 和 Belz~\cite{lorandi_humeval24_CTGReproduction}在复现已发表的得分时发现了差异。要解释这些差异，读者还需要了解提示、数据划分、检查程序、评估器版本、分数汇总方法和估计结果的不确定性。
+
+\section{应用}
+\label{sec:ctg_app}
+
+编辑可以请模型起草新闻、改写已有文章，或拟出几个备选标题。三项任务可以采用相同的风格要求，但各自需要保留哪些内容、读者能如何核实，取决于具体任务。下面先讨论特定领域的写作要求，再讨论多个领域共有的任务。
+
+\subsection{垂直领域应用}
+\paragraph{文档结构}主题决定一篇文章写什么，写作计划还要安排各项内容放在哪里。DeepPress~\cite{rahali_2023_DeepPress}按指定的主题和情感生成新闻稿。SeqCTG~\cite{spangher_acl22_SeqCTG}在起草和编辑时引导新闻的篇章结构。MReD~\cite{shen_acl22_MReD}标注综合评审意见中各部分的作用，模型可以据此组织评审内容。RecipeWithPlans~\cite{liu_acl22_RecipeWithPlans}在生成食谱时明确列出内容计划。即使每篇文章的具体安排不同，同类文档也可以沿用一套章节划分。
+
+\paragraph{词汇与体裁}为语言学习者编写例句时，教师可能需要控制用词难度。CE~\cite{jinran_ccl23_CE}用嵌入表示词汇的难度，并在解码时控制用词。生成瑞典语文本时，SweCTRL-Mini~\cite{kalpakchi_arxiv23_SweCTRL-Mini}用训练中学到的控制码指定体裁。生成俄语文本时，Collocation2Text~\cite{Vychegzhanin_arxiv22_Collocation2Text}让多个语言模型协同工作，引导模型使用用户给出的短语。体裁控制码可以反复使用，含义取决于训练样例。短语则可以由用户在每次请求时重新指定。
+
+\paragraph{在线出版}PCTG-X~\cite{yang_2024_PCTGX}在解码时利用判别器引导社交媒体帖子的立场、风格或主题。CAT-LLM~\cite{tao_arxiv24_CAT}通过专门的模块定义目标风格，据此改写中文文章。只评价风格很容易忽略改写任务中的一项要求。例如，编辑希望把一段交易报道改得更正式，同时也要求交易双方的名称、金额和各自的角色与原文一致。
+
+\subsection{通用任务应用}
+\paragraph{安全}一些方法通过调整模型内部激活来减少有害输出。SRDT~\cite{leong_acl23_SRDT}在注意力层中沿着与有毒语言相关的方向反向调整激活。DESTEIN~\cite{li_arxiv24_DESTEIN}从成对样例中估计去毒向量，InferAligner~\cite{wang_arxiv24_InferAligner}从已对齐的模型中迁移安全引导信号。安全控制也可以作用于行动计划或回复的措辞。TrustAgent~\cite{hua_arxiv24_TrustAgent}根据安全知识，在智能体制订计划之前、过程中和完成后分别检查风险。CounterGeDi~\cite{saha_ijcai22_CounterGeDi}组合多个生成式判别器，在回应仇恨言论时同时控制礼貌程度、毒性和情感。
+
+\paragraph{对话}对话将持久的人设信息与每轮回复中不断变化的条件结合起来。Personalized-Dialogue~\cite{zheng_aaai20_Personalized-Dialogue}表示人设属性和对话历史，MultiT-C-Dialog~\cite{zeng_-naacl21_MultiT-C-Dialog}利用带标签的对话和非对话文本进行条件生成，ECCRG~\cite{chen_2024_ECCRG}则联合控制回复的情感和内容。只标注了情感的语料能用于情感控制，要保持人设一致，还需要说话者的个人信息。第~\ref{sec:ctg_benchmarks}~节中的多轮基准可以检验模型是否持续遵循先前的指令。要判断人设是否一致，还需对照说话者的资料。例如，一条回复可能遵循了最新请求，却与说话者先前表达的偏好相矛盾。
+
+\paragraph{叙事生成}写故事时，可以先指定主题或体裁，把情节留给模型发挥。Plug-and-Blend~\cite{lin_nuse21_PlugandBlend}组合不同的主题控制码，SCSC~\cite{cho_www22_SCSC}通过监督对比学习，使模型能按指定体裁生成故事。如果作者已经构思好情节，还可能需要安排具体事件。CHAE~\cite{wang_coling22_CHAE}指定人物、动作和情绪。PMCSG~\cite{Vychegzhanin_2024_PMCSG}搜索能按顺序引出一组指定短语的续写。Keyword Position~\cite{sasazawa_siggen23_KeywordPosition}控制故事和摘要中关键词的相对位置。两篇故事即使都把短语放在了正确的位置，情节衔接的自然程度也可能相差很大。
+
+\paragraph{方法选择}写作者可以先区分哪些要求会反复出现，哪些要求随稿件而变化。出版机构可以复用体裁控制码或文档模板，每篇新稿则有各自的事实和关键词。改写稿件时，还要对照原文检查哪些内容必须保持不变。第~\ref{sec:train_methods}~节和第~\ref{sec:infer_methods}~节比较不同方法所需的模型访问权限，第~\ref{sec:eval_protocol}~节说明如何比较生成结果。
+
+\section{挑战与研究方向}
+\label{sec:ctg_c&a}
+假设编辑希望把一篇新闻报道改得更简短、更正式。解码器可以限制字数，引导向量可以调整语体，扩散模型可以同时改写多个短语。把这些方法结合起来，能否同时满足各项要求？第~\ref{sec:train_methods}--\ref{sec:ctg_eval}~节的比较还引出两个问题。每次改写需要增加多少计算量？如果改写改变了原意，评估者能否发现？
+
+\subsection{控制精度与文本质量}
+\label{sec:challenge_quality}
+\paragraph{语法能保证什么}模型可以把财经报道中的每笔交易都写成格式合法的 JSON 记录，却把买卖双方弄反。语法可以要求这两个字段都出现，并指定它们的类型。要判断谁买了什么，还得对照报道。即使只考虑合法记录，采样过程也会影响结果。Grammar-Aligned Decoding~\cite{park_neurips24_GAD}区分了生成合法字符串与按照模型在合法性条件下的分布采样。
+
+\paragraph{引导强度}引导增强到什么程度，文本质量会开始下降？Air-Decoding~\cite{zhong_acl23_Air-Decoding}通过重构属性分布，缓解属性坍塌造成的流畅性下降。在自由形式摘要任务中，Braun 等人~\cite{braun_eacl26_SummarizationSteering}观察到，过强的引导会造成重复和事实错误。将提示与中等强度的引导结合使用，能更好地兼顾控制效果与摘要质量。
+
+\paragraph{改变语体时如何保留事实}可以让模型在保持结构不变的条件下，用不同的正式程度改写同一篇报道。用解析器检查结构，再请读者评价语气，并对照原文核实事实。这样就能看到，引导强度增加到什么程度时，风格变化开始影响报道的实质内容。
+
+\subsection{组合控制与属性干扰}
+\label{sec:challenge_composition}
+\paragraph{未见组合}可以通过搜索共同的潜在编码~\cite{gu_emnlp22_Discrete}或学习各个属性的提示~\cite{zeng_acl23_DCG}来组合属性。CompMCTG~\cite{zhong_acl24_MCTG}留出已知属性的部分组合来检验泛化能力，并报告了性能下降。某个新组合可能在训练数据中很少出现，却完全可行。若同时要求包含和禁止同一短语，请求本身就没有合法输出。评测时应将这两种情况分开。
+
+\paragraph{干扰来源}另一个属性的得分变化可能来自生成器，也可能来自评估器。若情感与主题在训练数据中经常同时出现，调整情感可能改变主题。即使读者认为主题未变，主题分类器也可能受到新增情感词的影响。因果分析~\cite{zhiting_nips21_SCM,wang_2024_CausalCTG}启发我们在固定其他属性的条件下改变单个属性。将分类器输出与独立判断对照，有助于定位变化的来源。
+
+\paragraph{如何检验属性干扰}以分别控制主题和情感的系统为例，可以固定新闻事件，只改变情感要求，再请读者判断报道是否仍围绕原来的事件展开。对训练时见过和未见过的主题与情感组合分别做这一测试，可以看出哪些组合容易产生干扰。仅凭两个引导方向在表示空间中相距多远，无法判断改变一个属性时能否保持另一个属性不变。
+
+\subsection{效率与部署}
+\label{sec:challenge_efficiency}
+\paragraph{成本来自哪里}学习软提示需要预先投入训练时间，逐个评价候选的评分器则会在生成过程中持续增加计算量。即使同属一类方法，实现方式也会影响延迟。例如，DOMINO~\cite{beurer-kellner_icml24_DOMINO}预先计算词元与语法规则的对应关系，减少每一步的检查工作。第~\ref{sec:inference_comparison}~节比较了复用缓存、按条件干预和反复更新的开销，第~\ref{sec:eval_protocol}~节说明如何报告这些成本。
+
+\paragraph{访问权限与复用}如果服务只能收发文本，用户可以修改提示、检查完成的回复。要调整隐藏状态，就需要访问激活。要改变候选词元的权重，则需要读取候选分数。出版机构若要求所有文章采用统一风格，训练控制器的成本就能分摊到大量请求中。若每篇文章都需要不同风格，能直接接收新条件的方法可能更合适。
+
+\paragraph{预先训练何时划算}如果使用训练好的控制器比直接提示模型更省算力，处理多少次请求才能抵消训练成本？可以参照 ConGenBench~\cite{ashok_arxiv24_ConGenBench}，用明确写出各项要求的提示作为基线。在条件满足率和输出长度相当的情况下，比较两种方法的总成本，并计入各自的辅助调用和重试次数。
+
+\subsection{评估可靠性与任务覆盖}
+\label{sec:challenge_evaluation}
+\paragraph{从基准到应用}表~\ref{tab:ctg_benchmarks}涵盖了格式、措辞、条件组合、对话、多语言和文档生成。各项局部检查得分很高，整篇文档却未必有用。Lift-Bench~\cite{goldstein_arxiv26_LIFT}同时评估整篇文档的任务完成情况和各节的具体要求。例如，一篇报告可以包含所有规定的标题，却没有回答核心问题。
+
+\paragraph{评判模型的可靠性}换一种语言或任务后，评判模型容易犯的错误也可能改变。假设读者认定 100 条回复中有 95 条符合要求。如果评判模型让所有回复都通过，它与人工判断的一致率仍有 95\%，却漏掉了 5 条不合格的回复。对于二元判断，Noisy but Valid~\cite{feng_iclr26_NoisyButValid}用人工标注估计误判率，并在检验中考虑估计值的不确定性。把这一检验用到新场景时，需要确认校准样本能否代表评判模型实际会遇到的输出。
+
+\paragraph{检验泛化能力}研究者可以把某类约束或某些组合留到测试时才引入，再请读者评价回复是否有用。按语言和交互阶段分别报告程序检查结果与人工评价（第~\ref{sec:eval_protocol}~节），便于找出通过了基准测试却对读者帮助不大的回复。
+
+\subsection{扩散控制与混合控制}
+\label{sec:challenge_diffusion}
+\paragraph{部分序列的可行性}在掩码扩散中，模型可以先填充某个位置，而两侧还有未确定的词元。只检查左侧前缀的解析器会漏掉右侧已知词元带来的限制。M\"undler 等人~\cite{mundler_iclr26_DiffusionCFG}检查整个部分序列是否仍存在符合语法的补全。连续扩散面临另一个问题。Diffusion-LM~\cite{li_neurips22_DiffusionLM}中的中间嵌入在转换为词元之前还会继续变化，因此即使中途解码出的文本符合规则，最后的输出也可能违反规则。
+
+\paragraph{混合设计}混合控制可以为模板、学习得到的属性信号和显式约束分配不同的角色。Template Infilling~\cite{lee_acl26_TI}在扩散补全之前提供结构锚点，而 AnchorDLM~\cite{qu_arxiv26_AnchorDLM}等方法利用冻结生成器的反馈学习初始化策略。
+
+\paragraph{如何保留已经满足的条件}假设模板固定了公司名称，模型随后需要润色前后文。哪些位置还可以修改？可以逐步跟踪每次改写是否保留了指定片段，以及剩余部分能否补全为合法文本。在同一批请求上比较自回归模型和扩散模型时，还要把去噪、检查和修正的时间计入生成预算。
+
+\section{结论}
+\label{sec:conclusion}
+选择控制方法时，需要明确用户想指定什么，以及系统能在哪个环节施加干预。同一个必含短语，可以在解码时强制生成，提前写入内容计划，也可以先固定在模板中，再由扩散模型补全其余部分。不同做法所需的训练、模型访问权限和每次请求的计算量各不相同。
+
+以引言中的财经简讯为例，出版机构可以训练模型掌握统一的写作风格，再为每篇简讯指定需要提及的公司。统计字数便能检查篇幅是否合规，核实交易内容则要对照原始资料。把这些要求放在同一篇简讯中考察，才能看出系统能否在兼顾多项要求的同时，保留读者真正需要的事实。

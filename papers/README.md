@@ -5,7 +5,7 @@
 
 ## Training Stage
 
-- [Retraining](training/retraining.md)
+- [Retraining and Model Redesign](training/retraining.md)
 - [Fine-Tuning](training/fine-tuning.md)
 - [Reinforcement Learning and Preference Optimization](training/reinforcement-learning.md)
 
@@ -22,6 +22,6 @@
 
 ## Resources
 
-[Catalog](catalog.csv) · [Additional BibTeX](references.bib) · [Framework](FRAMEWORK.md)
+[Catalog](catalog.csv) · [Manuscript BibTeX](searches/references.bib) · [Framework](FRAMEWORK.md)
 
-[Search record](searches/2026-11-04/protocol.md) · [Maintenance](MAINTENANCE.md) · [Corrections](CHANGELOG.md)
+[Search record](searches/README.md) · [Maintenance](MAINTENANCE.md) · [Corrections](CHANGELOG.md)

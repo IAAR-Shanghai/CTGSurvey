@@ -1,0 +1,28 @@
+\begin{table}[tbp]
+\centering
+\SurveyTableCaption
+\caption{按干预对象划分的潜空间操控方法}
+\label{tab:latent_summary}
+\begin{surveytblr}{colspec={Q[wd=48pt,l] Q[wd=57pt,l] Q[wd=67pt,l] X[l]}}
+\toprule
+干预对象 & 机制 & 干预方式 & 代表性研究（年份） \\
+\midrule
+\SetCell[r=4]{l,m} 层内激活 & 优化 & 学习向量或变换 & \mbox{Latent Vectors~\cite{subramani_acl22_LatentStreeringVectors} (2022)}, \mbox{CHRT~\cite{kumar_acl23_CHRT} (2023)}, \mbox{ReFT~\cite{wu_neurips24_ReFT} (2024)}, \mbox{CAS-BiPO~\cite{doan_eacl26_SparseMediation} (2026)} \\
+\subrule{2-4}
+ & 示例提取 & 估计引导方向 & \mbox{ICV~\cite{liu_arxiv24_ICV} (2024)}, \mbox{ActAdd~\cite{turner_arxiv24_actadd} (2024)}, \mbox{Style Vectors~\cite{konen_acl24_StyleVectors} (2024)}, \mbox{CAA~\cite{rimsky_acl24_CAA} (2024)}, \mbox{Refusal Dir.~\cite{arditi_neurips24_RefusalDirection} (2024)}, \mbox{RepE~\cite{zou_arxiv25_RepE} (2025)}, \mbox{Instruction Steering~\cite{stolfo_iclr25_InstructionSteering} (2025)} \\
+\subrule{2-4}
+ & 输入条件 & 门控或约束更新 & \mbox{CAST~\cite{lee_iclr25_CAST} (2025)}, \mbox{AlphaSteer~\cite{sheng_iclr26_AlphaSteer} (2026)} \\
+\subrule{2-4}
+ & 反馈 & 动态调整或回溯 & \mbox{PPLM~\cite{dathathri_iclr20_PPLM} (2020)}, \mbox{FreeCtrl~\cite{feng_acl24_freectrl} (2024)}, \newline \mbox{FASB~\cite{cheng_neurips25_FASB} (2025)}, \mbox{PID Steering~\cite{nguyen_iclr26_PIDSteering} (2026)} \\
+\grouprule
+\SetCell[r=2]{l,m} 潜在编码 & 编辑或搜索 & 编辑或选取编码 & \mbox{GENhance~\cite{chan_nips21_GENhance} (2021)}, \newline \mbox{Intersection search~\cite{gu_emnlp22_Discrete} (2022)}, \mbox{MAGIC~\cite{liu_acl24_MAGIC} (2024)} \\
+\subrule{2-4}
+ & 先验或能量函数 & 采样得到编码 & \mbox{PriorControl~\cite{gu_emnlp23_PriorControl} (2023)}, \mbox{MacLaSa~\cite{ding_acl23_maclasa} (2023)}, \mbox{MIRACLE~\cite{lu_acl23_miracle} (2023)} \\
+\grouprule
+\SetCell[r=2]{l,m} 去噪状态 & 梯度引导 & 更新嵌入 & \mbox{Diffusion-LM~\cite{li_neurips22_DiffusionLM} (2022)} \\
+\subrule{2-4}
+ & 源文本编辑 & 噪声量或条件时长 & \mbox{EdiText~\cite{lee_acl25_EdiText} (2025)} \\
+\bottomrule
+\end{surveytblr}
+\par\smallskip{\footnotesize 同一方法可以结合多种机制。例如，CAST 用一个方向判断条件是否成立，再用另一个方向引导生成。\par}
+\end{table}

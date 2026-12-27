@@ -1,30 +1,40 @@
-\begin{table}[htbp]
+\begin{table}[tbp]
 \centering
-\caption{Summary of Surveys in Controllable Text Generation}
+\SurveyTableCaption
+\caption{Comparison of Surveys on Controllable Text Generation}
 \label{tab:survey}
-\footnotesize
-\begin{tabular}{llllllll}
-\hline
-\textbf{Surveys} &  & \textbf{\cite{prabhumoye_COLING20_CTGSurvey}} & \textbf{\cite{guo_TIST21_HMI}} & \textbf{\cite{lorandi_WASSA23_sentimentCTG}} & \textbf{\cite{wang_2024_CausalCTG}} & \textbf{\cite{zhang_ACMCS23_CTGSurvey}} & \textbf{Ours} \\ \hline
-\multirow{2}{*}{\textbf{Models}} & PLMs & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\
-& LLMs (Large-scale PLMs \cite{zhao_arxiv23_LLMSurvey}) &  &  &  & \multicolumn{1}{c}{\ding{51}} &  & \multicolumn{1}{c}{\ding{51}} \\ \hline
-\multirow{2}{*}{\textbf{Tasks}} & Abstract Attributes & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\
-& Concrete Attributes &  &  &  &  & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\ \hline
-\multirow{3}{*}{\textbf{\makecell[l]{Learning-Based Methods}}} & Training & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\
-& Fine-Tuning &  &  & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\
-& Reinforcement Learning &  &  &  &  & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\ \hline
-\multirow{3}{*}{\textbf{\makecell[l]{Unlearning Methods}}} & Input Optimization & \multicolumn{1}{c}{\ding{51}} &  &  & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\
-&  Internal Processing Manipulation &  &  &  &  &  & \multicolumn{1}{c}{\ding{51}} \\
-& Output Intervention & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} &  & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\ \hline
-\multirow{3}{*}{\textbf{\makecell[l]{Evaluation Methods}}} & General Metrics &  & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\
-& Task-specific Metrics &  & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\
-& Benchmarks &  &  &  &  &  & \multicolumn{1}{c}{\ding{51}} \\ \hline
-\multirow{2}{*}{\textbf{Applications}} & Horizontal Applications &  & \multicolumn{1}{c}{\ding{51}} &  &  & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\
-& Vertical Applications &  &  &  &  &  & \multicolumn{1}{c}{\ding{51}} \\ \hline
-\multirow{4}{*}{\textbf{\makecell[l]{Discussions}}} & Control Mechanisms in CTG & \multicolumn{1}{c}{\ding{51}}  &  &  &  &  & \multicolumn{1}{c}{\ding{51}} \\
-& Quality of Control in CTG &  &  &  & \multicolumn{1}{c}{\ding{51}}  &  & \multicolumn{1}{c}{\ding{51}} \\
-& Challenges in Current Methods & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\
-& Future Research Directions &  & \multicolumn{1}{c}{\ding{51}} &  & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} & \multicolumn{1}{c}{\ding{51}} \\ \hline
-\textbf{Cutoff Year for References} &  & 2020 & 2020 & 2022 & 2023 & 2022 & \textbf{2024} \\ \hline
-\end{tabular}
+\begin{surveytblr}{colspec={X[1.4,l] X[2.85,l] *{8}{X[0.75,c]}}}
+\toprule
+\SetCell[c=2]{l} Dimension &  & \cite{prabhumoye_COLING20_CTGSurvey} & \cite{guo_TIST21_HMI} & \cite{lorandi_WASSA23_sentimentCTG} & \cite{wang_2024_CausalCTG} & \cite{zhang_ACMCS23_CTGSurvey} & \cite{jin_cl22_StyleTransferSurvey} & \cite{urlana_acl24_CTSSurvey} & Ours \\
+\midrule
+\SetCell[r=2]{l,m} Models & PLMs & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & LLMs (large-scale PLMs) &  &  &  & \ding{51} &  &  & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=2]{l,m} Tasks & Attribute control & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & Content control &  &  &  &  & \ding{51} &  & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=3]{l,m} Training-stage methods & Retraining & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & Fine-tuning &  &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & Reinforcement learning &  &  &  &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=3]{l,m} Inference-stage methods & Prompt engineering & \ding{51} &  &  & \ding{51} & \ding{51} &  & \ding{51} & \ding{51} \\
+ & Latent space manipulation &  &  &  &  &  & \ding{51} &  & \ding{51} \\
+ & Decoding-time intervention & \ding{51} & \ding{51} & \ding{51} &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=3]{l,m} Evaluation & General metrics &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & Task-specific metrics &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & Benchmarks &  &  &  &  &  & \ding{51} & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[r=2]{l,m} Applications & General tasks &  & \ding{51} &  &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & Domain-specific tasks &  &  &  &  &  &  &  & \ding{51} \\
+\grouprule
+\SetCell[r=4]{l,m} Discussion & Control mechanisms & \ding{51} &  &  &  &  & \ding{51} & \ding{51} & \ding{51} \\
+ & Control quality &  &  &  & \ding{51} &  & \ding{51} & \ding{51} & \ding{51} \\
+ & Current challenges & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+ & Future directions &  & \ding{51} &  & \ding{51} & \ding{51} & \ding{51} & \ding{51} & \ding{51} \\
+\grouprule
+\SetCell[c=2]{l} Reference cutoff year &  & 2020 & 2020 & 2022 & 2023 & 2022 & 2021 & 2024 & 2026 \\
+\bottomrule
+\end{surveytblr}
+\par\smallskip{\footnotesize A check marks substantive coverage. This survey covers literature available by November~4, 2026. LLMs follow the large-scale PLM definition in~\cite{zhao_arxiv23_LLMSurvey}.\par}
 \end{table}

@@ -1,0 +1,27 @@
+{
+  "records": [
+    {
+      "key": "yao_iclr24_COLLIE",
+      "export_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/a77eadda332b6d4a9ae1e0e4024555f2-Bibtex-Conference.bib",
+      "fields_match": true
+    },
+    {
+      "key": "qin_acl24_InFoBench",
+      "export_url": "https://aclanthology.org/2024.findings-acl.772.bib",
+      "fields_match": true
+    },
+    {
+      "key": "zhang_acl25_CFBench",
+      "export_url": "https://aclanthology.org/2025.acl-long.1581.bib",
+      "fields_match": true
+    },
+    {
+      "key": "he_arxiv24_Multi-IF",
+      "export_url": "https://arxiv.org/bibtex/2410.15553",
+      "fields_match": true
+    }
+  ],
+  "total_keys": 301,
+  "all_old_entries_preserved": true,
+  "duplicate_titles": 0
+}

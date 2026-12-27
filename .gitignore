@@ -1,2 +1,5 @@
 __pycache__/
 *.py[cod]
+
+/latex/build/
+/papers/sources/bibtex-*/acm-export-http403.html

@@ -1,8 +1,21 @@
 # Literature Catalog Corrections
 
+## Bilingual survey and reading catalog
+
+Aligned the catalog with the survey tables for PPLM, CHRT, latent code search, DCG, DisCup, TARA, LM-Steer, FAST, and DiffLM. The notes retain secondary mechanisms for hybrid methods. The [search record](searches/README.md) links the bibliography, source checks, and dated screening files.
+
+## Related surveys on 2026-11-06
+
+Added the text style transfer survey by Jin et al. (2022) and retained the entry for the controllable summarization survey by Urlana et al. (2024). The literature cutoff remains November 4, 2026.
+
+## Benchmark coverage follow-up on 2026-11-04
+
+Added COLLIE (ICLR 2024), InFoBench (ACL Findings 2024), CFBench (ACL 2025), and Multi-IF (arXiv 2024), bringing the reading catalog to 257 records. All four use official BibTeX exports and the established manuscript key convention. Updated the evaluation reading page and supplemental bibliography; complete author lists and publication-time institutions are retained. Source exports are archived separately in [the follow-up manifest](sources/bibtex-2026-11-04-followup/manifest.csv).
+
+
 ## BibTeX synchronization on 2026-11-04
 
-Imported the literature update into the manuscript workspace's eight existing `CTG_Survey__CSUR_/bib/` category files: 107 additions and eight refreshed entries, preserving every existing manuscript citation key. The 115 source records comprise 111 official exports, one DBLP export and three Crossref exports.
+Imported the literature update into the [eight bibliography files](../latex/bib/): 107 additions and eight refreshed entries, preserving every existing manuscript citation key. The 115 source records comprise 111 official exports, one DBLP export and three Crossref exports.
 
 New keys follow `surname_venueYY_Method`; the reading catalog and supplemental bibliography use the same keys. Replaced the earlier provisional supplemental records with exported citations. Preserved the source entry types, complete author lists and bibliographic fields, omitting abstract and keyword fields. Export-year differences for six revised arXiv papers are recorded separately from first-release years.
 

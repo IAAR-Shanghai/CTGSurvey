@@ -1,0 +1,108 @@
+\section{推理阶段方法}
+\label{sec:infer_methods}
+推理阶段方法在生成器权重固定时控制输入、内部表示或词元选择。一些方法需要预先训练控制器或专门训练生成器。下面分别讨论准备成本与生成时施加控制的成本。
+
+\subsection{提示工程}
+提示可以通过指令、示例或学习得到的表示来指定条件~\cite{wan_arxiv23_promptSurvey}。硬提示由离散词元构成，软提示则提供连续嵌入或逐层前缀（表~\ref{tab:prompt_summary}）。这里的“硬”和“软”描述提示的表示形式。两者都可以表达字数上限等强制要求，但仅凭提示不能保证模型遵守要求。文字指令可以在一次会话中反复修改，学习连续提示则需要优化并访问相应表示。
+\input{chinese/tables/prompt-engineering}
+
+\subsubsection{硬提示}
+用户可以改写指令，也可以像 URIAL~\cite{lin_iclr24_URIAL}那样提供示例。为了控制对话行为，DAs~\cite{ramirez_sigdial23_DAs}根据少量示例生成多条回复，再对候选回复排序。利用概率上下文无关文法，还可以生成同时指定多种属性的自然语言指令~\cite{zhang_SEM23_PCFG}。AutoPrompt~\cite{shin_emnlp20_Autoprompt}利用梯度在掩码语言模型中搜索触发词元。这个例子说明，构造和使用提示所需的模型权限可以不同。使用时只需输入词元，搜索时则需要访问模型梯度。
+
+提示还可以指定内容出现的位置。MarkerGen~\cite{yuan_acl25_MarkerGen}借助长度标记和外部工具分阶段引导生成。在扩散模型中，Template Infilling~\cite{lee_acl26_TI}先固定部分内容，再由模型补全空缺。S3~\cite{xiong_iclr26_S3}直接在输出中放入结构模板。提示引导扩散~\cite{mirbeygi_wnut25_PromptGuidedDiffusion}则通过交叉注意力让模型在去噪时读取文字指令，无须事先为每段内容指定位置。
+
+\subsubsection{软提示}
+软提示可以在模型的不同位置提供上下文。Prompt Tuning~\cite{lester_emnlp21_PromptTuning}学习输入嵌入，P-Tuning~\cite{liu_arxiv21_PTuning}引入提示编码器，Prefix-Tuning~\cite{li_acl21_PrefixTuning}在每一层加入前缀。T5 软提示~\cite{senadeera_arxiv22_T5CTG}同时作用于编码器和解码器。提示内容还可以根据目标属性或用户偏好调整。Attribute Alignment~\cite{yu_emnlp21_AttributeAlignment}将属性表示转换成模型能通过注意力机制读取的形式。UCTG~\cite{li_coling25_UCTG}在查询补全任务中学习反映用户偏好的提示。
+
+判别器既可以用来预先训练提示，也可以在生成途中帮助调整提示。DisCup~\cite{zhang_emnlp22_discup}利用判别器和非似然目标训练提示，PPP~\cite{ajwani_arxiv24_PPP}根据分类器的反馈训练提示嵌入。两者学到的提示都可供多次请求复用。Prompt-PPC~\cite{wang_GEM23_PPC}则根据已经生成的内容实时更新提示参数，以便在文本偏离目标时及时调整。
+
+当用户同时指定多个属性时，还要考虑如何调节各个属性的影响。Contrastive Prefixes~\cite{qian_acl22_ContrastivePrefixes}从样例差异中学习属性信号，DCG~\cite{zeng_acl23_DCG}学习解耦不同属性的提示。组合多个前缀时，Tailor~\cite{yang_acl23_Tailor}采用掩码和重新索引，Prompt Gating~\cite{huang_acl23_PromptGating}调节各层中不同前缀的贡献，TARA~\cite{cao_emnlp24_TARA}则随着词元生成动态调整各属性的相对权重。
+
+\subsection{潜空间操控}
+\label{sec:latent_manipulation}
+要改变一段文字的情感倾向，可以调整某一层的激活，为解码器选择潜在编码，也可以引导去噪过程中间状态的更新。表~\ref{tab:latent_summary}按生成时直接干预的表示对方法分组。
+\input{chinese/tables/latent-space}
+
+\subsubsection{激活引导}
+给定隐藏状态 \(h\)、引导方向 \(v\) 和强度 \(\alpha\)，一种常用的加性干预为
+\begin{equation}
+h'=h+\alpha v.
+\label{eq:activation_steering}
+\end{equation}
+Latent Steering Vectors~\cite{subramani_acl22_LatentStreeringVectors}通过优化 \(v\) 提高目标句子的似然。CAS-BiPO~\cite{doan_eacl26_SparseMediation}在激活维度上学习稀疏掩码。CHRT~\cite{kumar_acl23_CHRT}和 ReFT~\cite{wu_neurips24_ReFT}学习对当前状态的变换。即使引导强度相同，变换产生的更新量也可以随输入而变化。
+
+也可以从样例中估计引导方向。ActAdd~\cite{turner_arxiv24_actadd}对比两个提示产生的激活，对比激活加法（CAA）~\cite{rimsky_acl24_CAA}则对多组样例的激活差取平均。上下文向量（ICV）方法~\cite{liu_arxiv24_ICV}把输入 \(x\) 的最后一个词元在各层的激活拼接成 \(H(x)\)。给定成对示例 \((x_i,y_i)\)，该方法提取差向量 \(H(y_i)-H(x_i)\) 的第一主成分方向，再把相应片段施加到各层。Style Vectors~\cite{konen_acl24_StyleVectors}按风格聚合激活，指令引导~\cite{stolfo_iclr25_InstructionSteering}则比较同一请求带有和不带指定指令时的激活。
+
+让模型拒绝有害请求的引导向量，也可能使它拒绝正常请求。CAST~\cite{lee_iclr25_CAST}只在检测到特定的激活模式时施加引导。AlphaSteer~\cite{sheng_iclr26_AlphaSteer}在训练时限制引导对正常输入的影响。另一些方法会在生成过程中动态调整引导。每生成一个词元，Plug and Play Language Models（PPLM）~\cite{dathathri_iclr20_PPLM}就利用属性模型的梯度，调整注意力缓存中的键和值。FreeCtrl~\cite{feng_acl24_freectrl}跟踪已生成的词元，调整前馈网络中部分值向量的权重。FASB~\cite{cheng_neurips25_FASB}在文本偏离目标时可以回溯。PID Steering~\cite{nguyen_iclr26_PIDSteering}则累积各层的误差。Braun 等人~\cite{braun_eacl26_SummarizationSteering}发现，在摘要任务中，引导过强会导致重复和事实错误。
+
+\subsubsection{潜在编码操控}
+在解码器生成第一个词元之前，就可以用潜在编码指定一段文字的多种性质。GENhance~\cite{chan_nips21_GENhance}先对样例编码，再修改其中表示目标属性的部分。为了组合多个属性，Gu 等人~\cite{gu_emnlp22_Discrete}寻找一个与各个目标属性的样例都接近的编码。MAGIC~\cite{liu_acl24_MAGIC}先分离不同属性的影响因素，再组合这些因素来引导搜索。后两种方法都把选出的编码作为前缀传给解码器。
+
+另一种做法是从以目标属性为条件的分布中采样编码。PriorControl~\cite{gu_emnlp23_PriorControl}把属性分布映射到高斯先验空间，在其中采样后再做逆变换。MacLaSa~\cite{ding_acl23_maclasa}和 MIRACLE~\cite{lu_acl23_miracle}将属性分数组合为能量函数，通过求解常微分方程进行采样。MacLaSa 在紧凑的变分空间中采样。MIRACLE 根据对话历史构造先验分布，能量函数只对个性化属性打分。连贯性和流畅性由研究者在回复生成后另行评估。
+
+\subsubsection{去噪过程中的控制}
+扩散模型从带噪的文本表示出发，逐步去噪。Diffusion-LM~\cite{li_neurips22_DiffusionLM}利用分类器的梯度引导中间词嵌入的更新。在 EdiText~\cite{lee_acl25_EdiText}中，目标属性决定改写的方向，改写幅度则取决于去噪过程中如何使用原文。粗粒度编辑方法 EdiText-CE 从加噪后的原文编码开始去噪。细粒度编辑方法 EdiText-FE 在最初几步以原文编码为条件，随后改用模型自身的预测作为条件，即采用自条件机制。
+
+在 EdiText-CE 中，起始时间步越大，加入的噪声越多。原作者要求模型把语气消极的 Enron 邮件改写成语气积极的邮件。当起始时间步从 175 增至 225 时，改写后被分类器判为正面的邮件比例从 56\% 升至 90\%，与原文的 BERTScore 则从 0.9257 降至 0.8464~\cite[表~3]{lee_acl25_EdiText}。
+
+\subsection{解码时干预}
+在早期综述中，Zhang 等人~\cite{zhang_ACMCS23_CTGSurvey}将 PPLM 和 FUDGE 一同归入\emph{后处理}。两种方法都在解码时引导生成，无须更新生成器的权重。本文按干预位置区分二者。PPLM 修改注意力缓存（第~\ref{sec:latent_manipulation}~节）。FUDGE 直接调整候选词元的概率，属于本文所说的\emph{解码时干预}。这一类还包括直接筛选或修改候选续写的方法（表~\ref{tab:decoding-time}）。
+\input{chinese/tables/decoding-time}
+
+\subsubsection{分类器与奖励引导}
+FUDGE~\cite{yang_acl21_fudge}直接调整候选词元的概率。对每个候选词元，分类器先读取接入该词元后的前缀，再估计最终生成的文本具有目标属性的概率。对于属性 \(a\) 和候选词元 \(x_i\)，有
+\begin{equation}
+P(x_i\mid x_{<i},a)\propto P(a\mid x_{\leq i})P(x_i\mid x_{<i}).
+\label{eq:future_guidance}
+\end{equation}
+右侧第一项由分类器估计，第二项由生成器给出，因此 FUDGE 无须通过生成器反向传播（图~\ref{fig:pplm_vs_fudge}）。Yang 和 Klein~\cite[表~2]{yang_acl21_fudge}选取莎士比亚的 154 首十四行诗，给出每首诗的倒数第二行，让两个模型分别续写最后一行。FUDGE 的续写中有 44\% 同时满足格律、押韵和句末标点要求。为这项任务改造的 PPLM 对格律和押韵预测不准，没有一条续写通过全部三项检查。在自动语法评估中，PPLM 的平均分为 0.54，高于 FUDGE 的 0.44。
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.7\textwidth]{figures/pplm_vs_fudge.pdf}
+\caption{PPLM 中的激活更新与 FUDGE 中的概率重加权。}\Description{对于同一前缀，PPLM 根据分类器的梯度调整内部激活。FUDGE 保持这些激活不变，根据分类器的预测调整候选词元的概率。}
+\label{fig:pplm_vs_fudge}
+\end{figure}
+
+解码器需要预测候选文本的哪些性质？CAIF~\cite{sitdikov_arxiv22_CAIF}和 DASC~\cite{zhang_emnlp23_DASC}对文本属性打分，DASC 还可以在对话中对属性嵌入进行插值，以组合多个目标。CriticControl~\cite{kim_acl23-CriticControl}估计选择某个词元的价值，RAD~\cite{deng_acl23_rad}用奖励模型为续写打分，MIL-Decoding~\cite{zhang_acl23_MIL-Decoding}估计词元的毒性。SF-GEN~\cite{cao_arxiv23_SF-GEN}利用后继特征，将对后续文本的预测与特定任务的奖励分开。拿到分数后，BeamR~\cite{landsman_acl22_beamr}据此调整束搜索中各个候选的权重，Controlled Decoding~\cite{mudgal_nips23_Controlled-Decoding}则据此选择前缀。ScoPE~\cite{yu_acl24_ScoPE}训练编辑器修改上下文，从而影响后续词元的生成。
+
+在完整样例上训练的预测器面对不完整或陌生的输入时可能不够可靠。Gemini~\cite{liu_arxiv22_Gemini}处理训练与推理之间的失配，NADO~\cite{meng_NIPS22_NADO}学习词元级引导，ILC~\cite{zheng_acl23_ILC}研究提示分布的变化。CAT-PAW~\cite{gu_acl22-CAT-PAW}按位置调整控制器的影响，ECO~\cite{shin_emnlp25_ECO}则利用熵进行调节。在扩散生成中，SSD-LM~\cite{han_acl23_SSD-LM}将分类器梯度施加到词元块的预测 logits 上，CtrlDiff~\cite{huang_arxiv25_CtrlDiff}将分类器引导与动态块大小相结合。
+
+\subsubsection{形式化约束引导}
+规则既可以引导搜索，也可以直接排除候选。网格束搜索~\cite{hokamp_acl17_GBS}跟踪已满足的词汇约束，NeuroLogic~\cite{lu_acl21_neurologic,lu_acl22-neurologic-AFesque}处理词汇约束的逻辑组合，DECIDER~\cite{xu_arxiv24_DECIDER}将一阶逻辑推理器的评分与模型预测结合。仅用规则给续写排序时，仍可能选中违规候选。语法约束解码~\cite{geng_emnlp23_GrammarDecoding}按合法性筛选续写。DCCD~\cite{reddy_icml26_DCCD}先生成不受约束的语义草稿，再按约束生成最终文本。
+
+语法规则通常按字符定义，而模型的一个词元可能包含多个字符。解码器必须判断解析器能否接受整个词元。DOMINO~\cite{beurer-kellner_icml24_DOMINO}将预计算与投机解码结合起来。SynCode~\cite{ugare_tmlr25_SynCode}预先构建语法掩码，CFGZIP~\cite{sullivan_emnlp26_CFGZIP}压缩词元搜索空间。XGrammar~\cite{dong_mlsys25_XGrammar}提前检查部分词元，在模型运行的同时完成其余语法检查。XGrammar-2~\cite{li_cais26_XGrammar2}在不同的动态结构间复用缓存。Gram2Token~\cite{hua_icml26_Gram2Token}在 GPU 上计算解析器的状态转移。在掩码扩散中，新填入的位置两侧都可能留有空缺。M\"undler 等人~\cite{mundler_iclr26_DiffusionCFG}检查的是整条序列是否还存在符合语法的补全方式。
+
+\subsubsection{类条件模型与专家模型}
+生成模型也可以提供属性分数。GeDi~\cite{krause_emnlp21_gedi}分别计算候选前缀在目标类别与相反类别下的似然，再结合类别先验应用贝叶斯法则。FUDGE 直接学习预测最终是否达标，GeDi 根据类条件似然计算后验概率。DExperts~\cite{liu_acl21_DExperts}则组合基础模型、专家模型和反专家模型的 logits，分别记为 \(z_i,z_i^{+},z_i^{-}\)，得到
+\begin{equation}
+\widetilde P(x_i\mid x_{<i})=\operatorname{softmax}\!\left(z_i+\alpha(z_i^{+}-z_i^{-})\right),
+\label{eq:expert_guidance}
+\end{equation}
+其中 \(\alpha\) 控制引导强度。MaRCo~\cite{hallinan_acl23_MARCO}利用专家对比改写有毒文本，模型算术~\cite{dekoninck_iclr24_Arithmetic}推广了组合模型分数的方式。Air-Decoding~\cite{zhong_acl23_Air-Decoding}利用学到的前缀获取属性分布，并在强控制损害流畅性时重新平衡该分布。独立专家需要额外运行模型，前缀则允许在不同上下文下复用生成器。图~\ref{fig:gedi_vs_dexperts_vs_preadd}比较了这些接口。
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/gedi_vs_dexperts_vs_preadd.pdf}
+\caption{GeDi、DExperts 和 PreAdd 如何计算词元分数。}\Description{GeDi 在不同类别标签下对前缀打分。DExperts 结合基础模型、专家模型和反专家模型的预测。PreAdd 分别在有无属性提示的条件下运行同一个模型。}
+\label{fig:gedi_vs_dexperts_vs_preadd}
+\end{figure}
+
+\subsubsection{自反馈引导}
+生成器可以在不同上下文中为续写打分~\cite{liang_arxiv24_ICSF}。Inverse Prompting~\cite{zou_KDD21_Inverse-Prompting}根据续写反向预测原提示，以此奖励主题相关性。SD~\cite{schick_tacl21_SD}和 PreAdd~\cite{pei_acl23_PREADD}对比带有和不带属性提示时的预测。若前缀能诱发不需要的属性，解码器可以据此降低相关词元的得分。ROSE~\cite{zhong_arxiv24_ROSE}用反向提示构建对比，FPT~\cite{ma_acl23_FPT}则对比属性专用前缀和通用前缀产生的 logits。CognacGen~\cite{chen_arxiv22_COGNACGEN}从模型自身提取引导词。这些方法复用生成器，但计算额外上下文的预测仍有成本。
+
+\subsubsection{基于能量模型的引导}
+基于能量的方法为更符合要求的序列赋予更低的能量。MUCOCO~\cite{kumar_nips21_MUCOCO}优化连续松弛后的目标，MUCOLA~\cite{kumar_emnlp22_MUCOLA}和 COLD~\cite{qin_NEURIPS22_COLD}采用基于梯度的采样，BOLT~\cite{liu_acl23_bolt}优化 logits 偏置。COLD-Attack~\cite{guo_arxiv24_ColdAttack}将约束生成应用于对抗提示。这些方法需要目标函数的梯度或可微近似。Mix\&Match~\cite{mireshghallah_acl22_mixandmatch}采用 Metropolis--Hastings 采样对离散候选打分，BlockMH~\cite{forristal_conll23_BlockMH}成块提出候选词元。离散搜索可以使用不可微的评分器，但被拒绝的候选也会消耗评分次数。若要求严格满足条件，两种方法都需要在最后显式检查。
+
+\subsubsection{关键词与检索引导}
+关键词引导可以提高相关词出现的概率，也可以要求指定词必须出现。DATG~\cite{liang_arxiv24_DATG}利用动态属性图中的关键词。K2T~\cite{pascual_emnlp21_K2T}提高与引导词语义相近的词的生成概率。在其硬约束调度下，当剩余位置刚好够放下尚未出现的引导词时，解码器会强制生成这些词。词汇覆盖的保证来自最后这一步。
+
+检索还可以提供其他依据。kNN-LM~\cite{Khandelwal_iclr20_kNN-LM}将模型分布与相似上下文后续词元的分布插值。kNN-SCG~\cite{trotta_gem22_kNN-SCG}和 kNN-CTG~\cite{nawezi_tllm23_kNN-CTG}利用特定风格的样例，Goodtriever~\cite{pozzobon_emnlp23_goodtriever}对比有毒和无毒的存储库。MEGATRON-CNTRL~\cite{xu_emnlp20_MEGATRON-CNTRL}利用关键词为故事检索知识，GRACE~\cite{wen_acl23_GRACE}根据目标属性引导检索。通过更换存储库，控制器可以在不更新生成器的条件下改变所支持的风格或主题。
+
+\subsection{推理阶段方法的比较}
+\label{sec:inference_comparison}
+\textbf{计算量与延迟。}如果一项服务要求所有回复使用同一种风格，系统就可以预先估计一个风格向量，供多次请求复用。生成每个词元时，只需在选定的各层做一次向量加法，无须为此额外运行一次语言模型。如果每位用户都提供新的风格示例，系统就要先估计新向量，用户因此需要等更久才能看到第一个词元。此后每个词元的向量加法开销保持不变。另一些方法需要在每一步重复更多计算。PPLM~\cite{dathathri_iclr20_PPLM}计算梯度以更新注意力缓存，DExperts~\cite{liu_acl21_DExperts}除了基础模型，还要运行专家和反专家模型。语法掩码需要解析文本、筛选词元，DOMINO 和 XGrammar 可以提前完成部分工作。分别报告首词元延迟和后续每个词元的耗时，便能看清这些差别。
+
+潜在编码的采样和扩散模型的去噪发生在不同环节。MacLaSa~\cite{ding_acl23_maclasa}在解码之前先采样编码。Diffusion-LM~\cite{li_neurips22_DiffusionLM}则可以在每个去噪步中多次调用分类器。一次去噪能同时更新多个位置，因此用总耗时除以去噪步数得到的是每步耗时，不能直接与每个词元的生成耗时相比。若关心用户要等多久才能拿到完整回复，端到端延迟就要计入选择编码和反复更新的时间。
+
+\textbf{控制精度与文本质量。}引导向量可以提高模型遵守长度要求的概率，却无法保证下一条回复一定不超长。语法约束若实现正确，可以保证生成完成的文本属于指定的形式语言。内容是否正确仍需另行核实。语法本身也无法决定解码器选中每种合法输出的概率。Grammar-Aligned Decoding~\cite{park_neurips24_GAD}指出，逐步屏蔽非法词元可能改变模型在合法序列上的条件分布。因此，两个解码器即使接受完全相同的字符串，也可能为它们分配不同的概率。
+
+\textbf{方法选择。}如果可以访问隐藏状态，就能用向量调节某种风格的强弱。如果系统能承担额外的调用开销，可以引入评分器提供任务反馈。下游程序必须解析每条回复时，适合采用形式语法约束。比较方法时，应尽量统一基础模型、任务、输出长度、硬件和允许的修正次数，同时报告条件满足率、文本质量与延迟（第~\ref{sec:eval_protocol}~节）。
