@@ -71,6 +71,10 @@
 
 ## 2020
 
+- **[A Pre-Training Based Personalized Dialogue Generation Model with Persona-Sparse Data](https://doi.org/10.1609/aaai.v34i05.6518)**\
+  Yinhe Zheng, Rongsheng Zhang, Minlie Huang, et al.\
+  *Samsung Research China – Beijing; NetEase; Tsinghua University · AAAI*
+
 - **[PAIR: Planning and Iterative Refinement in Pre-trained Transformers for Long Text Generation](https://aclanthology.org/2020.emnlp-main.57/)**\
   Xinyu Hua, Lu Wang\
   *Northeastern University · EMNLP*
@@ -78,10 +82,6 @@
 - **[POINTER: Constrained Progressive Text Generation via Insertion-based Generative Pre-training](https://aclanthology.org/2020.emnlp-main.698/)**\
   Yizhe Zhang, Guoyin Wang, Chunyuan Li, et al.\
   *Microsoft · EMNLP*
-
-- **[Pre-Training Based Personalized Dialogue Generation Model with Persona-sparse Data](https://ojs.aaai.org/index.php/AAAI/article/view/6518)**\
-  Yinhe Zheng, Rongsheng Zhang, Minlie Huang, et al.\
-  *Samsung Research China – Beijing; NetEase; Tsinghua University · AAAI*
 
 ## 2019
 

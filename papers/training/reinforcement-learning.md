@@ -25,13 +25,13 @@
 
 ## 2024
 
+- **[Dynamic Multi-Reward Weighting for Multi-Style Controllable Generation](https://aclanthology.org/2024.emnlp-main.386/)**\
+  Karin De Langis, Ryan Koo, Dongyeop Kang\
+  *University of Minnesota · EMNLP*
+
 - **[Prompt-Based Length Controlled Generation with Multiple Control Types](https://aclanthology.org/2024.findings-acl.63/)**\
   Renlong Jie, Xiaojun Meng, Lifeng Shang, et al.\
   *Northwestern Polytechnical University · Findings of ACL*
-
-- **[Reinforcement Learning with Dynamic Multi-Reward Weighting for Multi-Style Controllable Generation](https://arxiv.org/abs/2402.14146)**\
-  Karin de Langis, Ryan Koo, Dongyeop Kang\
-  *University of Minnesota · arXiv*
 
 - **[Reinforcement Learning with Token-level Feedback for Controllable Text Generation](https://arxiv.org/abs/2403.11558)**\
   Wendi Li, Wei Wei, Kaihe Xu, et al.\
@@ -45,9 +45,9 @@
   Paulina Aleksandra Żal, Guang Lu, Nianlong Gu\
   *Lucerne University of Applied Sciences and Arts; University of Zurich · SwissText*
 
-- **[Token-level Direct Preference Optimization](https://arxiv.org/abs/2404.11999)**\
+- **[Token-level Direct Preference Optimization](https://proceedings.mlr.press/v235/zeng24c.html)**\
   Yongcheng Zeng, Guoqing Liu, Weiyu Ma, et al.\
-  *Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences; Microsoft Research AI4Science; University College London · arXiv*
+  *Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences; Microsoft Research AI4Science; University College London · ICML*
 
 ## 2023
 

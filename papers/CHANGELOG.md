@@ -1,5 +1,13 @@
 # Literature Catalog Corrections
 
+## Homepage paper lists
+
+Both homepages now show the reading list in full. Each entry links to its paper. The category pages retain additional affiliations. The generator compares the catalog against the [original reading list](searches/2026-11-04/baseline.csv), screening records, and [manuscript references](searches/reference_audit.csv).
+
+The comparison recovered 47 cited works outside the previous reading list. These include URIAL, LIMA, RealToxicityPrompts, BLEU, and ROUGE. We added separate pages for metrics, datasets, and background studies. The six method categories and the November 4, 2026 literature cutoff remain unchanged.
+
+We matched earlier titles and preprints to their cited editions using the reference audit and retained earlier links in the catalog notes. The entry for P-Tuning v2 now uses the [ACL title and BibTeX](https://aclanthology.org/2022.acl-short.8/). The [paper PDF](https://aclanthology.org/2022.acl-short.8.pdf) gives the full author names.
+
 ## Constrained translation
 
 [PR #4](https://github.com/IAAR-Shanghai/CTGSurvey/pull/4) by [@passionate11](https://github.com/passionate11) contributed [Translate-and-Revise](https://aclanthology.org/2024.ccl-1.82/) to Prompt Engineering. The author order and affiliations follow the [paper](https://aclanthology.org/2024.ccl-1.82.pdf). The ACL Anthology BibTeX export uses the catalog key `huang_ccl24_TAR` and omits the abstract.

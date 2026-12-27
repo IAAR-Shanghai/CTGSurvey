@@ -45,10 +45,42 @@ CATEGORIES = {
         "Evaluation", "Evaluation and Benchmarks", "evaluation/README.md",
         "Evaluation-focused studies and benchmarks, maintained separately from method papers.",
     ),
-    "surveys": (
-        "Surveys", "Surveys", "surveys.md",
-        "Surveys covering controllable generation, sentiment control, and related conceptual frameworks.",
+    "metrics": (
+        "Evaluation", "Evaluation Metrics", "evaluation/metrics.md",
+        "Measures of quality, similarity, diversity, and repetition used in the survey.",
     ),
+    "datasets": (
+        "Evaluation", "Datasets", "evaluation/datasets.md",
+        "Data sources for control tasks and evaluation.",
+    ),
+    "surveys": (
+        "Surveys", "Related Surveys", "surveys.md",
+        "Surveys of controllable generation, language models, and evaluation.",
+    ),
+    "background": (
+        "Background", "Foundations and Background", "background.md",
+        "Models, learning algorithms, and other background cited by the survey.",
+    ),
+}
+GROUPS = {
+    "Training": ("Training Stage", "训练阶段"),
+    "Inference": ("Inference Stage", "推理阶段"),
+    "Evaluation": ("Evaluation", "评估"),
+    "Surveys": ("Surveys", "综述"),
+    "Background": ("Background", "背景文献"),
+}
+CHINESE = {
+    "training/retraining": "重新训练与模型架构改造",
+    "training/fine-tuning": "微调",
+    "training/reinforcement-learning": "强化学习与偏好优化",
+    "inference/prompt-engineering": "提示工程",
+    "inference/latent-space": "潜空间操控",
+    "inference/decoding-time": "解码时干预",
+    "evaluation": "评估方法与基准",
+    "metrics": "评估指标",
+    "datasets": "数据集",
+    "surveys": "相关综述",
+    "background": "基础研究与背景文献",
 }
 FIELDS = [
     "title", "authors", "year", "venue", "category", "affiliation", "paper_url",
@@ -123,25 +155,103 @@ def author_line(value):
     return markdown_text(displayed)
 
 
-def category_navigation(prefix="", heading_level=2):
-    groups = {"Training Stage": [], "Inference Stage": [], "Evaluation and Surveys": []}
-    for stage, title, path, _ in CATEGORIES.values():
-        group = {"Training": "Training Stage", "Inference": "Inference Stage"}.get(stage, "Evaluation and Surveys")
-        groups[group].append(f"- [{title}]({prefix}{path})")
+def bibliography_keys(path):
+    pattern = r"^@(?!string|comment|preamble)\w+[{(]\s*([^,\s]+),"
+    return re.findall(pattern, path.read_text(encoding="utf-8"), re.I | re.M)
+
+
+def check_coverage(records):
+    """Match the manuscript and the original reading list, including renamed papers."""
+    keys = [row["bibtex_key"] for row in records if row["bibtex_key"]]
+    if len(set(keys)) != len(keys):
+        raise ValueError("Duplicate citation key in catalog.csv")
+    catalog = {r["bibtex_key"]: r for r in records if r["bibtex_key"]}
+    with (ROOT / "searches/reference_audit.csv").open(encoding="utf-8-sig", newline="") as stream:
+        cited = list(csv.DictReader(stream))
+    sources = [ROOT / "references.bib", *(ROOT.parent / "latex/bib").glob("*.bib")]
+    archived = {key for source in sources for key in bibliography_keys(source)}
+    if archived != catalog.keys():
+        missing = ", ".join(sorted(archived - catalog.keys()))
+        unknown = ", ".join(sorted(catalog.keys() - archived))
+        raise ValueError(f"Keys missing in catalog [{missing}] or bibliography [{unknown}]")
+    printed = bibliography_keys(ROOT / "searches/references.bib")
+    if printed != [row["key"] for row in cited]:
+        raise ValueError("Manuscript BibTeX and reference audit keys differ")
+    for ref in cited:
+        key = ref["key"]
+        if key not in catalog:
+            raise ValueError(f"Manuscript reference missing from catalog: {key}")
+        item = catalog[key]
+        if normalized_title(ref["title"]) != normalized_title(item["title"]):
+            raise ValueError(f"Check manuscript title or version for {key}")
+
+    titles = {normalized_title(r["title"]) for r in records}
+    urls = {canonical_url(r["paper_url"]) for r in records}
+    for r in records:
+        for url in re.findall(r"Previously listed at (https?://\S+)", r["notes"]):
+            urls.add(canonical_url(url))
+    for file in ("baseline.csv", "screening.csv"):
+        with (ROOT / "searches/2026-11-04" / file).open(encoding="utf-8-sig", newline="") as stream:
+            for row in csv.DictReader(stream):
+                if row.get("decision", "include") != "include":
+                    continue
+                if normalized_title(row["title"]) not in titles and canonical_url(row["paper_url"]) not in urls:
+                    raise ValueError(f"Reading list entry missing: {row['title']}")
+    for file in ("2026-11-04-followup/screening.csv", "survey_reference_additions.csv"):
+        with (ROOT / "searches" / file).open(encoding="utf-8-sig", newline="") as stream:
+            for row in csv.DictReader(stream):
+                if row.get("decision", "include") == "include" and row["key"] not in catalog:
+                    raise ValueError(f"Follow-up entry missing: {row['key']}")
+
+
+def category_navigation():
     lines = []
-    for heading, links in groups.items():
-        lines.extend([f"{'#' * heading_level} {heading}", "", *links, ""])
+    for group, (heading, _) in GROUPS.items():
+        lines.extend([f"## {heading}", ""])
+        for stage, title, path, _ in CATEGORIES.values():
+            if stage == group:
+                lines.append(f"- [{title}]({path})")
+        lines.append("")
     return "\n".join(lines).rstrip()
+
+
+def homepage(sections, zh):
+    names = {group: labels[int(zh)] for group, labels in GROUPS.items()}
+    jumps = [f"[{name}](#{name.lower().replace(' ', '-')})" for name in names.values()]
+    lines = [" · ".join(jumps)]
+    for group, name in names.items():
+        lines.extend(["", f"### {name}"])
+        categories = [key for key, meta in CATEGORIES.items() if meta[0] == group]
+        for key in categories:
+            if len(categories) > 1:
+                title = CHINESE[key] if zh else CATEGORIES[key][1]
+                lines.extend(["", f"#### {title}"])
+            lines.append("")
+            for row in sections[key]:
+                title = markdown_text(row["title"])
+                venue = markdown_text(row["venue"])
+                authors = author_line(row["authors"])
+                affiliation = row["affiliation"].split(";")[0].strip()
+                metadata = [f"*{venue} {row['year']}*", authors]
+                if affiliation:
+                    metadata.append(markdown_text(affiliation))
+                lines.extend([
+                    f"- **[{title}]({row['paper_url']})**\\",
+                    "  " + " · ".join(metadata),
+                ])
+    return "\n".join(lines)
 
 
 def render(records):
     outputs = {}
+    sections = {}
     banner = "<!-- Generated by papers/build_index.py from papers/catalog.csv. -->\n"
     for key, (_, title, relative, _) in CATEGORIES.items():
         rows = sorted(
             (row for row in records if row["category"] == key),
             key=lambda row: (-int(row["year"]), row["title"].casefold()),
         )
+        sections[key] = rows
         back = "../README.md" if "/" in relative else "README.md"
         lines = [
             banner.rstrip(), f"# {title}", "",
@@ -169,14 +279,15 @@ def render(records):
         "[Catalog](catalog.csv) · [Manuscript BibTeX](searches/references.bib) · [Framework](FRAMEWORK.md)\n\n"
         "[Search record](searches/README.md) · [Maintenance](MAINTENANCE.md) · [Corrections](CHANGELOG.md)\n"
     )
-    readme = ROOT.parent / "README.md"
-    original = readme.read_text(encoding="utf-8")
-    if original.count(START) != 1 or original.count(END) != 1 or original.index(START) >= original.index(END):
-        raise ValueError("Repository README needs exactly one ordered PAPER_INDEX_START/END block")
-    before, after_start = original.split(START)
-    _, after = after_start.split(END)
-    block = "\n\n" + category_navigation("papers/", heading_level=3) + "\n\n"
-    outputs[readme] = before + START + block + END + after
+    for name in ("README.md", "README_zh.md"):
+        readme = ROOT.parent / name
+        original = readme.read_text(encoding="utf-8")
+        if original.count(START) != 1 or original.count(END) != 1 or original.index(START) >= original.index(END):
+            raise ValueError(f"{name} needs one ordered PAPER_INDEX_START/END block")
+        before, after_start = original.split(START)
+        _, after = after_start.split(END)
+        block = "\n\n" + homepage(sections, zh=name == "README_zh.md") + "\n\n"
+        outputs[readme] = before + START + block + END + after
     return outputs
 
 
@@ -186,6 +297,7 @@ def main():
     args = parser.parse_args()
     try:
         records = load_catalog()
+        check_coverage(records)
         outputs = render(records)
     except (ValueError, OSError) as error:
         parser.exit(1, f"Catalog error: {error}\n")

@@ -77,10 +77,6 @@
   Abzal Aidakhmetov, Donato Crisostomi, Tommaso Mencattini, et al.\
   *Sapienza University of Rome; EPFL; Paradigma · Findings of EMNLP*
 
-- **[The Effectiveness of Style Vectors for Steering Large Language Models: A Human Evaluation](https://arxiv.org/abs/2601.21505)**\
-  Diaoulé Diallo, Katharina Dworatzyk, Sophie Jentzsch, et al.\
-  *German Aerospace Center (DLR), Institute of Software Technology · arXiv*
-
 ## 2025
 
 - **[CFBench: A Comprehensive Constraints-Following Benchmark for LLMs](https://aclanthology.org/2025.acl-long.1581/)**\
@@ -114,6 +110,10 @@
 - **[MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs](https://aclanthology.org/2025.findings-acl.958/)**\
   Kaustubh Deshpande, Ved Sirdeshmukh, Johannes Baptist Mols, et al.\
   *Scale AI · Findings of ACL*
+
+- **[The Effectiveness of Style Vectors for Steering Large Language Models: A Human Evaluation](https://doi.org/10.1109/ACCESS.2025.3628500)**\
+  Diaoulé Diallo, Katharina Dworatzyk, Sophie F. Jentzsch, et al.\
+  *German Aerospace Center (DLR), Institute of Software Technology · IEEE Access*
 
 - **[The Hidden Cost of Structure: How Constrained Decoding Affects Language Model Performance](https://aclanthology.org/2025.ranlp-1.124/)**\
   Maximilian Schall, Gerard de Melo\
@@ -168,6 +168,10 @@
 - **[Reproducing the Metric-Based Evaluation of a Set of Controllable Text Generation Techniques](https://aclanthology.org/2024.humeval-1.12/)**\
   Michela Lorandi, Anya Belz\
   *ADAPT Centre, Dublin City University · HumEval*
+
+- **[UHGEval: Benchmarking the Hallucination of Chinese Large Language Models via Unconstrained Generation](https://aclanthology.org/2024.acl-long.288/)**\
+  Xun Liang, Shichao Song, Simin Niu, et al.\
+  *Renmin University of China; Institute for Advanced Algorithms Research, Shanghai; State Key Laboratory of Media Convergence Production Technology and Systems · ACL*
 
 ## 2023
 

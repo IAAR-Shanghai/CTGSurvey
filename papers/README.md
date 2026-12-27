@@ -15,10 +15,19 @@
 - [Latent Space Manipulation](inference/latent-space.md)
 - [Decoding-time Intervention](inference/decoding-time.md)
 
-## Evaluation and Surveys
+## Evaluation
 
 - [Evaluation and Benchmarks](evaluation/README.md)
-- [Surveys](surveys.md)
+- [Evaluation Metrics](evaluation/metrics.md)
+- [Datasets](evaluation/datasets.md)
+
+## Surveys
+
+- [Related Surveys](surveys.md)
+
+## Background
+
+- [Foundations and Background](background.md)
 
 ## Resources
 

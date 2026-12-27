@@ -15,6 +15,10 @@
 
 ## 2025
 
+- **[CAT-LLM: Style-enhanced Large Language Models with Text Style Definition for Chinese Article-style Transfer](https://doi.org/10.1145/3744250)**\
+  Zhen Tao, Dinghao Xi, Zhiyu Li, et al.\
+  *Renmin University of China; Shanghai University of Finance and Economics; Institute for Advanced Algorithms Research · ACM TKDD*
+
 - **[From Sub-Ability Diagnosis to Human-Aligned Generation: Bridging the Gap for Text Length Control via MarkerGen](https://aclanthology.org/2025.acl-long.850/)**\
   Peiwen Yuan, Chuyi Tan, Shaoxiong Feng, et al.\
   *Beijing Institute of Technology; Xiaohongshu · ACL*
@@ -29,9 +33,9 @@
 
 ## 2024
 
-- **[CAT-LLM: Style-enhanced Large Language Models with Text Style Definition for Chinese Article-style Transfer](https://arxiv.org/abs/2401.05707)**\
-  Zhen Tao, Dinghao Xi, Zhiyu Li, et al.\
-  *Renmin University of China; Shanghai University of Finance and Economics; Institute for Advanced Algorithms Research · arXiv*
+- **[GPT Understands, Too](https://doi.org/10.1016/j.aiopen.2023.08.012)**\
+  Xiao Liu, Yanan Zheng, Zhengxiao Du, et al.\
+  *Tsinghua University · AI Open*
 
 - **[InstructCMP: Length Control in Sentence Compression through Instruction-based Large Language Models](https://aclanthology.org/2024.findings-acl.532/)**\
   Juseon-Do, Jingun Kwon, Hidetaka Kamigaito, et al.\
@@ -45,6 +49,10 @@
   Yilin Cao, Jiahao Zhao, Ruike Zhang, et al.\
   *Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences · Findings of EMNLP*
 
+- **[The Unlocking Spell on Base LLMs: Rethinking Alignment via In-Context Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6bcbb4a501dbad0eba1b660c1a55318c-Abstract-Conference.html)**\
+  Bill Yuchen Lin, Abhilasha Ravichander, Ximing Lu, et al.\
+  *Allen Institute for AI; University of Washington · ICLR*
+
 - **[Topic-Oriented Controlled Text Generation for Social Networks](https://link.springer.com/article/10.1007/s11265-023-01907-2)**\
   Zhian Yang, Hao Jiang, Aobo Deng, et al.\
   *Wuhan University · Journal of Signal Processing Systems*
@@ -53,9 +61,9 @@
   Pengcheng Huang, Yongyu Mu, Yuzhang Wu, et al.\
   *Northeastern University; NiuTrans Research; JP Morgan · CCL*
 
-- **[TrustAgent: Towards Safe and Trustworthy LLM-based Agents through Agent Constitution](https://arxiv.org/abs/2402.01586)**\
+- **[TrustAgent: Towards Safe and Trustworthy LLM-based Agents](https://aclanthology.org/2024.findings-emnlp.585/)**\
   Wenyue Hua, Xianjun Yang, Mingyu Jin, et al.\
-  *University of California, Santa Barbara · arXiv*
+  *University of California, Santa Barbara · Findings of EMNLP*
 
 ## 2023
 
@@ -97,7 +105,7 @@
   Hanqing Zhang, Dawei Song\
   *Beijing Institute of Technology · EMNLP*
 
-- **[P-Tuning v2: Prompt Tuning Can Be Comparable to Fine-tuning Across Scales and Tasks](https://aclanthology.org/2022.acl-short.8/)**\
+- **[P-Tuning: Prompt Tuning Can Be Comparable to Fine-tuning Across Scales and Tasks](https://aclanthology.org/2022.acl-short.8/)**\
   Xiao Liu, Kaixuan Ji, Yicheng Fu, et al.\
   *Tsinghua University; Beijing Academy of Artificial Intelligence; Shanghai Qi Zhi Institute · ACL*
 
@@ -106,10 +114,6 @@
 - **[Attribute Alignment: Controlling Text Generation from Pre-trained Language Models](https://aclanthology.org/2021.findings-emnlp.194/)**\
   Dian Yu, Zhou Yu, Kenji Sagae\
   *University of California, Davis; Columbia University · Findings of EMNLP*
-
-- **[GPT Understands, Too](https://arxiv.org/abs/2103.10385)**\
-  Xiao Liu, Yanan Zheng, Zhengxiao Du, et al.\
-  *Tsinghua University · arXiv*
 
 - **[Prefix-Tuning: Optimizing Continuous Prompts for Generation](https://aclanthology.org/2021.acl-long.353/)**\
   Xiang Lisa Li, Percy Liang\

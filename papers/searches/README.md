@@ -2,9 +2,9 @@
 
 [Survey](../../README.md) · [Reading catalog](../catalog.csv) · [Manuscript BibTeX](references.bib) · [Reference audit](reference_audit.csv)
 
-The survey covers work available by **November 4, 2026**. Later checks updated bibliographic details and recovered omissions within that period. The reading catalog groups studies by contribution. The manuscript bibliography also includes background and application papers, and some catalog entries are outside the cited set.
+The survey covers work available by **November 4, 2026**. Later checks updated bibliographic details and recovered omissions within that period. The reading catalog now includes every cited work, including evaluation metrics, datasets, and background studies. The catalog also contains further reading. The manuscript BibTeX file follows the printed references.
 
-本综述的文献纳入截止日为 **2026 年 11 月 4 日**。此后的核对主要补全出版信息和截止日前遗漏的工作。阅读目录按论文的主要贡献分类，正文还引用了背景与应用文献。两份清单的收录范围有所不同。
+本综述的文献纳入截止日为 **2026 年 11 月 4 日**。此后的核对主要补全出版信息和截止日前遗漏的工作。阅读目录覆盖正文引用的全部文献，也收录了扩展阅读。评估指标、数据集和背景研究单独归类。正文 BibTeX 文件与论文末尾的参考文献对应。
 
 | Stage · 环节 | Records · 记录 |
 | --- | --- |

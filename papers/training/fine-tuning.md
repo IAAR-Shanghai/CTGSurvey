@@ -27,6 +27,14 @@
   Chenyang Zhang, Jiayi Lin, Haibo Tong, et al.\
   *Tongji University · TrustNLP*
 
+- **[Continuous Language Model Interpolation yields Dynamic and Controllable Text Generation](https://openreview.net/forum?id=xD9Nu2Wah4)**\
+  Sara Kangaslahti, David Alvarez-Melis\
+  *Harvard University · TMLR*
+
+- **[Contrastive Perplexity for Controlled Generation: An Application in Detoxifying Large Language Models](https://aclanthology.org/2025.acl-long.125/)**\
+  Tassilo Klein, Moin Nabi\
+  *SAP · ACL*
+
 - **[LingConv: An Interactive Toolkit for Controlled Paraphrase Generation with Linguistic Attribute Control](https://aclanthology.org/2025.emnlp-demos.4/)**\
   Mohamed Elgaar, Hadi Amiri\
   *University of Massachusetts Lowell · EMNLP*
@@ -41,17 +49,9 @@
 
 ## 2024
 
-- **[CoDa: Constrained Generation based Data Augmentation for Low-Resource NLP](https://arxiv.org/abs/2404.00415)**\
-  Chandra Kiran Reddy Evuru, Sreyan Ghosh, Sonal Kumar, et al.\
-  *University of Maryland · arXiv*
-
-- **[Continuous Language Model Interpolation for Dynamic and Controllable Text Generation](https://arxiv.org/abs/2404.07117)**\
-  Sara Kangaslahti, David Alvarez-Melis\
-  *Harvard University · arXiv*
-
-- **[Contrastive Perplexity for Controlled Generation: An Application in Detoxifying Large Language Models](https://arxiv.org/abs/2401.08491)**\
-  Tassilo Klein, Moin Nabi\
-  *SAP · arXiv*
+- **[CoDa: Constrained Generation based Data Augmentation for Low-Resource NLP](https://aclanthology.org/2024.findings-naacl.238/)**\
+  Chandra Kiran Evuru, Sreyan Ghosh, Sonal Kumar, et al.\
+  *University of Maryland · Findings of NAACL*
 
 - **[Controllable Text Generation with Residual Memory Transformer](https://aclanthology.org/2024.findings-acl.62/)**\
   Hanqing Zhang, Si Sun, Haiming Wu, et al.\
@@ -63,7 +63,7 @@
 
 - **[ECCRG: A Emotion- and Content-Controllable Response Generation Model](https://link.springer.com/chapter/10.1007/978-3-031-54528-3_7)**\
   Hui Chen, Bo Wang, Ke Yang, et al.\
-  *Hunan Seefore Information Technology; Tianjin University · LNICST (CollaborateCom 2023)*
+  *Hunan Seefore Information Technology; Tianjin University · CollaborateCom (LNICST)*
 
 - **[LiFi: Lightweight Controlled Text Generation with Fine-Grained Control Codes](https://arxiv.org/abs/2402.06930)**\
   Chufan Shi, Deng Cai, Yujiu Yang\
@@ -98,6 +98,10 @@
 - **[Language Detoxification with Attribute-Discriminative Latent Space](https://aclanthology.org/2023.acl-long.565/)**\
   Jin Myung Kwak, Minseon Kim, Sung Ju Hwang\
   *Korea Advanced Institute of Science and Technology (KAIST) · ACL*
+
+- **[LIMA: Less Is More for Alignment](https://papers.neurips.cc/paper_files/paper/2023/hash/ac662d74829e4407ce1d126477f4a03a-Abstract-Conference.html)**\
+  Chunting Zhou, Pengfei Liu, Puxin Xu, et al.\
+  *Meta AI; Carnegie Mellon University; University of Southern California; Tel Aviv University · NeurIPS*
 
 - **[Toward Unified Controllable Text Generation via Regular Expression Instruction](https://aclanthology.org/2023.ijcnlp-main.1/)**\
   Xin Zheng, Hongyu Lin, Xianpei Han, et al.\

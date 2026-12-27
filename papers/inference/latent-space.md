@@ -65,9 +65,9 @@
 
 ## 2024
 
-- **[DESTEIN: Navigating Detoxification of Language Models via Universal Steering Pairs and Head-wise Activation Fusion](https://arxiv.org/abs/2404.10464)**\
-  Yu Li, Zhihua Wei, Han Jiang, et al.\
-  *Tongji University · arXiv*
+- **[DESTEIN: Navigating Detoxification of Language Models via Universal Steering Pairs and Head-wise Activation Fusion](https://openreview.net/forum?id=jq2kNXigPP)**\
+  Yu Li, Han Jiang, Chuanyang Gong, et al.\
+  *Tongji University · COLM*
 
 - **[Diffusion Guided Language Modeling](https://aclanthology.org/2024.findings-acl.887/)**\
   Justin Lovelace, Varsha Kishore, Yiwei Chen, et al.\
@@ -81,9 +81,13 @@
   Rumi A. Allbert, James K. Wiles, Vlad Grankovsky\
   *Wolfram Institute; Hidoba Research · arXiv*
 
-- **[InferAligner: Inference-Time Alignment for Harmlessness through Cross-Model Guidance](https://arxiv.org/abs/2401.11206)**\
+- **[In-context Vectors: Making In Context Learning More Effective and Controllable Through Latent Space Steering](https://proceedings.mlr.press/v235/liu24bx.html)**\
+  Sheng Liu, Haotian Ye, Lei Xing, et al.\
+  *Stanford University · ICML*
+
+- **[InferAligner: Inference-Time Alignment for Harmlessness through Cross-Model Guidance](https://aclanthology.org/2024.emnlp-main.585/)**\
   Pengyu Wang, Dong Zhang, Linyang Li, et al.\
-  *Fudan University · arXiv*
+  *Fudan University · EMNLP*
 
 - **[Multi-Aspect Controllable Text Generation with Disentangled Counterfactual Augmentation](https://aclanthology.org/2024.acl-long.500/)**\
   Yi Liu, Xiangyu Liu, Xiangrong Zhu, et al.\
@@ -111,10 +115,6 @@
 
 ## 2023
 
-- **[Activation Addition: Steering Language Models Without Optimization](https://arxiv.org/abs/2308.10248)**\
-  Alexander Matt Turner, Lisa Thiergart, Gavin Leech, et al.\
-  *University of California, Berkeley · arXiv*
-
 - **[Controllable Text Generation via Probability Density Estimation in the Latent Space](https://aclanthology.org/2023.acl-long.704/)**\
   Yuxuan Gu, Xiaocheng Feng, Sicheng Ma, et al.\
   *Harbin Institute of Technology · ACL*
@@ -122,10 +122,6 @@
 - **[Controlled Text Generation with Hidden Representation Transformations](https://aclanthology.org/2023.findings-acl.602/)**\
   Vaibhav Kumar, Hana Koorehdavoudi, Masud Moshtaghi, et al.\
   *University of California, Los Angeles · Findings of ACL*
-
-- **[In-context Vectors: Making In Context Learning More Effective and Controllable Through Latent Space Steering](https://arxiv.org/abs/2311.06668)**\
-  Sheng Liu, Haotian Ye, Lei Xing, et al.\
-  *Stanford University · arXiv*
 
 - **[MacLaSa: Multi-Aspect Controllable Text Generation via Efficient Sampling from Compact Latent Space](https://aclanthology.org/2023.findings-emnlp.292/)**\
   Hanxing Ding, Liang Pang, Zihao Wei, et al.\
@@ -142,6 +138,10 @@
 - **[Self-Detoxifying Language Models via Toxification Reversal](https://aclanthology.org/2023.emnlp-main.269/)**\
   Chak Tou Leong, Yi Cheng, Jiashuo Wang, et al.\
   *The Hong Kong Polytechnic University · EMNLP*
+
+- **[Steering Language Models With Activation Engineering](https://arxiv.org/abs/2308.10248)**\
+  Alexander Matt Turner, Lisa Thiergart, Gavin Leech, et al.\
+  *University of California, Berkeley · arXiv*
 
 ## 2022
 

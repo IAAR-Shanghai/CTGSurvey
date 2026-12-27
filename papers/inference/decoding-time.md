@@ -47,6 +47,10 @@
   Chihan Huang, Hao Tang\
   *Nanjing University of Science and Technology; Peking University · arXiv*
 
+- **[Decider: A Dual-System Rule-Controllable Decoding Framework for Language Generation](https://doi.org/10.1109/TKDE.2025.3554819)**\
+  Chen Xu, Tian Lan, Yu Ji, et al.\
+  *Beijing Institute of Technology; Nanjing University of Aeronautics and Astronautics · IEEE TKDE*
+
 - **[ECO Decoding: Entropy-Based Control for Controllability and Fluency in Controllable Dialogue Generation](https://aclanthology.org/2025.emnlp-main.1437/)**\
   Seungmin Shin, Dooyoung Kim, Youngjoong Ko\
   *Sungkyunkwan University · EMNLP*
@@ -69,9 +73,17 @@
 
 ## 2024
 
-- **[COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability](https://arxiv.org/abs/2402.08679)**\
+- **[COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability](https://proceedings.mlr.press/v235/guo24i.html)**\
   Xingang Guo, Fangxu Yu, Huan Zhang, et al.\
-  *University of Illinois Urbana-Champaign · arXiv*
+  *University of Illinois Urbana-Champaign · ICML*
+
+- **[Controllable Story Generation Based on Perplexity Minimization](https://doi.org/10.1007/978-3-031-54534-4_11)**\
+  Sergey Vychegzhanin, Anastasia Kotelnikova, Alexander Sergeev, et al.\
+  *Vyatka State University · AIST*
+
+- **[Controlled Decoding from Language Models](https://proceedings.mlr.press/v235/mudgal24a.html)**\
+  Sidharth Mudgal, Jong Lee, Harish Ganapathy, et al.\
+  *Google · ICML*
 
 - **[Controlled Text Generation for Black-box Language Models via Score-based Progressive Editor](https://aclanthology.org/2024.acl-long.767/)**\
   Sangwon Yu, Changmin Lee, Hojin Lee, et al.\
@@ -79,15 +91,11 @@
 
 - **[Controlled Text Generation for Large Language Model with Dynamic Attribute Graphs](https://aclanthology.org/2024.findings-acl.345/)**\
   Xun Liang, Hanyu Wang, Shichao Song, et al.\
-  *Renmin University of China; Nankai University; Institute for Advanced Algorithms Research (Shanghai) · arXiv*
+  *Renmin University of China; Nankai University; Institute for Advanced Algorithms Research (Shanghai) · Findings of ACL*
 
 - **[Controlled Text Generation via Language Model Arithmetic](https://openreview.net/forum?id=SLw9fp4yI6)**\
   Jasper Dekoninck, Marc Fischer, Luca Beurer-Kellner, et al.\
   *ETH Zürich · ICLR (Spotlight)*
-
-- **[DECIDER: A Rule-Controllable Decoding Strategy for Language Generation by Imitating Dual-System Cognitive Theory](https://arxiv.org/abs/2403.01954)**\
-  Chen Xu, Tian Lan, Changlong Yu, et al.\
-  *Beijing Institute of Technology; Nanjing University of Aeronautics and Astronautics · TKDE submitted*
 
 - **[Grammar-Aligned Decoding](https://papers.nips.cc/paper_files/paper/2024/hash/2bdc2267c3d7d01523e2e17ac0a754f3-Abstract-Conference.html)**\
   Kanghee Park, Jiayu Wang, Taylor Berg-Kirkpatrick, et al.\
@@ -101,13 +109,17 @@
   Yuhui Li, Fangyun Wei, Jinjing Zhao, et al.\
   *Peking University; Microsoft Research Asia; The University of Sydney; University of Waterloo · ICLR*
 
-- **[ROSE Doesn't Do That: Boosting the Safety of Instruction-Tuned Large Language Models with Reverse Prompt Contrastive Decoding](https://arxiv.org/abs/2402.11889)**\
+- **[ROSE Doesn′t Do That: Boosting the Safety of Instruction-Tuned Large Language Models with Reverse Prompt Contrastive Decoding](https://aclanthology.org/2024.findings-acl.814/)**\
   Qihuang Zhong, Liang Ding, Juhua Liu, et al.\
-  *Wuhan University · arXiv*
+  *Wuhan University · Findings of ACL*
 
 - **[RSA-Control: A Pragmatics-Grounded Lightweight Controllable Text Generation Framework](https://aclanthology.org/2024.emnlp-main.318/)**\
   Yifan Wang, Vera Demberg\
   *Saarland University · EMNLP*
+
+- **[Successor Features for Efficient Multi-Subject Controlled Text Generation](https://proceedings.mlr.press/v235/cao24a.html)**\
+  Meng Cao, Mehdi Fatemi, Jackie Ck Cheung, et al.\
+  *Microsoft · ICML*
 
 - **[Uncertainty is Fragile: Manipulating Uncertainty in Large Language Models](https://arxiv.org/abs/2407.11282)**\
   Qingcheng Zeng, Mingyu Jin, Qinkai Yu, et al.\
@@ -130,14 +142,6 @@
 - **[BOLT: Fast Energy-based Controlled Text Generation with Tunable Biases](https://aclanthology.org/2023.acl-short.18/)**\
   Xin Liu, Muhammad Khalifa, Lu Wang\
   *University of Michigan · ACL (Short Papers)*
-
-- **[Controllable Story Generation Based on Perplexity Minimization](https://link.springer.com/chapter/10.1007/978-3-031-54534-4_11)**\
-  Sergey Vychegzhanin, Anastasia Kotelnikova, Alexander Sergeev, et al.\
-  *Vyatka State University · AIST 2023*
-
-- **[Controlled Decoding from Language Models](https://openreview.net/forum?id=jo57H1CpD8)**\
-  Sidharth Mudgal, Jong Lee, Harish Ganapathy, et al.\
-  *Google · NeurIPS SoLaR*
 
 - **[Critic-Guided Decoding for Controlled Text Generation](https://aclanthology.org/2023.findings-acl.281/)**\
   Minbeom Kim, Hwanhee Lee, Kang Min Yoo, et al.\
@@ -191,10 +195,6 @@
   Gilles Nawezi, Lucie Flek, Charles Welch\
   *University of Marburg · SIGDIAL TamingLLM Workshop*
 
-- **[Successor Features for Efficient Multisubject Controlled Text Generation](https://arxiv.org/abs/2311.04921)**\
-  Meng Cao, Mehdi Fatemi, Jackie Chi Kit Cheung, et al.\
-  *Microsoft · arXiv*
-
 ## 2022
 
 - **[BeamR: Beam Reweighing with Attribute Discriminators for Controllable Text Generation](https://aclanthology.org/2022.findings-aacl.40/)**\
@@ -215,7 +215,7 @@
 
 - **[Collocation2Text: Controllable Text Generation from Guide Phrases in Russian](https://www.dialog-21.ru/media/5794/vychegzhaninsvpluskotelnikovev076.pdf)**\
   S. V. Vychegzhanin, E. V. Kotelnikov\
-  *Vyatka State University · Dialogue-2022 conference*
+  *Vyatka State University · Dialogue*
 
 - **[Controllable Text Generation for All Ages: Evaluating a Plug-and-Play Approach to Age-Adapted Dialogue](https://aclanthology.org/2022.gem-1.14/)**\
   Lennert Jansen, Štěpán Lars Laichter, Arabella Sinclair, et al.\
@@ -255,7 +255,7 @@
 
 - **[Plug-and-Play Recipe Generation with Content Planning](https://aclanthology.org/2022.gem-1.19/)**\
   Yinhong Liu, Yixuan Su, Ehsan Shareghi, et al.\
-  *University of Cambridge · EMNLP 2022 GEM Workshop*
+  *University of Cambridge · EMNLP GEM Workshop*
 
 - **[Sequentially Controlled Text Generation](https://aclanthology.org/2022.findings-emnlp.509/)**\
   Alexander Spangher, Yao Ming, Xinyu Hua, et al.\
