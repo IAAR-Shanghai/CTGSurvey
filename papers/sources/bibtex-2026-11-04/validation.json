@@ -1,0 +1,100 @@
+{
+  "imported_records": 115,
+  "added_records": 107,
+  "refreshed_records": 8,
+  "sources": {
+    "official": 107,
+    "crossref": 3,
+    "official-inline": 4,
+    "dblp": 1
+  },
+  "files": {
+    "decoding.bib": {
+      "add": 24,
+      "refresh": 0
+    },
+    "evaluation.bib": {
+      "add": 35,
+      "refresh": 5
+    },
+    "ft.bib": {
+      "add": 10,
+      "refresh": 1
+    },
+    "latent.bib": {
+      "add": 22,
+      "refresh": 0
+    },
+    "others.bib": {
+      "add": 3,
+      "refresh": 1
+    },
+    "prompt.bib": {
+      "add": 5,
+      "refresh": 1
+    },
+    "retrain.bib": {
+      "add": 2,
+      "refresh": 0
+    },
+    "rl.bib": {
+      "add": 6,
+      "refresh": 0
+    }
+  },
+  "year_differences": [
+    {
+      "title": "Painless Activation Steering: An Automated, Lightweight Approach for Post-Training Large Language Models",
+      "catalog_year": "2025",
+      "citation_year": "2026",
+      "key": "cui_arxiv26_PainlessSteering"
+    },
+    {
+      "title": "LaPA²: Length-Aware Prefix and Prompt Attention Augmentation for Long-Form Controllable Text Generation",
+      "catalog_year": "2025",
+      "citation_year": "2026",
+      "key": "yang_arxiv26_LaPA2"
+    },
+    {
+      "title": "Representation Engineering: A Top-Down Approach to AI Transparency",
+      "catalog_year": "2023",
+      "citation_year": "2025",
+      "key": "zou_arxiv25_RepE"
+    },
+    {
+      "title": "A Survey on LLM-as-a-Judge",
+      "catalog_year": "2024",
+      "citation_year": "2025",
+      "key": "gu_arxiv25_LLMJudgeSurvey"
+    },
+    {
+      "title": "CAT-LLM: Style-enhanced Large Language Models with Text Style Definition for Chinese Article-style Transfer",
+      "catalog_year": "2024",
+      "citation_year": "2025",
+      "key": "tao_arxiv24_CAT"
+    },
+    {
+      "title": "Identifying and Manipulating Personality Traits in LLMs Through Activation Engineering",
+      "catalog_year": "2024",
+      "citation_year": "2025",
+      "key": "allbert_arxiv25_PersonalitySteering"
+    }
+  ],
+  "total_manuscript_entries": 297,
+  "unique_keys": 297,
+  "duplicate_titles": 0,
+  "preserved_existing_keys": 190,
+  "unrelated_entries_unchanged": 182,
+  "existing_cited_keys": 174,
+  "missing_cited_keys": [],
+  "source_values_preserved": true,
+  "supplement_entries": 109,
+  "bibtex_acm_style": "passed",
+  "reference_pdf_compilation": "passed",
+  "compiled_reference_count": 297,
+  "bibtex_optional_field_warning_count": 115,
+  "undefined_bibtex_strings": [],
+  "compatibility_macros": {
+    "June": "June"
+  }
+}

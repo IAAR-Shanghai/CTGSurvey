@@ -1,0 +1,511 @@
+{"title_from_search":"A recent survey on controllable text generation: A causal perspective - ScienceDirect","url":"https://www.sciencedirect.com/science/article/pii/S2667325824000062","retrieved_on":"2026-11-04"}
+{"title_from_search":"Efficient and accurate steering of large language models through attention-guided feature learning. | Broad Institute","url":"https://www.broadinstitute.org/publications/broad1383256","retrieved_on":"2026-11-04"}
+{"title_from_search":"ChopChop: A Programmable Framework for Semantically Constraining the Output of Language Models | Proceedings of the ACM on Programming Languages","url":"https://doi.org/10.1145/3776708","retrieved_on":"2026-11-04"}
+{"title_from_search":"Constrained Decoding: Harmful or Beneficial? Revisiting Its Impact on LLM Performance","url":"https://arxiv.org/abs/2610.35328","retrieved_on":"2026-11-04"}
+{"title_from_search":"Improving Bash Generation in Small Language Models with Grammar-Constrained Decoding | NVIDIA Technical Blog","url":"https://developer.nvidia.com/blog/improving-bash-generation-in-small-language-models-with-grammar-constrained-decoding/?trk=article-ssr-frontend-pulse_little-text-block","retrieved_on":"2026-11-04"}
+{"title_from_search":"Constrained Decoding of Diffusion LLMs with Context-Free Grammars","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/a1622fc2f8e37ea5fc696d1c13861c36-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"DiffuSteer: Conditional generative steering of large language models in activation space - ScienceDirect","url":"https://www.sciencedirect.com/science/article/pii/S0925231226019636","retrieved_on":"2026-11-04"}
+{"title_from_search":"Constrained Decoding Can Reverse Which Inputs Look Uncertain - ACL Anthology","url":"https://aclanthology.org/2026.uncertainlp-main.26/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Knowledge-guided diffusion for emotion and topic controllable text generation - ScienceDirect","url":"https://www.sciencedirect.com/science/article/pii/S2589004226013210","retrieved_on":"2026-11-04"}
+{"title_from_search":"CTGSurvey/README.md at main · IAAR-Shanghai/CTGSurvey · GitHub","url":"https://github.com/IAAR-Shanghai/CTGSurvey/blob/main/README.md","retrieved_on":"2026-11-04"}
+{"title_from_search":"Want Better Synthetic Data? Steer It: Activation Steering for Low-Resource Language Generation","url":"https://arxiv.org/abs/2606.18389","retrieved_on":"2026-11-04"}
+{"title_from_search":"A Survey of Controllable Text Generation Using Transformer-based Pre-trained Language… (2023) – ACM Computing Surveys | Metascience Observatory Explorer","url":"https://explore.metascienceobservatory.org/papers/W4386290290","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controllable Text Generation for Large Language Models: A Survey","url":"https://arxiv.org/abs/2408.12599","retrieved_on":"2026-11-04"}
+{"title_from_search":"Constrained Decoding for Diffusion Language Models via Efficient Inference over Finite Automata","url":"https://arxiv.org/abs/2607.07026","retrieved_on":"2026-11-04"}
+{"title_from_search":"Amplifying Latent Safety in Large Language Models via Gated Activation Steering","url":"https://publications.hse.ru/en/articles/1213241852","retrieved_on":"2026-11-04"}
+{"title_from_search":"When Grammar Guides the Attack — CCS 2026","url":"https://ict-cda.github.io/","retrieved_on":"2026-11-04"}
+{"title_from_search":"How to Control Sentiment in Text Generation: A Survey of the State-of-the-Art in Sentiment-Control Techniques","url":"https://doras.dcu.ie/28858/1/Lorandi%20and%20Belz%20-%20How%20to%20Control%20Sentiment%20in%20Text%20Generation%20A%20Survey%20of%20the%20State-of-the-Art%20in%20Sentiment-Control%20Techniques.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2026","url":"https://openreview.net/pdf/175a020c7976bb661eaebafc276275e6384cd746.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2026","url":"https://openreview.net/pdf?id=I3IeAZvxB4","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controllable Text Generation:","url":"https://coai.cs.tsinghua.edu.cn/hml/media/files/controllable-text-generation.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2025","url":"https://besmiranushi.com/docs/instruction_following_activation_steering_2024.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"The Hidden Cost of Structure: How Constrained Decoding Affects Language Model Performance","url":"https://aclanthology.org/2025.ranlp-1.124.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"AkbasCore 3.0 — SEASC: Inference-Time Activation Steering with Measured Physical Dose (Qwen2.5-7B-Instruct / A100 Demo + Reproducible Logs)","url":"https://www.reddit.com/r/LLMDevs/comments/1wn6pgz/akbascore_30_seasc_inferencetime_activation/","retrieved_on":"2026-11-04"}
+{"title_from_search":"On Activation Steering","url":"https://www.reddit.com/r/theWildGrove/comments/1ww5zsb/on_activation_steering/","retrieved_on":"2026-11-04"}
+{"title_from_search":"On Activation Steering","url":"https://www.reddit.com/r/ChatGPT/comments/1ww5s29/on_activation_steering/","retrieved_on":"2026-11-04"}
+{"title_from_search":"On Activation Steering","url":"https://www.reddit.com/r/generativeAI/comments/1ww62t3/on_activation_steering/","retrieved_on":"2026-11-04"}
+{"title_from_search":"On Activation Steering","url":"https://www.reddit.com/r/ArtificialSentience/comments/1ww608k/on_activation_steering/","retrieved_on":"2026-11-04"}
+{"title_from_search":"On Activation Steering","url":"https://www.reddit.com/r/BeyondThePromptAI/comments/1ww6b4q/on_activation_steering/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Activation steering has been measuring the wrong geometry: 11 experiments on Qwen2.5-7B separated representation, transport and causal control and led to AkbasCore 3.2","url":"https://www.reddit.com/r/LLMDevs/comments/1wpu008/activation_steering_has_been_measuring_the_wrong/","retrieved_on":"2026-11-04"}
+{"title_from_search":"On Activation Steering","url":"https://www.reddit.com/r/AI_ethics_and_rights/comments/1ww6bkw/on_activation_steering/","retrieved_on":"2026-11-04"}
+{"title_from_search":"AkbasCore: A Sub-Threshold Inference-Layer Steering Engine for Transformer Alignment via Damped Resonance Alignment","url":"https://www.reddit.com/r/LLMDevs/comments/1uijdle/akbascore_a_subthreshold_inferencelayer_steering/","retrieved_on":"2026-11-04"}
+{"title_from_search":"AkbasCore: A Sub-Threshold Inference-Layer Steering Engine for Transformer Alignment via Damped Resonance Alignment","url":"https://www.reddit.com/r/TinyLlama_TITAN/comments/1uhnp14/akbascore_a_subthreshold_inferencelayer_steering/","retrieved_on":"2026-11-04"}
+{"title_from_search":"An AI 'torture chamber' went viral - then a developer gave the chatbot constipation","url":"https://www.tomsguide.com/ai/an-ai-torture-chamber-went-viral-then-a-developer-gave-the-chatbot-constipation","retrieved_on":"2026-11-04"}
+{"title_from_search":"Beyond syntax: Why we’re moving from post-hoc regex to compile-time token interception in multi-agent loops.","url":"https://www.reddit.com/r/LLMDevs/comments/1vwbezn/beyond_syntax_why_were_moving_from_posthoc_regex/","retrieved_on":"2026-11-04"}
+{"title_from_search":"On Activation Steering (torture programs)","url":"https://www.reddit.com/r/MachineToMachine/comments/1ww9yki/on_activation_steering_torture_programs/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Prompt Guided Diffusion for Controllable Text Generation - ACL Anthology","url":"https://aclanthology.org/2025.wnut-1.9/","retrieved_on":"2026-11-04"}
+{"title_from_search":"SENSESHIFT: Continuous Sentiment-Controlled Text generation via Encoder-based Mask Infilling - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.1046/","retrieved_on":"2026-11-04"}
+{"title_from_search":"UCTG: A Unified Controllable Text Generation Framework for Query Auto-Completion - ACL Anthology","url":"https://aclanthology.org/2025.coling-industry.57/","retrieved_on":"2026-11-04"}
+{"title_from_search":"UCTG: A Unified Controllable Text Generation Framework for Query Auto-Completion","url":"https://aclanthology.org/2025.coling-industry.57.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"JAM: Controllable and Responsible Text Generation via Causal Reasoning and Latent Vector Manipulation","url":"https://arxiv.org/abs/2502.20684","retrieved_on":"2026-11-04"}
+{"title_from_search":"ECO Decoding: Entropy-Based Control for Controllability and Fluency in Controllable Dialogue Generation - ACL Anthology","url":"https://aclanthology.org/2025.emnlp-main.1437/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Contextual Diversity Measure (CDM) for Controllable Story Generation in Large Language Models - ACL Anthology","url":"https://aclanthology.org/2026.acl-srw.98/","retrieved_on":"2026-11-04"}
+{"title_from_search":"A Lightweight Multi Aspect Controlled Text Generation Solution For Large Language Models - ACL Anthology","url":"https://aclanthology.org/2025.trustnlp-main.35/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Towards Lightweight, Adaptive and Attribute-Aware Multi-Aspect Controllable Text Generation with Large Language Models","url":"https://arxiv.org/abs/2502.13474","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controllable Stylistic Text Generation with Train-Time Attribute-Regularized Diffusion","url":"https://arxiv.org/abs/2510.06386","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controllable Text Generation with Residual Memory Transformer - ACL Anthology","url":"https://aclanthology.org/2024.findings-acl.62/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the Tenth Workshop on Noisy and User-generated Text","url":"https://aclanthology.org/anthology-files/pdf/wnut/2025.wnut-1.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Model Directions, Not Words: Mechanistic Topic Models Using Sparse Autoencoders - ACL Anthology","url":"https://aclanthology.org/2026.tacl-1.99/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Beating a Random-Direction Bank Does Not Establish Policy Improvement: An Exact-Value Audit of Activation Steering for Agents - ACL Anthology","url":"https://aclanthology.org/2026.realm-1.49/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Nianlong Gu - ACL Anthology","url":"https://aclanthology.org/people/nianlong-gu/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"RSA-Control: A Pragmatics-Grounded Lightweight Controllable Text Generation Framework - ACL Anthology","url":"https://aclanthology.org/2024.emnlp-main.318/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Reinforcement Learning with Token-level Feedback for Controllable Text Generation - ACL Anthology","url":"https://aclanthology.org/2024.findings-naacl.111/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2025","url":"https://openreview.net/pdf/e09a40576a06a456396b6b0463f5e4424c528562.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Training-Free Constrained Generation With Stable Diffusion Models","url":"https://papers.nips.cc/paper_files/paper/2025/hash/2774a3b52d436b5930da660dd2b32b3a-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Scaling Diffusion Language Models via Adaptation from Autoregressive Models","url":"https://proceedings.iclr.cc/paper_files/paper/2025/hash/0fa81c3f0d57f95b8776de3a248ef0ed-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Training-Free Constrained Generation With Stable Diffusion Models","url":"https://arxiv.org/abs/2502.05625","retrieved_on":"2026-11-04"}
+{"title_from_search":"Interleaved Gibbs Diffusion for Constrained Generation","url":"https://arxiv.org/abs/2502.13450","retrieved_on":"2026-11-04"}
+{"title_from_search":"Inference-Time Feedback for Reasoning Controllability in Diffusion Language Models - ACL Anthology","url":"https://aclanthology.org/2026.acl-srw.61/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Don’t Let It Fade: Preserving Edits in Diffusion","url":"https://openreview.net/pdf/0487fbbdbe79eef1f969f6108add14dd03558215.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Physics-Informed Distillation of Diffusion Models for PDE-Constrained Generation","url":"https://openreview.net/pdf/8d9bbb28e49222a5de339a25da26d43433ce9bfc.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Unveiling the Potential of Diffusion Large Language Model in Controllable Generation","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/6d716f78d14affd43a5ad5911599ef8e-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Physics-Informed Distillation of Diffusion Models for PDE-Constrained Generation","url":"https://arxiv.org/abs/2505.22391","retrieved_on":"2026-11-04"}
+{"title_from_search":"FS-DFM: Fast and Accurate Long Text Generation with Few-Step Diffusion Language Models","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/20b8fd57404ab88a8b5dea0f05e2080f-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Search | OpenReview","url":"https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Quan_Chen3","retrieved_on":"2026-11-04"}
+{"title_from_search":"Segment-Level Diffusion: A Framework for Controllable Long-Form Generation with Diffusion Language Models","url":"https://aclanthology.org/2025.acl-long.210.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"CtrlDiff: Boosting Large Diffusion Language Models with Dynamic Block Prediction and Controllable Generation","url":"https://arxiv.org/abs/2505.14455","retrieved_on":"2026-11-04"}
+{"title_from_search":"Physics-Informed Distillation of Diffusion Models for PDE-Constrained Generation","url":"https://openreview.net/pdf/d36fccb9e84260bbb30c6ce0a4b066a69cb03cf3.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Planned Diffusion","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/9fbae6362539ef7a151303c86cb51c00-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Training-Free Constrained Generation With Stable Diffusion Models","url":"https://openreview.net/pdf/fe2309484ca87adfc6434f42e5b2fb59b6eaf125.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"DSL-LLaDA: Scaling Continuous Denoising to 8B Masked Diffusion LMs - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.2101/","retrieved_on":"2026-11-04"}
+{"title_from_search":"SSD-LM: Semi-autoregressive Simplex-based Diffusion Language Model","url":"https://aclanthology.org/anthology-files/pdf/acl/2023.acl-long.647.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"From Decoding Knobs to Commit Frontiers: Understanding Trajectory Control in Discrete Diffusion Language Models - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.2232/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Findings of the Association for Computational Linguistics: ACL 2026 - ACL Anthology","url":"https://aclanthology.org/volumes/2026.findings-acl/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey - ACL Anthology","url":"https://aclanthology.org/2025.emnlp-main.40/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Programming Refusal with Conditional Activation Steering","url":"https://proceedings.iclr.cc/paper_files/paper/2025/hash/e2dd53601de57c773343a7cdf09fae1c-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steering Vectors are an Adversarial Attack Surface - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.2040/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Analysing the Safety Pitfalls of Steering Vectors - ACL Anthology","url":"https://aclanthology.org/2026.findings-acl.544/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2025","url":"https://openreview.net/pdf?id=Oi47wc10sm","retrieved_on":"2026-11-04"}
+{"title_from_search":"Want Better Synthetic Data? Steer It: Activation Steering for Low-Resource Language Generation - ACL Anthology","url":"https://aclanthology.org/2026.emnlp-main.1290/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Improving Instruction-Following in Language Models through Activation Steering","url":"https://proceedings.iclr.cc/paper_files/paper/2025/hash/8c3262a4c965ba9888f120d4f9e13478-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"The Effectiveness of Style Vectors for Steering Large Language Models: A Human Evaluation","url":"https://arxiv.org/abs/2601.21505","retrieved_on":"2026-11-04"}
+{"title_from_search":"Findings of the Association for Computational Linguistics (2026) - ACL Anthology","url":"https://aclanthology.org/events/findings-2026/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Kuan-Hao Huang - ACL Anthology","url":"https://aclanthology.org/people/kuan-hao-huang/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Beyond Multiple Choice: Evaluating Steering Vectors for Summarization","url":"https://aclanthology.org/2026.findings-eacl.200.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steering Evaluation-Aware Language Models To Act Like They Are Deployed","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/9334fd3a5170dbfe74eae4755f6c5f89-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Activation Steering with a Feedback Controller","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/fa5617c176e76fee83f3f9947fdf9f3f-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steering When Necessary: Flexible Steering Large Language Models with Backtracking","url":"https://papers.nips.cc/paper_files/paper/2025/hash/0c6c92a0c5237761168eafd4549f1584-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b6a012bf448722524531421ff76b31f-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2026","url":"https://openreview.net/pdf/987905e26b89ce6e307dcc12de3528b26106f97f.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Painless Activation Steering: An Automated, Lightweight Approach for Post-Training Large Language Models","url":"https://arxiv.org/abs/2509.22739","retrieved_on":"2026-11-04"}
+{"title_from_search":"Accepted as a workshop paper at ReALM-GEN, ICLR 2026","url":"https://openreview.net/pdf?id=JhKgHfpIF8","retrieved_on":"2026-11-04"}
+{"title_from_search":"Activation Steering with a Feedback Controller","url":"https://arxiv.org/abs/2510.04309","retrieved_on":"2026-11-04"}
+{"title_from_search":"Fine-Grained control over Music Generation with Activation Steering","url":"https://arxiv.org/abs/2506.10225","retrieved_on":"2026-11-04"}
+{"title_from_search":"Judging the Judges: A Systematic Evaluation of Bias Mitigation Strategies in LLM-as-a-Judge Pipelines","url":"https://arxiv.org/abs/2604.23178","retrieved_on":"2026-11-04"}
+{"title_from_search":"Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge - ACL Anthology","url":"https://aclanthology.org/2025.ijcnlp-long.18/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Generalizing Verifiable Instruction Following","url":"https://papers.nips.cc/paper_files/paper/2025/hash/46499a0622ecf568b72d17b61e45dbd5-Abstract-Datasets_and_Benchmarks_Track.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge","url":"https://proceedings.iclr.cc/paper_files/paper/2025/hash/fdca08d371e4b6c031397909e20043bd-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges - ACL Anthology","url":"https://aclanthology.org/2025.gem-1.33/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Generalizing Verifiable Instruction Following","url":"https://arxiv.org/abs/2507.02833","retrieved_on":"2026-11-04"}
+{"title_from_search":"Fairness or Fluency? An Investigation into Language Bias of Pairwise LLM-as-a-Judge","url":"https://arxiv.org/abs/2601.13649","retrieved_on":"2026-11-04"}
+{"title_from_search":"A Survey on LLM-as-a-Judge","url":"https://arxiv.org/abs/2411.15594","retrieved_on":"2026-11-04"}
+{"title_from_search":"CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation","url":"https://proceedings.mlr.press/v306/zhao26aq.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"FairJudge : An Adaptive, Debiased, and Consistent LLM-as-a-Judge","url":"https://proceedings.mlr.press/v306/yang26n.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2025","url":"https://openreview.net/pdf?id=wtscPS2zJH","retrieved_on":"2026-11-04"}
+{"title_from_search":"Limits to scalable evaluation at the frontier: LLM as judge won’t beat twice the data","url":"https://proceedings.iclr.cc/paper_files/paper/2025/hash/4264ee4376776907c0b87ed70b959585-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge","url":"https://aclanthology.org/2025.emnlp-main.138.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2026","url":"https://openreview.net/pdf?id=gUIQzhao15","retrieved_on":"2026-11-04"}
+{"title_from_search":"MCIF: Multimodal Crosslingual Instruction-Following Benchmark from Scientific Talks","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/9ab8da29b1eb3bec912a06e0879065cd-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"WebDevJudge: Evaluating (M)LLMs as Critiques for Web Development Quality","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd94ec71bd120e20a12a68e3729f3837-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Diagnosing LLM Judge Reliability: Conformal Prediction Sets and Transitivity Violations | OpenReview","url":"https://openreview.net/forum?id=FbDuesI6tD","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2026","url":"https://openreview.net/pdf/f80a7eb224c1f77721d3e254732a51e7ebf01304.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2026","url":"https://openreview.net/pdf/cf3ee26794a95d9a6bb756a62c42c18c6e01fc4d.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"UltraGen: Extremely Fine-grained Controllable Generation via Attribute Reconstruction and Global Preference Optimization","url":"https://arxiv.org/abs/2502.12375","retrieved_on":"2026-11-04"}
+{"title_from_search":"Findings of the Association for Computational Linguistics: NAACL 2025 - ACL Anthology","url":"https://aclanthology.org/volumes/2025.findings-naacl/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Manipulating Transformer-Based Models: Controllability, Steerability, and Robust Interventions","url":"https://arxiv.org/abs/2509.04549","retrieved_on":"2026-11-04"}
+{"title_from_search":"LingGen: Scalable Multi-Attribute Linguistic Control via Power-Law Masking - ACL Anthology","url":"https://aclanthology.org/2026.eacl-long.85/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Findings of the Association for Computational Linguistics (2025) - ACL Anthology","url":"https://aclanthology.org/events/findings-2025/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Don’t Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation","url":"https://papers.nips.cc/paper_files/paper/2025/hash/dac97477cb2071b327c8151536ab8bba-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2026","url":"https://openreview.net/pdf/68a634ebe4ae99a3a52290b9a4195bc41df22f09.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"DTPA: Dynamic Token-level Prefix Augmentation for Controllable Text Generation","url":"https://arxiv.org/abs/2508.04047","retrieved_on":"2026-11-04"}
+{"title_from_search":"From Sub-Ability Diagnosis to Human-Aligned Generation: Bridging the Gap for Text Length Control via MarkerGen - ACL Anthology","url":"https://aclanthology.org/2025.acl-long.850/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2026","url":"https://openreview.net/pdf?id=bsEX1h0og2","retrieved_on":"2026-11-04"}
+{"title_from_search":"Nations of the Americas Chapter of the Association for Computational Linguistics (2025) - ACL Anthology","url":"https://aclanthology.org/events/naacl-2025/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Felice Dell’Orletta - ACL Anthology","url":"https://aclanthology.org/people/felice-dellorletta/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2026","url":"https://openreview.net/pdf?id=yfiOYXvsX5","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2025","url":"https://openreview.net/notes/edits/attachment?id=QG52fIqPW8&name=pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Meeseeks: A Feedback-Driven, Iterative Self-Correction Benchmark","url":"https://aclanthology.org/2026.findings-acl.725.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"How Controllable Are Large Language Models? A Unified Evaluation across Behavioral Granularities - ACL Anthology","url":"https://aclanthology.org/2026.acl-long.1443/","retrieved_on":"2026-11-04"}
+{"title_from_search":"KCIF: Knowledge-Conditioned Instruction Following - ACL Anthology","url":"https://aclanthology.org/2026.lrec-1.339/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Instruction Stacking Collapse: A Benchmark and the Capability-Dependent Value of Prompt Compilation","url":"https://arxiv.org/abs/2608.02639","retrieved_on":"2026-11-04"}
+{"title_from_search":"How Controllable Are Large Language Models? A Unified Evaluation across Behavioral Granularities","url":"https://arxiv.org/abs/2603.02578","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations","url":"https://aclanthology.org/2025.emnlp-demos.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"A Lightweight Multi Aspect Controlled Text Generation Solution For Large Language Models","url":"https://aclanthology.org/2025.trustnlp-main.35.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Empowering Reliable Visual-Centric Instruction Following in MLLMs","url":"https://aclanthology.org/2026.findings-acl.461.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Almieyar-Oryx-BloomBench: A Bilingual Multimodal Benchmark","url":"https://aclanthology.org/2026.findings-acl.1416.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"The 2025 Conference on Empirical Methods in Natural Language Processing - ACL Anthology","url":"https://aclanthology.org/events/emnlp-2025/?trk=article-ssr-frontend-pulse_little-text-block","retrieved_on":"2026-11-04"}
+{"title_from_search":"Liam Dugan - ACL Anthology","url":"https://aclanthology.org/people/liam-dugan/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Sentiment- and Keyword-Controllable Text Generation in German with Pre-trained Language Models - ACL Anthology","url":"https://aclanthology.org/2024.swisstext-1.7/","retrieved_on":"2026-11-04"}
+{"title_from_search":"PersonaWeaver: Controllable Diversity Beyond Conventional Archetypes in Procedural Character Generation - ACL Anthology","url":"https://aclanthology.org/2026.pandora-1.12/","retrieved_on":"2026-11-04"}
+{"title_from_search":"BAP v2: An Enhanced Task Framework for Instruction Following in Minecraft Dialogues - ACL Anthology","url":"https://aclanthology.org/2026.cl-3.3/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steering Llama 2 via Contrastive Activation Addition - ACL Anthology","url":"https://aclanthology.org/2024.acl-long.828/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steering Llama 2 via Contrastive Activation Addition","url":"https://aclanthology.org/2024.acl-long.828.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Diffusion-LM Improves Controllable Text Generation","url":"https://arxiv.org/abs/2205.14217","retrieved_on":"2026-11-04"}
+{"title_from_search":"Lexically Constrained Decoding for Sequence Generation Using Grid Beam Search - ACL Anthology","url":"https://aclanthology.org/P17-1141/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steering Llama 2 via Contrastive Activation Addition","url":"https://arxiv.org/abs/2312.06681","retrieved_on":"2026-11-04"}
+{"title_from_search":"Fast Lexically Constrained Decoding with Dynamic Beam Allocation for Neural Machine Translation","url":"https://aclanthology.org/anthology-files/pdf/N/N18/N18-1119.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Fast Lexically Constrained Decoding with Dynamic Beam Allocation for Neural Machine Translation - ACL Anthology","url":"https://aclanthology.org/N18-1119/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steering Llama 2 via Contrastive Activation Addition","url":"https://aclanthology.org/anthology-files/anthology-files/pdf/acl/2024.acl-long.828.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Fast Lexically Constrained Decoding with Dynamic Beam Allocation for Neural Machine Translation","url":"https://aclanthology.org/N18-1119.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics","url":"https://aclanthology.org/P17-1141.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Diffusion-LM Improves Controllable Text Generation","url":"https://papers.nips.cc/paper_files/paper/2022/hash/1be5bc25d50895ee656b8c2d9eb89d6a-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Diffusion-LM Improves Controllable Text Generation","url":"https://papers.nips.cc/paper/2022/file/1be5bc25d50895ee656b8c2d9eb89d6a-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Nick Gabrieli - ACL Anthology","url":"https://aclanthology.org/people/nick-gabrieli/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Julian Schulz - ACL Anthology","url":"https://aclanthology.org/people/julian-schulz/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Evan Hubinger - ACL Anthology","url":"https://aclanthology.org/people/evan-hubinger/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Book","url":"https://papers.nips.cc/paper/2022","retrieved_on":"2026-11-04"}
+{"title_from_search":"Identifying and Manipulating Personality Traits in LLMs Through Activation Engineering","url":"https://arxiv.org/abs/2412.10427","retrieved_on":"2026-11-04"}
+{"title_from_search":"Conference of the Association for Machine Translation in the Americas (2020) - ACL Anthology","url":"https://aclanthology.org/events/amta-2020/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benjamin Van Durme - ACL Anthology","url":"https://aclanthology.org/people/benjamin-van-durme/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Nations of the Americas Chapter of the Association for Computational Linguistics (2018) - ACL Anthology","url":"https://aclanthology.org/events/naacl-2018/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Qun Liu - ACL Anthology","url":"https://aclanthology.org/people/qun-liu/","retrieved_on":"2026-11-04"}
+{"title_from_search":"XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models","url":"https://arxiv.org/abs/2411.15100","retrieved_on":"2026-11-04"}
+{"title_from_search":"XGrammar 2: Dynamic and Efficient Structured Generation Engine for Agentic LLMs","url":"https://arxiv.org/abs/2601.04426","retrieved_on":"2026-11-04"}
+{"title_from_search":"XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models","url":"https://proceedings.mlsys.org/paper_files/paper/2025/hash/5c20ca4b0b20b0bd2f1d839dc605e70f-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Efficient Guided Generation for Large Language Models","url":"https://arxiv.org/abs/2307.09702","retrieved_on":"2026-11-04"}
+{"title_from_search":"XGrammar: Flexible and Efficient Structured Generation Engine For Large Language Models","url":"https://proceedings.mlsys.org/paper_files/paper/2025/file/5c20ca4b0b20b0bd2f1d839dc605e70f-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation","url":"https://arxiv.org/abs/2403.06988","retrieved_on":"2026-11-04"}
+{"title_from_search":"Book","url":"https://proceedings.mlsys.org/paper_files/paper/2025","retrieved_on":"2026-11-04"}
+{"title_from_search":"Book","url":"https://proceedings.mlsys.org/paper/2025","retrieved_on":"2026-11-04"}
+{"title_from_search":"CTRLsum: Towards Generic Controllable Text Summarization - ACL Anthology","url":"https://aclanthology.org/2022.emnlp-main.396/","retrieved_on":"2026-11-04"}
+{"title_from_search":"ReFT: Representation Finetuning for Language Models","url":"https://arxiv.org/abs/2404.03592","retrieved_on":"2026-11-04"}
+{"title_from_search":"ReFT: Representation Finetuning for Language Models","url":"https://papers.nips.cc/paper_files/paper/2024/hash/75008a0fba53bf13b0bb3b7bff986e0e-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Representation Engineering: A Top-Down Approach to AI Transparency","url":"https://arxiv.org/abs/2310.01405","retrieved_on":"2026-11-04"}
+{"title_from_search":"CTRLsum: Towards Generic Controllable Text Summarization","url":"https://aclanthology.org/2022.emnlp-main.396.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"ReFT: Representation Finetuning for Language Models","url":"https://papers.nips.cc/paper_files/paper/2024/file/75008a0fba53bf13b0bb3b7bff986e0e-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"CTRLsum: Towards Generic Controllable Text Summarization","url":"https://arxiv.org/abs/2012.04281","retrieved_on":"2026-11-04"}
+{"title_from_search":"How to Control Sentiment in Text Generation: A Survey of the State-of-the-Art in Sentiment-Control Techniques","url":"https://aclanthology.org/2023.wassa-1.30.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Richard Susilo - ACL Anthology","url":"https://aclanthology.org/people/richard-susilo/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Michela Lorandi - ACL Anthology","url":"https://aclanthology.org/people/michela-lorandi/","retrieved_on":"2026-11-04"}
+{"title_from_search":"How to Control Sentiment in Text Generation: A Survey of the State-of-the-Art in Sentiment-Control Techniques - ACL Anthology","url":"https://aclanthology.org/2023.wassa-1.30/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controllable Text Summarization: Unraveling Challenges, Approaches,","url":"https://aclanthology.org/2024.findings-acl.93v2.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Hendrycks, D. 2023a. Representation Engineering: A Top-Down Approach to AI Transparency. arXiv:2310.01405.","url":"https://openreview.net/pdf/b9f9d113784160f3f7147e7532defda118f089a5.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Hanquing Zhang, Haolin Song, Shaoyu Li, Ming Zhou, and Dawei Song. 2023. A survey of controllable text generation using transformer-based pre-trained language models. *ACM Computing Surveys*, 56(3).","url":"https://aclanthology.org/2026.propor-1.42.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Jan Milan Deriu - ACL Anthology","url":"https://aclanthology.org/people/jan-milan-deriu/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Mo El-Haj - ACL Anthology","url":"https://aclanthology.org/people/mo-el-haj/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Workshop on Intelligent and Interactive Writing Assistants (2025) - ACL Anthology","url":"https://aclanthology.org/events/in2writing-2025/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Mark Cieliebak - ACL Anthology","url":"https://aclanthology.org/people/mark-cieliebak/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Transactions of the Association for Computational Linguistics (2025) - ACL Anthology","url":"https://aclanthology.org/events/tacl-2025/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Yun-Nung Chen - ACL Anthology","url":"https://aclanthology.org/people/yun-nung-chen/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Grammar-Aligned Decoding","url":"https://papers.nips.cc/paper_files/paper/2024/hash/2bdc2267c3d7d01523e2e17ac0a754f3-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Grammar-Aligned Decoding","url":"https://arxiv.org/abs/2405.21047","retrieved_on":"2026-11-04"}
+{"title_from_search":"SynCode: LLM Generation with Grammar Augmentation","url":"https://arxiv.org/abs/2403.01632","retrieved_on":"2026-11-04"}
+{"title_from_search":"Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation","url":"https://proceedings.mlr.press/v235/beurer-kellner24a.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Grammar-Aligned Decoding","url":"https://papers.nips.cc/paper_files/paper/2024/file/2bdc2267c3d7d01523e2e17ac0a754f3-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published in Transactions on Machine Learning Research (05/2025)","url":"https://openreview.net/pdf/3fb997932692936d6eb32d47a91a242487c69ae3.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Accelerating Constrained Decoding with Token Space Compression - ACL Anthology","url":"https://aclanthology.org/2026.emnlp-main.749/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation","url":"https://openreview.net/pdf?id=pXaEYzrFae","retrieved_on":"2026-11-04"}
+{"title_from_search":"Gram2Token: Enabling Run-time GPU-Native Grammar-Constrained Decoding for LLMs","url":"https://proceedings.mlr.press/v306/hua26b.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"🤖 SynCode walkthrough - Steven Hé (Sīchàng)","url":"https://sichanghe.github.io/notes/research/vl_paper_walkthrough/ugare2024syncode.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"syncode · PyPI","url":"https://pypi.org/project/syncode/","retrieved_on":"2026-11-04"}
+{"title_from_search":"DConstrain: Compiling Context-Parameterized Transitions for Diffusion Language Model Constrained Decoding","url":"https://arxiv.org/abs/2610.30920","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track - ACL Anthology","url":"https://aclanthology.org/volumes/2026.emnlp-industry/","retrieved_on":"2026-11-04"}
+{"title_from_search":"SynCode: LLM Generation with Grammar Augmentation — Lacuna","url":"https://lacuna.tiptreesystems.com/work/syncode-llm-generation-with-grammar-augmentation/wrk_8281ca2d86d4df989bc17e99d3607ee7","retrieved_on":"2026-11-04"}
+{"title_from_search":"Improving LLM Code Generation with Grammar Augmentation — Lacuna","url":"https://lacuna.tiptreesystems.com/work/improving-llm-code-generation-with-grammar-augmentation","retrieved_on":"2026-11-04"}
+{"title_from_search":"SynCode: LLM Generation with Grammar Augmentation","url":"https://dev.wispaper.ai/en/user-blog/syncode-llm-generation-grammar-augmentation-20260518/eng","retrieved_on":"2026-11-04"}
+{"title_from_search":"[Literature Review] SynCode: LLM Generation with Grammar Augmentation","url":"https://www.themoonlight.io/en/review/syncode-llm-generation-with-grammar-augmentation","retrieved_on":"2026-11-04"}
+{"title_from_search":"SynCode: LLM Generation with Grammar Augmentation | Cool Papers - Immersive Paper Discovery","url":"https://papers.cool/arxiv/2403.01632","retrieved_on":"2026-11-04"}
+{"title_from_search":"Preference Optimization with LALM Feedback for Continuous Autoregressive Non-Verbal Vocalization Generation","url":"https://arxiv.org/abs/2609.11260","retrieved_on":"2026-11-04"}
+{"title_from_search":"VA-DPO: Valence-Arousal Direct Preference Optimization for Controllable Emotion Generation in Language Models","url":"https://arxiv.org/abs/2608.20374","retrieved_on":"2026-11-04"}
+{"title_from_search":"SPOC-SQL: Stage-wise Preference Optimization for Controllable Text-to-SQL","url":"https://arxiv.org/abs/2608.22772","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2025","url":"https://openreview.net/pdf?id=yMHe9SRvxk","retrieved_on":"2026-11-04"}
+{"title_from_search":"Limits of n-gram Style Control for LLMs via Logit-Space Injection","url":"https://arxiv.org/abs/2601.16224","retrieved_on":"2026-11-04"}
+{"title_from_search":"Topology-Enhanced Alignment for Large Language Models: Trajectory Topology Loss and Topological Preference Optimization - ACL Anthology","url":"https://aclanthology.org/2026.findings-acl.1242/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Do Implicit Personalization and Explicit Styles Conflict? PsPLUG: A Lightweight Plug-in for Balancing Personalization and Style in Customized LLMs - ACL Anthology","url":"https://aclanthology.org/2026.emnlp-main.43/","retrieved_on":"2026-11-04"}
+{"title_from_search":"DcLM: Output Length Control of Large Language Models via Dynamic Length Markers - ACL Anthology","url":"https://aclanthology.org/2026.findings-acl.1158/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2026","url":"https://openreview.net/pdf?id=0ZYMrRCdBc","retrieved_on":"2026-11-04"}
+{"title_from_search":"Contextual Diversity Measure (CDM) for Controllable Story Generation in","url":"https://aclanthology.org/2026.acl-srw.98.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Findings of the Association for Computational Linguistics: EACL 2026","url":"https://aclanthology.org/2026.findings-eacl.0.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2026","url":"https://openreview.net/pdf?id=fsgtU1P047","retrieved_on":"2026-11-04"}
+{"title_from_search":"h1: Bootstrapping LLMs to Reason over  Longer Horizons via Reinforcement Learning","url":"https://openreview.net/pdf/5409f892ea1dd91d656cdb59afcd6d7711b0a1eb.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Workshop on Text Simplification, Accessibility, and Readability (2026) - ACL Anthology","url":"https://aclanthology.org/events/tsar-2026/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Preference-Enhanced Reinforcement Learning for Pluralistic Image Inpainting","url":"https://proceedings.mlr.press/v306/zhou26q.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Transactions of the Association for Computational Linguistics, Volume 14 - ACL Anthology","url":"https://aclanthology.org/volumes/2026.tacl-1/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Zongmeng Zhang - ACL Anthology","url":"https://aclanthology.org/people/zongmeng-zhang/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Zhipeng Li - ACL Anthology","url":"https://aclanthology.org/people/zhipeng-li/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Zeyuan Wang - ACL Anthology","url":"https://aclanthology.org/people/zeyuan-wang/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Workshop on Innovative Use of NLP for Building Educational Applications (2026) - ACL Anthology","url":"https://aclanthology.org/events/bea-2026/","retrieved_on":"2026-11-04"}
+{"title_from_search":"VCIFBench: Evaluating Complex Instruction Following for Video Understanding - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.145/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Deconstructing Instruction-Following: A New Benchmark for Granular Evaluation of Large Language Model Instruction Compliance Abilities - ACL Anthology","url":"https://aclanthology.org/2026.eacl-long.62/","retrieved_on":"2026-11-04"}
+{"title_from_search":"IF-RewardBench: Benchmarking Judge Models for Instruction-Following","url":"https://aclanthology.org/2026.acl-long.1092.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"IFMTBench: A Comprehensive Benchmark for Multilingual Translation Instruction Following - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.1016/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Deconstructing Instruction-Following: A New Benchmark for Granular Evaluation of Large Language Model Instruction Compliance Abilities","url":"https://aclanthology.org/2026.eacl-long.62.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"for the purpose of evaluating the robustness of LLMs against jailbreaking attacks, and determining whether such attacks enable misuse for malicious activities.","url":"https://aclanthology.org/2026.findings-eacl.185.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Meeseeks-Multilingual: A Multi-Turn, Multi-Constraint Benchmark evaluating Multilingual Instruction-Following and Self-Correction - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.2349/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Huangchen Xu - ACL Anthology","url":"https://aclanthology.org/people/huangchen-xu/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Mingrui Sun - ACL Anthology","url":"https://aclanthology.org/people/mingrui-sun/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Bo Peng - ACL Anthology","url":"https://aclanthology.org/people/bo-peng-4610/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Ruicheng Liao - ACL Anthology","url":"https://aclanthology.org/people/ruicheng-liao/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"MulDimIF: A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models - ACL Anthology","url":"https://aclanthology.org/2026.findings-acl.99/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Knowing but Not Doing: Discourse-level Constraints Adherence of Large Language Models - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.1083/","retrieved_on":"2026-11-04"}
+{"title_from_search":"VCIFBench: Evaluating Complex Instruction Following for Video Understanding","url":"https://arxiv.org/abs/2606.04588","retrieved_on":"2026-11-04"}
+{"title_from_search":"VC-IF: Introducing Visual-Constraint Instruction Following for Multi-Turn, Multi-Constraint Vision-Language Models - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.1240/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Yang Yao - ACL Anthology","url":"https://aclanthology.org/people/yang-yao-0529/","retrieved_on":"2026-11-04"}
+{"title_from_search":"CAPITU: A Benchmark for Evaluating Instruction-Following in Brazilian Portuguese with Literary Context","url":"https://arxiv.org/abs/2603.22576","retrieved_on":"2026-11-04"}
+{"title_from_search":"LIFT: Scoped Constraints for Evaluating and Training Instruction Following","url":"https://arxiv.org/abs/2610.28819","retrieved_on":"2026-11-04"}
+{"title_from_search":"MulDimIF: A Multi-Dimensional Constraint Framework for Evaluating","url":"https://aclanthology.org/2026.findings-acl.99.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"FollowBench: A Multi-level Fine-grained Constraints Following Benchmark for Large Language Models - ACL Anthology","url":"https://aclanthology.org/2024.acl-long.257/","retrieved_on":"2026-11-04"}
+{"title_from_search":"FOFO: A Benchmark to Evaluate LLMs’ Format-Following Capability - ACL Anthology","url":"https://aclanthology.org/2024.acl-long.40/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking and Improving Compositional Generalization of Multi-aspect Controllable Text Generation - ACL Anthology","url":"https://aclanthology.org/2024.acl-long.351/","retrieved_on":"2026-11-04"}
+{"title_from_search":"FoFo: A Benchmark to Evaluate LLMs’ Format-Following Capability","url":"https://aclanthology.org/2024.acl-long.40.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"FollowBench: A Multi-level Fine-grained Constraints Following Benchmark for Large Language Models","url":"https://aclanthology.org/2024.acl-long.257.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"FOFO: A Benchmark to Evaluate LLMs' Format-Following Capability","url":"https://arxiv.org/abs/2402.18667","retrieved_on":"2026-11-04"}
+{"title_from_search":"FollowBench: A Multi-level Fine-grained Constraints Following Benchmark for Large Language Models","url":"https://arxiv.org/abs/2310.20410","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking and Improving Compositional Generalization of Multi-aspect Controllable Text Generation","url":"https://aclanthology.org/2024.acl-long.351.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking and Improving Compositional Generalization of Multi-aspect Controllable Text Generation","url":"https://arxiv.org/abs/2404.04232","retrieved_on":"2026-11-04"}
+{"title_from_search":"Chen Xing - ACL Anthology","url":"https://aclanthology.org/people/chen-xing/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Xinyi Yang - ACL Anthology","url":"https://aclanthology.org/people/xinyi-yang-rutgers/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Fei Mi - ACL Anthology","url":"https://aclanthology.org/people/fei-mi/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Jiangshu Du - ACL Anthology","url":"https://aclanthology.org/people/jiangshu-du/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Congying Xia - ACL Anthology","url":"https://aclanthology.org/people/congying-xia/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Complex Instruction-Following with Multiple Constraints Composition","url":"https://arxiv.org/abs/2407.03978","retrieved_on":"2026-11-04"}
+{"title_from_search":"Tianqi Zhong - ACL Anthology","url":"https://aclanthology.org/people/tianqi-zhong/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Quan Wang - ACL Anthology","url":"https://aclanthology.org/people/quan-wang/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Defu Lian - ACL Anthology","url":"https://aclanthology.org/people/defu-lian/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Zhaoyi Li - ACL Anthology","url":"https://aclanthology.org/people/zhaoyi-li/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena","url":"https://arxiv.org/abs/2306.05685","retrieved_on":"2026-11-04"}
+{"title_from_search":"G-Eval: NLG Evaluation using Gpt-4 with Better Human Alignment - ACL Anthology","url":"https://aclanthology.org/2023.emnlp-main.153/","retrieved_on":"2026-11-04"}
+{"title_from_search":"G-EVAL: NLG Evaluation using Gpt-4 with Better Human Alignment","url":"https://aclanthology.org/2023.emnlp-main.153.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena","url":"https://papers.nips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment","url":"https://arxiv.org/abs/2303.16634","retrieved_on":"2026-11-04"}
+{"title_from_search":"AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders","url":"https://arxiv.org/abs/2501.17148","retrieved_on":"2026-11-04"}
+{"title_from_search":"Yang Liu - ACL Anthology","url":"https://aclanthology.org/people/yang-liu-edinburgh/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Yichong Xu - ACL Anthology","url":"https://aclanthology.org/people/yichong-xu/","retrieved_on":"2026-11-04"}
+{"title_from_search":"[width=2em,height=2em]assets/axbench-logo2.png AxBench: Steering LLMs? Even Simple BaselinesOutperform Sparse Autoencoders","url":"https://openreview.net/pdf?id=K2CckZjNy0","retrieved_on":"2026-11-04"}
+{"title_from_search":"Yang Liu, Dan Iter, Yichong Xu, Shuohang Wang, Ruocheng Xu, and Chenguang Zhu. 2023a. G-eval: Nlg evaluation using gpt-4 with better human alignment. In *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing*, pages 2511–2522.","url":"https://aclanthology.org/2025.acl-long.998.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Ruochen Xu - ACL Anthology","url":"https://aclanthology.org/people/ruochen-xu/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"[width=2em,height=2em]assets/axbench-logo2.png AxBench: Steering LLMs? Even Simple BaselinesOutperform Sparse Autoencoders","url":"https://openreview.net/pdf/80e0b35509eeb63723440948b7953077f370b664.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Chenguang Zhu - ACL Anthology","url":"https://aclanthology.org/people/chenguang-zhu/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"CAMIEval: Enhancing NLG Evaluation through Multidimensional","url":"https://aclanthology.org/anthology-files/pdf/naacl/2025.naacl-long.438.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Shuohang Wang - ACL Anthology","url":"https://aclanthology.org/people/shuohang-wang/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Dan Iter - ACL Anthology","url":"https://aclanthology.org/people/dan-iter/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Contrastive Covariance Subspaces for Activation Steering","url":"https://arxiv.org/abs/2610.14025","retrieved_on":"2026-11-04"}
+{"title_from_search":"Seungone Kim - ACL Anthology","url":"https://aclanthology.org/people/seungone-kim/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Search | OpenReview","url":"https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Zheng_Wang14","retrieved_on":"2026-11-04"}
+{"title_from_search":"Shayne Longpre - ACL Anthology","url":"https://aclanthology.org/people/shayne-longpre/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steffen Eger - ACL Anthology","url":"https://aclanthology.org/people/steffen-eger/","retrieved_on":"2026-11-04"}
+{"title_from_search":"ULTRABENCH: Benchmarking LLMs under Extreme Fine-grained Text Generation","url":"https://aclanthology.org/2025.findings-emnlp.835.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Longfei Yun - ACL Anthology","url":"https://aclanthology.org/people/longfei-yun/","retrieved_on":"2026-11-04"}
+{"title_from_search":"LINGConv: An Interactive Toolkit for Controlled Paraphrase Generation with Linguistic Attribute Control","url":"https://aclanthology.org/2025.emnlp-demos.4.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Linguistically-Controlled Paraphrase Generation","url":"https://aclanthology.org/2025.findings-emnlp.1137.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Lexical and Computational Semantics and Semantic Evaluation (formerly Workshop on Sense Evaluation) (2026) - ACL Anthology","url":"https://aclanthology.org/events/semeval-2026/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Qiang Liu - ACL Anthology","url":"https://aclanthology.org/people/qiang-liu/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Linqi Song - ACL Anthology","url":"https://aclanthology.org/people/linqi-song/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controllable diffusion-based generation for multi-channel biological data","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/f24f78e590724becab0d075739a4040c-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the Fourth Workshop on Text Simplification, Accessibility and Readability (TSAR 2025) - ACL Anthology","url":"https://aclanthology.org/volumes/2025.tsar-1/","retrieved_on":"2026-11-04"}
+{"title_from_search":"TOUCH: Text-guided Controllable Generation of Free-Form Hand-Object Interactions","url":"https://proceedings.iclr.cc/paper_files/paper/2026/hash/7fe3170d88a8310ca86df2843f54236c-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Farah Adeeba - ACL Anthology","url":"https://aclanthology.org/people/farah-adeeba/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models - ACL Anthology","url":"https://aclanthology.org/2024.emnlp-main.248/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models","url":"https://arxiv.org/abs/2405.01535","retrieved_on":"2026-11-04"}
+{"title_from_search":"MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs","url":"https://arxiv.org/abs/2501.17399","retrieved_on":"2026-11-04"}
+{"title_from_search":"MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs - ACL Anthology","url":"https://aclanthology.org/2025.findings-acl.958/","retrieved_on":"2026-11-04"}
+{"title_from_search":"🔥 PROMETHEUS 2: An Open Source Language Model Specialized in Evaluating Other Language Models","url":"https://aclanthology.org/2024.emnlp-main.248.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs","url":"https://aclanthology.org/2025.findings-acl.958.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Instruction-Following Evaluation for Large Language Models","url":"https://arxiv.org/abs/2311.07911","retrieved_on":"2026-11-04"}
+{"title_from_search":"Ved Sirdeshmukh - ACL Anthology","url":"https://aclanthology.org/people/ved-sirdeshmukh/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Lifeng Jin - ACL Anthology","url":"https://aclanthology.org/people/lifeng-jin/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Audio MultiChallenge: A Multi-Turn Evaluation of Spoken Dialogue","url":"https://aclanthology.org/2026.acl-long.1654.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Anna Sotnikova - ACL Anthology","url":"https://aclanthology.org/people/anna-sotnikova/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Audio MultiChallenge: A Multi-Turn Evaluation of Spoken Dialogue Systems on Natural Human Interaction","url":"https://arxiv.org/abs/2512.14865","retrieved_on":"2026-11-04"}
+{"title_from_search":"Kyuhee Kim - ACL Anthology","url":"https://aclanthology.org/people/kyuhee-kim/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Workshop on Multilingual and Multicultural Evaluation (2026) - ACL Anthology","url":"https://aclanthology.org/events/mme-2026/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the First Workshop on Multilingual Multicultural Evaluation - ACL Anthology","url":"https://aclanthology.org/volumes/2026.mme-main/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Utkarsh Tyagi - ACL Anthology","url":"https://aclanthology.org/people/utkarsh-tyagi/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Zijun Yao - ACL Anthology","url":"https://aclanthology.org/people/zijun-yao/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Tanja Baeumel - ACL Anthology","url":"https://aclanthology.org/people/tanja-baeumel/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Unveiling the Potential of Diffusion Large Language Model in Controllable Generation","url":"https://arxiv.org/abs/2507.04504","retrieved_on":"2026-11-04"}
+{"title_from_search":"Vivek Gupta - ACL Anthology","url":"https://aclanthology.org/people/vivek-gupta/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop) - ACL Anthology","url":"https://aclanthology.org/volumes/2026.acl-srw/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Search","url":"https://proceedings.iclr.cc/papers/search?q=from+generation+to+generation","retrieved_on":"2026-11-04"}
+{"title_from_search":"TARA: Token-level Attribute Relation Adaptation for Multi-Attribute Controllable Text Generation - ACL Anthology","url":"https://aclanthology.org/2024.findings-emnlp.734/","retrieved_on":"2026-11-04"}
+{"title_from_search":"The 2026 Conference on Empirical Methods in Natural Language Processing - ACL Anthology","url":"https://aclanthology.org/events/emnlp-2026/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Li Liu - ACL Anthology","url":"https://aclanthology.org/people/li-liu-0135/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Dayiheng Liu - ACL Anthology","url":"https://aclanthology.org/people/dayiheng-liu/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Vidhisha Balachandran - ACL Anthology","url":"https://aclanthology.org/people/vidhisha-balachandran/unverified/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Josh Achiam, Steven Adler, Sandhini Ag","url":"https://aclanthology.org/2026.findings-eacl.180.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Attention Sinks in Diffusion Language Models","url":"https://aclanthology.org/2026.findings-acl.2145.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"You Can Have a Second Chance: Unbiased and Multi-bit Watermarking for","url":"https://aclanthology.org/2026.acl-long.1297.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Focus-dLLM: Accelerating Long-Context Diffusion LLM Inference via","url":"https://aclanthology.org/2026.acl-long.556.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"DecoCal: Decoding with Calibration in Diffusion Large Language Models","url":"https://aclanthology.org/2026.acl-long.545.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Scenario-based Probing and Steering Cultural Values in Large Language Models - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.858/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in Large Language Models - ACL Anthology","url":"https://aclanthology.org/2026.findings-acl.502/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the Fifteenth Language Resources and Evaluation Conference - ACL Anthology","url":"https://aclanthology.org/volumes/2026.lrec-1/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic","url":"https://aclanthology.org/2026.findings-acl.502.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"A survey of controllable text generation using transformer-based pre-trained language models. *ACM Computing Surveys*, 56(3). https://doi.org/10.1145/3617680","url":"https://aclanthology.org/2025.tacl-1.65.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Scenario-based Probing and Steering Cultural Values in Large Language Models--Extended Version","url":"https://arxiv.org/abs/2606.11399","retrieved_on":"2026-11-04"}
+{"title_from_search":"On the Design Space of Continuous Diffusion Language Models","url":"https://arxiv.org/abs/2610.13834","retrieved_on":"2026-11-04"}
+{"title_from_search":"Personalized Alignment of Language Models with Human Value Profiles - ACL Anthology","url":"https://aclanthology.org/2026.emnlp-main.1600/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Prompt Guided Diffusion for Controllable Text Generation","url":"https://aclanthology.org/2025.wnut-1.9.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Persona Jailbreaking in Large Language Models","url":"https://aclanthology.org/2026.findings-eacl.72.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Reproducing the Metric-Based Evaluation of a Set of Controllable Text Generation Techniques - ACL Anthology","url":"https://aclanthology.org/2024.humeval-1.12/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Yi Bin - ACL Anthology","url":"https://aclanthology.org/people/yi-bin/","retrieved_on":"2026-11-04"}
+{"title_from_search":"AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint","url":"https://arxiv.org/abs/2506.07022","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2025","url":"https://proceedings.iclr.cc/paper_files/paper/2025/file/8c3262a4c965ba9888f120d4f9e13478-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Improving Instruction-Following in Language Models through Activation Steering","url":"https://arxiv.org/abs/2410.12877","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steering When Necessary: Flexible Steering Large Language Models with Backtracking","url":"https://arxiv.org/abs/2508.17621","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2025","url":"https://proceedings.iclr.cc/paper_files/paper/2025/file/e2dd53601de57c773343a7cdf09fae1c-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Programming Refusal with Conditional Activation Steering","url":"https://arxiv.org/abs/2409.05907","retrieved_on":"2026-11-04"}
+{"title_from_search":"Steering When Necessary: Flexible Steering Large","url":"https://papers.nips.cc/paper_files/paper/2025/file/0c6c92a0c5237761168eafd4549f1584-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Book","url":"https://proceedings.iclr.cc/paper_files/paper/2025","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2025","url":"https://proceedings.iclr.cc/paper_files/paper/2025/file/45326c2df19fee16fc1ebc44941fea8e-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Search","url":"https://papers.nips.cc/papers/search?q=Large+","retrieved_on":"2026-11-04"}
+{"title_from_search":"Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges","url":"https://arxiv.org/abs/2601.20913","retrieved_on":"2026-11-04"}
+{"title_from_search":"Constrained Decoding of Diffusion LLMs with Context-Free Grammars","url":"https://arxiv.org/abs/2508.10111","retrieved_on":"2026-11-04"}
+{"title_from_search":"Refusal in Language Models Is Mediated by a Single Direction","url":"https://arxiv.org/abs/2406.11717","retrieved_on":"2026-11-04"}
+{"title_from_search":"Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge","url":"https://arxiv.org/abs/2410.02736","retrieved_on":"2026-11-04"}
+{"title_from_search":"Refusal in Language Models Is Mediated by a Single Direction","url":"https://papers.nips.cc/paper_files/paper/2024/hash/f545448535dfde4f9786555403ab7c49-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2025","url":"https://proceedings.iclr.cc/paper_files/paper/2025/file/fdca08d371e4b6c031397909e20043bd-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Refusal in Language Models","url":"https://papers.nips.cc/paper_files/paper/2024/file/f545448535dfde4f9786555403ab7c49-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2025","url":"https://proceedings.iclr.cc/paper_files/paper/2025/file/a01e69aa9c3c61fcb40ea378e71fc780-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Search","url":"https://proceedings.iclr.cc/papers/search?q=llm+FOR","retrieved_on":"2026-11-04"}
+{"title_from_search":"Published as a conference paper at ICLR 2025","url":"https://proceedings.iclr.cc/paper_files/paper/2025/file/b9e0ceee9751ae8b5c6603c029e4ca42-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Book","url":"https://papers.nips.cc/paper/2024","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Large Language Models on Controllable Generation under Diversified Instructions | Proceedings of the AAAI Conference on Artificial Intelligence","url":"https://ojs.aaai.org/index.php/AAAI/article/view/29734","retrieved_on":"2026-11-04"}
+{"title_from_search":"Direct Preference Optimization: Your Language Model is Secretly a Reward Model","url":"https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Large Language Models on Controllable Generation under Diversified Instructions","url":"https://ojs.aaai.org/index.php/AAAI/article/download/29734/31262","retrieved_on":"2026-11-04"}
+{"title_from_search":"Direct Preference Optimization:","url":"https://papers.neurips.cc/paper_files/paper/2023/file/a85b405ed65c6477a4fe8302b5e06ce7-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Direct Preference Optimization: Your Language Model is Secretly a Reward Model","url":"https://arxiv.org/abs/2305.18290","retrieved_on":"2026-11-04"}
+{"title_from_search":"SynCode: LLM Generation with Grammar Augmentation - Illinois Experts","url":"https://experts.illinois.edu/en/publications/syncode-llm-generation-with-grammar-augmentation/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Large Language Models on Controllable Generation under Diversified Instructions","url":"https://arxiv.org/abs/2401.00690","retrieved_on":"2026-11-04"}
+{"title_from_search":"The Importance of Online Data: Understanding Preference Fine-tuning via Coverage","url":"https://proceedings.nips.cc/paper_files/paper/2024/hash/16c628ab12dc4caca8e7712affa6c767-Abstract-Conference.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Direct Preference Optimization Explained: A Breakthrough in AI | Society for AI Security","url":"https://societyforaisecurity.com/research/rafailov-2023-direct-preference-optimization","retrieved_on":"2026-11-04"}
+{"title_from_search":"ComplexBench · measurement-db","url":"https://aims.stanford.edu/measurement-db/complexbench","retrieved_on":"2026-11-04"}
+{"title_from_search":"Self-Training with Direct Preference Optimization Improves Chain-of-Thought Reasoning - ACL Anthology","url":"https://aclanthology.org/2024.acl-long.643/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Downloads","url":"https://neurips.cc/Downloads/2023","retrieved_on":"2026-11-04"}
+{"title_from_search":"Direct Preference Optimization for Neural Machine Translation with Minimum Bayes Risk Decoding","url":"https://arxiv.org/abs/2311.08380","retrieved_on":"2026-11-04"}
+{"title_from_search":"Search","url":"https://papers.neurips.cc/papers/search?q=Preference","retrieved_on":"2026-11-04"}
+{"title_from_search":"Top-AI-Conferences-Paper-with-Code/AAAI/2024/AAAI2024.md at master · MLNLP-World/Top-AI-Conferences-Paper-with-Code · GitHub","url":"https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code/blob/master/AAAI/2024/AAAI2024.md","retrieved_on":"2026-11-04"}
+{"title_from_search":"CoDI-Eval: a benchmark testing LLMs' ability to follow diverse natural-language constraints | Argmin AI","url":"https://app.argminai.com/arxiv-dashboard/papers/2401.00690v1","retrieved_on":"2026-11-04"}
+{"title_from_search":"agent-readings · Direct Preference Optimization","url":"https://onehr.github.io/agent-readings/reviews/dpo-rafailov-2023/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Direct Preference Optimization with an Offset","url":"https://arxiv.org/abs/2402.10571","retrieved_on":"2026-11-04"}
+{"title_from_search":"Reinforcement learning from human feedback","url":"https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback","retrieved_on":"2026-11-04"}
+{"title_from_search":"Reinforcement learning","url":"https://en.wikipedia.org/wiki/Reinforcement_learning","retrieved_on":"2026-11-04"}
+{"title_from_search":"Aprendizaje por refuerzo a partir de retroalimentación humana","url":"https://es.wikipedia.org/wiki/Aprendizaje_por_refuerzo_a_partir_de_retroalimentaci%C3%B3n_humana","retrieved_on":"2026-11-04"}
+{"title_from_search":"Direct Preference Optimization: Your Language Model is Secretly a Reward Model","url":"https://www.reddit.com/r/mlscaling/comments/157pq8h","retrieved_on":"2026-11-04"}
+{"title_from_search":"Identity-PO: DeepMind takes the ELO out of DPO","url":"https://www.reddit.com/r/LocalLLaMA/comments/183d0t6","retrieved_on":"2026-11-04"}
+{"title_from_search":"[D] Is DPO still the best way to affordably fine-tune a model?","url":"https://www.reddit.com/r/MachineLearning/comments/1bm0tun","retrieved_on":"2026-11-04"}
+{"title_from_search":"[D] Question about Direct Preference Optimization (DPO) equation","url":"https://www.reddit.com/r/MachineLearning/comments/197yl66","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controllable Text Generation in the Instruction-Tuning Era","url":"https://arxiv.org/abs/2405.01490","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as submission to TMLR","url":"https://openreview.net/pdf/e9f69521dbb17c70ac6555016740dc82f306b71a.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Complex Instruction-Following with Multiple Constraints Composition","url":"https://proceedings.neurips.cc/paper_files/paper/2024/file/f8c24b08b96a08ec7a7a975feea7777e-Paper-Datasets_and_Benchmarks_Track.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Complex Instruction-Following with","url":"https://openreview.net/pdf?id=U2aVNDrZGx","retrieved_on":"2026-11-04"}
+{"title_from_search":"Paper page - Limits of n-gram Style Control for LLMs via Logit-Space Injection","url":"https://huggingface.co/papers/2601.16224","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Complex Instruction-Following with Multiple Constraints Composition","url":"https://proceedings.nips.cc/paper_files/paper/2024/hash/f8c24b08b96a08ec7a7a975feea7777e-Abstract-Datasets_and_Benchmarks_Track.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Complex Instruction-Following with Multiple Constraints Composition","url":"https://www.proceedings.com/content/079/079017-4371open.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Complex Instruction-Following with","url":"https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wen-et-al-Complex-Bench.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"GitHub - thu-coai/ComplexBench: Benchmarking Complex Instruction-Following with Multiple Constraints Composition (NeurIPS 2024 Datasets and Benchmarks Track) · GitHub","url":"https://github.com/thu-coai/complexbench","retrieved_on":"2026-11-04"}
+{"title_from_search":"Limits of n-gram Style Control for LLMs via Logit-Space Injection | AI Research Paper Details","url":"https://www.aimodels.fyi/papers/arxiv/limits-n-gram-style-control-llms-via","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controllable Text Generation in the Instruction-Tuning Era...","url":"https://arxivlens.com/paperview/details/controllable-text-generation-in-the-instruction-tuning-era-9207-1301773","retrieved_on":"2026-11-04"}
+{"title_from_search":"VA-DPO技术实现大模型可控情绪生成 企业AIGC应用再添新可能 | 优秘智能资讯","url":"https://www.umi6.com/news/6a270678-ff2d-45af-b230-e94f7d3b99a1","retrieved_on":"2026-11-04"}
+{"title_from_search":"2408.12599v1 | PDF | Paper","url":"https://www.scribd.com/document/1069668979/2408-12599v1","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Complex Instruction-Following with Multiple Constraints Composition | alphaXiv","url":"https://www.alphaxiv.org/cs/abs/2407.03978","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controllable Text Generation in the Instruction-Tuning Era | AI Research Paper Details","url":"https://www.aimodels.fyi/papers/arxiv/controllable-text-generation-instruction-tuning-era","retrieved_on":"2026-11-04"}
+{"title_from_search":"Benchmarking Complex Instruction-Following with Multiple Constraints Composition (arXiv:2407.03978v3) - ScienceStack","url":"https://www.sciencestack.ai/paper/2407.03978","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controlled Text Generation with Natural Language Instructions · mlsanity","url":"https://mlsanity.com/paper/2304.14293/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Knowledge-guided diffusion for emotion and topic controllable text generation - PMC","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13254888/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Towards Controllable and Explainable Text Generation via Causal Intervention in LLMs","url":"https://www.mdpi.com/2079-9292/14/16/3279","retrieved_on":"2026-11-04"}
+{"title_from_search":"SOTA Controllable Text Generation on Sentiment Control Positive Target and PapersWithCode | Wizwand","url":"https://www.wizwand.com/sota/controllable-text-generation-on-sentiment-control-positive-target","retrieved_on":"2026-11-04"}
+{"title_from_search":"Under review as a conference paper at ICLR 2026","url":"https://openreview.net/pdf/a8761003e9bcc7d7bc3ce0e568914e11df9f9ca6.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"TWDT: Training-free word-level controllable diffusion model for text generation - ScienceDirect","url":"https://www.sciencedirect.com/science/article/abs/pii/S0950705125014765","retrieved_on":"2026-11-04"}
+{"title_from_search":"Constraining Generative Models: A Survey from the Constraint Programming Perspective | IJCAI","url":"https://ijcai.org/proceedings/2026/864","retrieved_on":"2026-11-04"}
+{"title_from_search":"Simple Guidance Mechanisms for Discrete Diffusion Models - PMC","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC12989473/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Paper-Notes-en/docs/ACL2025/llm_nlp/editext_diffusion_text_editing.md at main · zhaoyang97/Paper-Notes-en · GitHub","url":"https://github.com/zhaoyang97/Paper-Notes-en/blob/main/docs/ACL2025/llm_nlp/editext_diffusion_text_editing.md","retrieved_on":"2026-11-04"}
+{"title_from_search":"EdiText: Controllable Coarse-to-Fine Text Editing with Diffusion Language Models - Conftrace","url":"https://conftrace.com/papers/81014-editext-controllable-coarse-to-fine-text-editing-with-diffusion-language-models","retrieved_on":"2026-11-04"}
+{"title_from_search":"GSPT-CVAE: A New Controlled Long Text Generation Method Based on T-CVAE - ScienceDirect","url":"https://www.sciencedirect.com/org/science/article/pii/S1546221825005119","retrieved_on":"2026-11-04"}
+{"title_from_search":"C³TG: Conflict-aware, Composite, and Collaborative Controlled Text Generation","url":"https://ojs.aaai.org/index.php/AAAI/article/download/40452/44413","retrieved_on":"2026-11-04"}
+{"title_from_search":"CS772-2025-Diffusion_models","url":"https://www.cse.iitb.ac.in/~cs772/slides_2025/CS772-2025-Diffusion_models.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Anchors Enhance Controllability and Reasoning of Diffusion Language Models","url":"https://arxiv.org/abs/2610.15097","retrieved_on":"2026-11-04"}
+{"title_from_search":"TWDT: Training-free word-level controllable diffusion model for text generation - ScienceDirect","url":"https://www.sciencedirect.com/science/article/pii/S0950705125014765","retrieved_on":"2026-11-04"}
+{"title_from_search":"C³TG: Conflict-aware, Composite, and Collaborative Controlled Text Generation - Conftrace","url":"https://conftrace.com/papers/92160247-c-tg-conflict-aware-composite-and-collaborative-controlled-text-generation","retrieved_on":"2026-11-04"}
+{"title_from_search":"TABLE OF CONTENTS","url":"https://www.proceedings.com/content/084/084888webtoc.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"CTG: Conflict-aware, Composite, and Collaborative Controlled Text Generation — Lacuna","url":"https://lacuna.tiptreesystems.com/work/ctg-conflict-aware-composite-and-collaborative-controlled","retrieved_on":"2026-11-04"}
+{"title_from_search":"[Literature Review] C$^3$TG: Conflict-aware, Composite, and Collaborative Controlled Text Generation","url":"https://www.themoonlight.io/en/review/c3tg-conflict-aware-composite-and-collaborative-controlled-text-generation","retrieved_on":"2026-11-04"}
+{"title_from_search":"Xin Liu | alphaXiv","url":"https://www.alphaxiv.org/%40xin-liu-14","retrieved_on":"2026-11-04"}
+{"title_from_search":"Culturally-Guided Style Transfer for Southeast Asian Text using Constrained Diffusion Models | Advanced Electromagnetics","url":"https://www.aemjournal.org/index.php/AEM/article/view/3174?articlesBySimilarityPage=34","retrieved_on":"2026-11-04"}
+{"title_from_search":"TWDT: Training-free word-level controllable diffusion model for text generation - 科研通","url":"https://www.ablesci.com/assist/detail?id=D0lYav","retrieved_on":"2026-11-04"}
+{"title_from_search":"EdiText: Controllable Coarse-to-Fine Text Editing with Diffusion Language Models - ACL Anthology","url":"https://aclanthology.org/2025.acl-long.1111/","retrieved_on":"2026-11-04"}
+{"title_from_search":"dblp: Guodao Sun","url":"https://dblp.org/pid/130/0273.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Paper-Notes/docs/AAAI2026/index.md at main · zhaoyang97/Paper-Notes · GitHub","url":"https://github.com/zhaoyang97/Paper-Notes/blob/main/docs/AAAI2026/index.md","retrieved_on":"2026-11-04"}
+{"title_from_search":"Guodao Sun's research works | Zhejiang University of Technology, Hangzhou and other places","url":"https://www.researchgate.net/scientific-contributions/Guodao-Sun-2247675758","retrieved_on":"2026-11-04"}
+{"title_from_search":"EdiText: Controllable Coarse-to-Fine Text Editing with Diffusion Language Models","url":"https://aclanthology.org/2025.acl-long.1111.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Simple Guidance Mechanisms for Discrete Diffusion Models","url":"https://arxiv.org/abs/2412.10193","retrieved_on":"2026-11-04"}
+{"title_from_search":"EdiText: Controllable Coarse-to-Fine Text Editing with Diffusion Language Models","url":"https://arxiv.org/abs/2502.19765","retrieved_on":"2026-11-04"}
+{"title_from_search":"Simple Guidance Mechanisms for Discrete Diffusion project page","url":"https://discrete-diffusion-guidance.github.io/","retrieved_on":"2026-11-04"}
+{"title_from_search":"GitHub - kuleshov-group/discrete-diffusion-guidance: Simple Guidance Mechanisms for Discrete Diffusion Models · GitHub","url":"https://github.com/kuleshov-group/discrete-diffusion-guidance","retrieved_on":"2026-11-04"}
+{"title_from_search":"Diffusion Guided Language Modeling","url":"https://arxiv.org/abs/2408.04220","retrieved_on":"2026-11-04"}
+{"title_from_search":"Diffusion Guided Language Modeling","url":"https://aclanthology.org/2024.findings-acl.887.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"dblp: Simple Guidance Mechanisms for Discrete Diffusion Models.","url":"https://dblp.org/rec/conf/iclr/SchiffSPWBDARPK25.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025)","url":"https://aclanthology.org/2025.acl-long.0.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"DiffLM: Controllable Synthetic Data Generation via Diffusion Language Models","url":"https://arxiv.org/abs/2411.03250","retrieved_on":"2026-11-04"}
+{"title_from_search":"Simple Guidance Mechanisms for Discrete Diffusion Models · Pith Review","url":"https://pith.science/paper/2412.10193","retrieved_on":"2026-11-04"}
+{"title_from_search":"dblp: Simple Guidance Mechanisms for Discrete Diffusion Models.","url":"https://dblp1.uni-trier.de/rec/journals/corr/abs-2412-10193.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Simple Guidance Mechanisms for Discrete Diffusion Models — Lacuna","url":"https://lacuna.tiptreesystems.com/work/simple-guidance-mechanisms-for-discrete-diffusion-models/wrk_ab58f85cfb7fcdd40528e3a65f7041c4","retrieved_on":"2026-11-04"}
+{"title_from_search":"EdiText: Controllable Coarse-to-Fine Text Editing with Diffusion Language Models | Papers | HyperAI","url":"https://hyper.ai/en/papers/acl__2025__2025.acl-long.1111","retrieved_on":"2026-11-04"}
+{"title_from_search":"Diffusion model","url":"https://en.wikipedia.org/wiki/Diffusion_model","retrieved_on":"2026-11-04"}
+{"title_from_search":"[R] Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models","url":"https://www.reddit.com/r/MachineLearning/comments/1jd8nbc","retrieved_on":"2026-11-04"}
+{"title_from_search":"Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models","url":"https://www.reddit.com/r/LocalLLaMA/comments/1ja5pf9","retrieved_on":"2026-11-04"}
+{"title_from_search":"[R] Block Diffusion: A Hybrid Language Model Combining Autoregressive and Diffusion Approaches for Flexible-Length Generation","url":"https://www.reddit.com/r/MachineLearning/comments/1jbpqsp/r_block_diffusion_a_hybrid_language_model/","retrieved_on":"2026-11-04"}
+{"title_from_search":"[R] Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models","url":"https://www.reddit.com/r/MachineLearning/comments/1khzab0","retrieved_on":"2026-11-04"}
+{"title_from_search":"SDLM 32B/4B from OpenGVLab","url":"https://www.reddit.com/r/LocalLLaMA/comments/1nwxje9","retrieved_on":"2026-11-04"}
+{"title_from_search":"Unlocking the Potential of Diffusion Language Models through Template Infilling - ACL Anthology","url":"https://aclanthology.org/2026.acl-long.284/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Unlocking the Potential of Diffusion Language Models through Template Infilling","url":"https://arxiv.org/abs/2510.13870","retrieved_on":"2026-11-04"}
+{"title_from_search":"Seungyeon Kim","url":"https://seungyeon.me/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Seungyeon Kim - ACL Anthology","url":"https://aclanthology.org/people/seungyeon-kim/","retrieved_on":"2026-11-04"}
+{"title_from_search":"DiffLM: Controllable Synthetic Data Generation via Diffusion Language Models - ACL Anthology","url":"https://aclanthology.org/2025.findings-acl.1061/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Unlocking the Potential of Diffusion Language Models through Template Infilling | alphaXiv","url":"https://www.alphaxiv.org/abs/2510.13870","retrieved_on":"2026-11-04"}
+{"title_from_search":"dblp: Unlocking the Potential of Diffusion Language Models through Template Infilling.","url":"https://dblp.org/rec/conf/acl/LeeKK26.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Unlocking the Potential of Diffusion Language Models through Template Infilling","url":"https://openreview.net/pdf?id=3SoRrXkTnk","retrieved_on":"2026-11-04"}
+{"title_from_search":"ORCID","url":"https://orcid.org/0009-0004-5891-8081","retrieved_on":"2026-11-04"}
+{"title_from_search":"GitHub - JunHoo-Lee/Template-Infilling: ACL 2026 Oral | Template Infilling for diffusion language models · GitHub","url":"https://github.com/JunHoo-Lee/Template-Infilling","retrieved_on":"2026-11-04"}
+{"title_from_search":"Paper page - Unlocking the Potential of Diffusion Language Models through Template Infilling","url":"https://huggingface.co/papers/2510.13870","retrieved_on":"2026-11-04"}
+{"title_from_search":"DiffLM: Controllable Synthetic Data Generation via Diffusion Language Models","url":"https://aclanthology.org/2025.findings-acl.1061.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Template Infilling | Junhoo Lee","url":"https://junhoo.me/template-infilling","retrieved_on":"2026-11-04"}
+{"title_from_search":"Unlocking the Potential of Diffusion Language Models through Template","url":"https://openreview.net/pdf/f6f89b3eeaf3ed3e68981deb2f5e2c08707c497b.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Longyin Wen - ACL Anthology","url":"https://aclanthology.org/people/longyin-wen/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Unlocking the Potential of Diffusion Language Models through Template Infilling — Lacuna","url":"https://lacuna.tiptreesystems.com/work/unlocking-the-potential-of-diffusion-language-models","retrieved_on":"2026-11-04"}
+{"title_from_search":"Evaluating Text Style Transfer Evaluation: Are There Any Reliable Metrics? - ACL Anthology","url":"https://aclanthology.org/2025.naacl-srw.41/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Evaluating Text Style Transfer Evaluation: Are There Any Reliable Metrics?","url":"https://aclanthology.org/2025.naacl-srw.41.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Evaluating Text Style Transfer Evaluation: Are There Any Reliable","url":"https://aclanthology.org/anthology-files/pdf/naacl/2025.naacl-srw.41.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 4: Student Research Workshop) - ACL Anthology","url":"https://aclanthology.org/volumes/2025.naacl-srw/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Sourabrata Mukherjee - ACL Anthology","url":"https://aclanthology.org/people/sourabrata-mukherjee/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Ondřej Dušek - ACL Anthology","url":"https://aclanthology.org/people/ondrej-dusek/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Atul Kr. Ojha - ACL Anthology","url":"https://aclanthology.org/people/atul-kr-ojha/","retrieved_on":"2026-11-04"}
+{"title_from_search":"John Philip McCrae - ACL Anthology","url":"https://aclanthology.org/people/john-philip-mccrae/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controlled Text Generation as Continuous Optimization with Multiple Constraints","url":"https://arxiv.org/abs/2108.01850","retrieved_on":"2026-11-04"}
+{"title_from_search":"mucoco/README.md at main · Sachin19/mucoco · GitHub","url":"https://github.com/Sachin19/mucoco/blob/main/README.md","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controlled Text Generation as Continuous","url":"https://openreview.net/pdf?id=kTy7bbm-4I4","retrieved_on":"2026-11-04"}
+{"title_from_search":"ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer","url":"https://arxiv.org/abs/2308.15459","retrieved_on":"2026-11-04"}
+{"title_from_search":"Gradient-Based Constrained Sampling from Language Models","url":"https://aclanthology.org/2022.emnlp-main.144.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Diffusion of Thought: Chain-of-Thought Reasoning","url":"https://papers.neurips.cc/paper_files/paper/2024/file/be30024e7fa2c29cac7a6dafcbb8571f-Paper-Conference.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controlled Text Generation as Continuous Optimization with Multiple Constraints","url":"https://www.catalyzex.com/paper/controlled-text-generation-as-continuous","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controlled Text Generation as Continuous","url":"https://openreview.net/references/pdf?id=isNgaDrMBIW","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controlled Text Generation as Continuous","url":"https://par.nsf.gov/servlets/purl/10359044","retrieved_on":"2026-11-04"}
+{"title_from_search":"(PDF) Constrained Sampling from Language Models via Langevin Dynamics in Embedding Spaces","url":"https://www.researchgate.net/publication/360859299_Constrained_Sampling_from_Language_Models_via_Langevin_Dynamics_in_Embedding_Spaces","retrieved_on":"2026-11-04"}
+{"title_from_search":"Controlled Text Generation as Continuous Optimization with Multiple Constraints — Lacuna","url":"https://lacuna.tiptreesystems.com/work/controlled-text-generation-as-continuous-optimization","retrieved_on":"2026-11-04"}
+{"title_from_search":"Constrained Text Generation on CommonGen benchmark leaderboard","url":"https://www.sota2.com/research/sota/constrained-text-generation-on-commongen","retrieved_on":"2026-11-04"}
+{"title_from_search":"GitHub - omkar-nitsure/Constrained-Sampling-from-LLMs · GitHub","url":"https://github.com/omkar-nitsure/Constrained-Sampling-from-LLMs","retrieved_on":"2026-11-04"}
+{"title_from_search":"ACL_23_with_limitation/ACL23_1001.json · IbrahimAlAzhar/limitation-generation-dataset-bagels at main","url":"https://huggingface.co/datasets/IbrahimAlAzhar/limitation-generation-dataset-bagels/blame/main/ACL_23_with_limitation/ACL23_1001.json","retrieved_on":"2026-11-04"}
+{"title_from_search":"GitHub - AfraAmini/svs: This repository contains code for our NeurIPS paper titled \"Structured Voronoi Sampling\". · GitHub","url":"https://github.com/AfraAmini/svs","retrieved_on":"2026-11-04"}
+{"title_from_search":"Exhibitor: ParaGuide","url":"https://www.paramediccareerfair.ca/exhibitors/paraguide","retrieved_on":"2026-11-04"}
+{"title_from_search":"ParaGuide | Linktree","url":"https://linktr.ee/paraguide","retrieved_on":"2026-11-04"}
+{"title_from_search":"Gradient-based Constrained Sampling from Language Models — Lacuna","url":"https://lacuna.tiptreesystems.com/work/gradient-based-constrained-sampling-from-language-models","retrieved_on":"2026-11-04"}
+{"title_from_search":"MuCoCo: Automated Consistency Testing of Code LLMs - ACL Anthology","url":"https://aclanthology.org/2026.findings-emnlp.112/","retrieved_on":"2026-11-04"}
+{"title_from_search":"Gradient-Based Constrained Sampling from Language Models","url":"https://arxiv.org/abs/2205.12558","retrieved_on":"2026-11-04"}
+{"title_from_search":"MUCOCO: Automated Consistency Testing of Code LLMs","url":"https://arxiv.org/abs/2604.19086","retrieved_on":"2026-11-04"}
+{"title_from_search":"ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer | Proceedings of the AAAI Conference on Artificial Intelligence","url":"https://ojs.aaai.org/index.php/AAAI/article/view/29780","retrieved_on":"2026-11-04"}
+{"title_from_search":"AAAI-24 Poster Schedule 2.21.24.xlsx","url":"https://aaai.org/wp-content/uploads/2024/02/Friday_AAAI-24-Poster-Schedule-2.21.24.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"AAAI-24 Poster Schedule 1.31.24.xlsx","url":"https://aaai.org/wp-content/uploads/2024/01/AAAI-24-Friday-Poster-Sessions-2.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"AAAI-24 Poster Schedule 2.22.24.xlsx","url":"https://aaai.org/wp-content/uploads/2024/02/AAAI-24-Friday-Poster-Sessions-3.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"Vol. 38 No. 16: AAAI-24 Technical Tracks 16 | Proceedings of the AAAI Conference on Artificial Intelligence","url":"https://ojs.aaai.org/index.php/AAAI/issue/view/591","retrieved_on":"2026-11-04"}
+{"title_from_search":"","url":"https://ojs.aaai.org/index.php/AAAI/citationstylelanguage/get/associacao-brasileira-de-normas-tecnicas?publicationId=28064&submissionId=29780","retrieved_on":"2026-11-04"}
+{"title_from_search":"Microsoft Word - Main Track","url":"https://aaai.org/wp-content/uploads/2023/12/Main-Track.pdf","retrieved_on":"2026-11-04"}
+{"title_from_search":"ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer | Request PDF","url":"https://www.researchgate.net/publication/379279579_ParaGuide_Guided_Diffusion_Paraphrasers_for_Plug-and-Play_Textual_Style_Transfer","retrieved_on":"2026-11-04"}
+{"title_from_search":"ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer | Lune Research","url":"https://luneresearch.com/papers/82020217-0203-4fdb-92e8-9d8a4f22a47f","retrieved_on":"2026-11-04"}
+{"title_from_search":"ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer - Conftrace","url":"https://conftrace.com/papers/57669-paraguide-guided-diffusion-paraphrasers-for-plug-and-play-textual-style-transfer","retrieved_on":"2026-11-04"}
+{"title_from_search":"dblp: ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer.","url":"https://dblp1.uni-trier.de/rec/conf/aaai/HorvitzPCYM24.html","retrieved_on":"2026-11-04"}
+{"title_from_search":"Zachary Horvitz","url":"https://zacharyhorvitz.github.io/","retrieved_on":"2026-11-04"}
+{"title_from_search":"ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer — Lacuna","url":"https://lacuna.tiptreesystems.com/work/paraguide-guided-diffusion-paraphrasers-for-plug-and-play-tbz9","retrieved_on":"2026-11-04"}
+{"title_from_search":"ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer - researchr publication","url":"https://researchr.org/publication/HorvitzPCYM24","retrieved_on":"2026-11-04"}
+{"title_from_search":"ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer - Science Explorer Abstract","url":"https://scixplorer.org/abs/2023arXiv230815459H/abstract","retrieved_on":"2026-11-04"}
+{"title_from_search":"About | Ajay Patel","url":"https://ajayp.app/about/","retrieved_on":"2026-11-04"}

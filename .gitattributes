@@ -1,0 +1,2 @@
+# Preserve the archived README's Markdown hard line breaks.
+papers/sources/readme-paper-list-original.md whitespace=-blank-at-eol

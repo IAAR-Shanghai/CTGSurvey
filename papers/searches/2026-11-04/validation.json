@@ -1,0 +1,39 @@
+{
+  "cutoff_date": "2026-11-04",
+  "baseline_records": 139,
+  "added_records": 114,
+  "catalog_records": 253,
+  "added_by_year": {
+    "2017": 1,
+    "2018": 1,
+    "2022": 4,
+    "2023": 8,
+    "2024": 22,
+    "2025": 33,
+    "2026": 45
+  },
+  "added_by_category": {
+    "evaluation": 40,
+    "inference/decoding-time": 24,
+    "inference/latent-space": 22,
+    "inference/prompt-engineering": 6,
+    "surveys": 3,
+    "training/fine-tuning": 10,
+    "training/reinforcement-learning": 7,
+    "training/retraining": 2
+  },
+  "added_with_diffusion_tag": 18,
+  "added_with_institution_source": 113,
+  "screening_decisions": {
+    "include": 114,
+    "update-version": 1,
+    "exclude-scope": 5,
+    "merge-version": 4
+  },
+  "executed_search_queries": 122,
+  "retrieved_search_urls": 511,
+  "new_bibtex_entries": 109,
+  "missing_citation_keys": [],
+  "broken_local_links": [],
+  "bibliography_sync": "../../sources/bibtex-2026-11-04/validation.json"
+}

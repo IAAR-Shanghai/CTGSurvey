@@ -1,0 +1,116 @@
+title,previous_catalog_key,manuscript_key,existing_manuscript_key,target_file
+Prompt Guided Diffusion for Controllable Text Generation,mirbeygi-beigy-2025-prompt,mirbeygi_wnut25_PromptGuidedDiffusion,,prompt.bib
+SENSESHIFT: Continuous Sentiment-Controlled Text generation via Encoder-based Mask Infilling,masoudian-etal-2026-senseshift,masoudian_emnlp26_SENSESHIFT,,ft.bib
+UCTG: A Unified Controllable Text Generation Framework for Query Auto-Completion,li-etal-2025-uctg,li_coling25_UCTG,,prompt.bib
+ECO Decoding: Entropy-Based Control for Controllability and Fluency in Controllable Dialogue Generation,shin-etal-2025-eco,shin_emnlp25_ECO,,decoding.bib
+A Lightweight Multi Aspect Controlled Text Generation Solution For Large Language Models,zhang-etal-2025-lightweight,zhang_trustnlp25_LightweightMCTG,,ft.bib
+Contextual Diversity Measure (CDM) for Controllable Story Generation in Large Language Models,susilo-etal-2026-contextual,susilo_acl26_CDM,,evaluation.bib
+"Model Directions, Not Words: Mechanistic Topic Models Using Sparse Autoencoders",zheng-etal-2026-model,zheng_tacl26_ModelDirections,,latent.bib
+LingGen: Scalable Multi-Attribute Linguistic Control via Power-Law Masking,elgaar-amiri-2026-linggen,elgaar_eacl26_LingGen,,ft.bib
+From Sub-Ability Diagnosis to Human-Aligned Generation: Bridging the Gap for Text Length Control via MarkerGen,yuan-etal-2025-sub,yuan_acl25_MarkerGen,,prompt.bib
+How Controllable Are Large Language Models? A Unified Evaluation across Behavioral Granularities,xu-etal-2026-controllable,xu_acl26_SteerEval,,evaluation.bib
+Causal Activation Steering via Sparse Mediation,doan-etal-2026-causal,doan_eacl26_SparseMediation,,latent.bib
+Want Better Synthetic Data? Steer It: Activation Steering for Low-Resource Language Generation,cegin-etal-2026-want,cegin_emnlp26_SteerIt,,latent.bib
+Constrained Decoding Can Reverse Which Inputs Look Uncertain,parvatikar-2026-constrained,parvatikar_uncertainlp26_ConstraintUncertainty,,evaluation.bib
+Accelerating Constrained Decoding with Token Space Compression,sullivan-koller-2026-accelerating,sullivan_emnlp26_CFGZIP,,decoding.bib
+The Hidden Cost of Structure: How Constrained Decoding Affects Language Model Performance,schall-de-melo-2025-hidden,schall_ranlp25_StructureCost,,evaluation.bib
+Logically Constrained Decoding,ma-hu-2025-logically,ma_mathnlp25_LogicalDecoding,,decoding.bib
+Grammar-Constrained Decoding Makes Large Language Models Better Logical Parsers,raspanti-etal-2025-grammar,raspanti_acl25_LogicalParsers,,decoding.bib
+Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning,geng-etal-2023-grammar,geng_emnlp23_GrammarDecoding,,decoding.bib
+RSA-Control: A Pragmatics-Grounded Lightweight Controllable Text Generation Framework,wang-demberg-2024-rsa,wang_emnlp24_RSA-Control,,decoding.bib
+Sentiment- and Keyword-Controllable Text Generation in German with Pre-trained Language Models,zal-etal-2024-sentiment,zal_swisstext24_GermanCTG,,rl.bib
+Lexically Constrained Decoding for Sequence Generation Using Grid Beam Search,hokamp-liu-2017-lexically,hokamp_acl17_GBS,,decoding.bib
+Fast Lexically Constrained Decoding with Dynamic Beam Allocation for Neural Machine Translation,post-vilar-2018-fast,post_naacl18_DBA,,decoding.bib
+Steering Llama 2 via Contrastive Activation Addition,rimsky-etal-2024-steering,rimsky_acl24_CAA,,latent.bib
+CTRLsum: Towards Generic Controllable Text Summarization,he-etal-2022-ctrlsum,he_emnlp22_CTRLsum,,ft.bib
+CTRLEval: An Unsupervised Reference-Free Metric for Evaluating Controlled Text Generation,ke_acl22_CTRLEval,ke_acl22_CTRLEval,ke_acl22_CTRLEval,evaluation.bib
+Do Implicit Personalization and Explicit Styles Conflict? PsPLUG: A Lightweight Plug-in for Balancing Personalization and Style in Customized LLMs,song-etal-2026-implicit,song_emnlp26_PsPLUG,,ft.bib
+DcLM: Output Length Control of Large Language Models via Dynamic Length Markers,chen-etal-2026-dclm,chen_acl26_DcLM,,ft.bib
+Deconstructing Instruction-Following: A New Benchmark for Granular Evaluation of Large Language Model Instruction Compliance Abilities,purpura-etal-2026-deconstructing,purpura_eacl26_MOSAIC,,evaluation.bib
+IF-RewardBench: Benchmarking Judge Models for Instruction-Following Evaluation,wen-etal-2026-rewardbench,wen_acl26_IF-RewardBench,,evaluation.bib
+MulDimIF: A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models,ye-etal-2026-muldimif,ye_acl26_MulDimIF,,evaluation.bib
+Knowing but Not Doing: Discourse-level Constraints Adherence of Large Language Models,hong-etal-2026-knowing,hong_emnlp26_DiscourseConstraints,,evaluation.bib
+"Meeseeks-Multilingual: A Multi-Turn, Multi-Constraint Benchmark evaluating Multilingual Instruction-Following and Self-Correction",wang-etal-2026-meeseeks-multilingual,wang_emnlp26_MeeseeksMultilingual,,evaluation.bib
+"Meeseeks: A Feedback-Driven, Iterative Self-Correction Benchmark evaluating LLMs' Instruction Following Capability",wang-etal-2026-meeseeks,wang_acl26_Meeseeks,,evaluation.bib
+IFMTBench: A Comprehensive Benchmark for Multilingual Translation Instruction Following,sun-etal-2026-ifmtbench,sun_emnlp26_IFMTBench,,evaluation.bib
+Analysing the Safety Pitfalls of Steering Vectors,li-etal-2026-analysing,li_acl26_SafetyPitfalls,,evaluation.bib
+Steering Vectors are an Adversarial Attack Surface,aidakhmetov-etal-2026-steering,aidakhmetov_emnlp26_SteeringAttackSurface,,evaluation.bib
+Beyond Multiple Choice: Evaluating Steering Vectors for Summarization,braun-etal-2026-beyond,braun_eacl26_SummarizationSteering,,evaluation.bib
+ULTRABENCH: Benchmarking LLMs under Extreme Fine-grained Text Generation,yun-etal-2025-ultrabench,yun_emnlp25_ULTRABENCH,,evaluation.bib
+Linguistically-Controlled Paraphrase Generation,elgaar-amiri-2025-linguistically,elgaar_emnlp25_LingConv,,ft.bib
+LingConv: An Interactive Toolkit for Controlled Paraphrase Generation with Linguistic Attribute Control,elgaar-amiri-2025-lingconv,elgaar_emnlp25_LingConvDemo,,ft.bib
+FOFO: A Benchmark to Evaluate LLMs' Format-Following Capability,xia_arxiv24_fofo,xia_acl24_fofo,xia_acl24_fofo,evaluation.bib
+Benchmarking and Improving Compositional Generalization of Multi-aspect Controllable Text Generation,zhong-etal-2024-benchmarking,zhong_acl24_MCTG,zhong_acl24_MCTG,evaluation.bib
+FollowBench: A Multi-level Fine-grained Constraints Following Benchmark for Large Language Models,jiang-etal-2024-followbench,jiang_acl24_FollowBench,,evaluation.bib
+G-Eval: NLG Evaluation using Gpt-4 with Better Human Alignment,liu-etal-2023-g,liu_emnlp23_G-Eval,,evaluation.bib
+Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge,shi-etal-2025-judging,shi_aacl25_PositionBias,,evaluation.bib
+Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges,thakur-etal-2025-judging,thakur_gem25_JudgeAlignment,,evaluation.bib
+Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models,kim-etal-2024-prometheus,kim_emnlp24_Prometheus2,,evaluation.bib
+MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs,deshpande-etal-2025-multichallenge,deshpande_acl25_MultiChallenge,,evaluation.bib
+TARA: Token-level Attribute Relation Adaptation for Multi-Attribute Controllable Text Generation,cao-etal-2024-tara,cao_emnlp24_TARA,,decoding.bib
+SSD-LM: Semi-autoregressive Simplex-based Diffusion Language Model for Text Generation and Modular Control,han-etal-2023-ssd,han_acl23_SSD-LM,,decoding.bib
+"Locate, Steer, and Improve: A Practical Survey of Actionable Mechanistic Interpretability in Large Language Models",zhang-etal-2026-locate,zhang_acl26_ActionableMI,,others.bib
+Personalized Alignment of Language Models with Human Value Profiles,poole-jahanbakhsh-2026-personalized,poole_emnlp26_ValueProfiles,,rl.bib
+Reproducing the Metric-Based Evaluation of a Set of Controllable Text Generation Techniques,lorandi-belz-2024-reproducing,lorandi_humeval24_CTGReproduction,,evaluation.bib
+"Controllable Text Summarization: Unraveling Challenges, Approaches, and Prospects - A Survey",urlana-etal-2024-controllable,urlana_acl24_CTSSurvey,,others.bib
+Knowledge Graph Guided Evaluation of Abstention Techniques,vasisht-etal-2025-knowledge,vasisht_naacl25_SELECT,,evaluation.bib
+Inference-Time Feedback for Reasoning Controllability in Diffusion Language Models,barbour-zhan-2026-inference,barbour_acl26_DiffusionFeedback,,evaluation.bib
+Activation Steering with a Feedback Controller,ctg-2026-pid-steering,nguyen_iclr26_PIDSteering,,latent.bib
+AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint,ctg-2026-alphasteer,sheng_iclr26_AlphaSteer,,latent.bib
+Programming Refusal with Conditional Activation Steering,ctg-2025-cast,lee_iclr25_CAST,,latent.bib
+Improving Instruction-Following in Language Models through Activation Steering,ctg-2025-instruction-steering,stolfo_iclr25_InstructionSteering,,latent.bib
+Steering When Necessary: Flexible Steering Large Language Models with Backtracking,ctg-2025-backtracking-steering,cheng_neurips25_FASB,,latent.bib
+"Painless Activation Steering: An Automated, Lightweight Approach for Post-Training Large Language Models",ctg-2025-painless-steering,cui_arxiv26_PainlessSteering,,latent.bib
+JAM: Controllable and Responsible Text Generation via Causal Reasoning and Latent Vector Manipulation,ctg-2025-jam,huang_arxiv25_JAM,,latent.bib
+"Towards Lightweight, Adaptive and Attribute-Aware Multi-Aspect Controllable Text Generation with Large Language Models",ctg-2025-adaptive-mctg,zhu_arxiv25_AdaptiveMCTG,,ft.bib
+UltraGen: Extremely Fine-grained Controllable Generation via Attribute Reconstruction and Global Preference Optimization,ctg-2025-ultragen,yun_arxiv25_UltraGen,,rl.bib
+LaPA²: Length-Aware Prefix and Prompt Attention Augmentation for Long-Form Controllable Text Generation,ctg-2025-dtpa,yang_arxiv26_LaPA2,,latent.bib
+Controllable Stylistic Text Generation with Train-Time Attribute-Regularized Diffusion,ctg-2025-attribute-diffusion,zhou_arxiv25_RegDiff,,retrain.bib
+CtrlDiff: Boosting Large Diffusion Language Models with Dynamic Block Prediction and Controllable Generation,ctg-2025-ctrldiff,huang_arxiv25_CtrlDiff,,decoding.bib
+Unveiling the Potential of Diffusion Large Language Model in Controllable Generation,ctg-2026-unveiling-diffusion-control,xiong_iclr26_S3,,prompt.bib
+Constrained Decoding of Diffusion LLMs with Context-Free Grammars,ctg-2026-diffusion-cfg,mundler_iclr26_DiffusionCFG,,decoding.bib
+Constrained Decoding for Diffusion Language Models via Efficient Inference over Finite Automata,ctg-2026-diffusion-automata,dang_arxiv26_DiffusionAutomata,,decoding.bib
+DConstrain: Compiling Context-Parameterized Transitions for Diffusion Language Model Constrained Decoding,ctg-2026-dconstrain,cao_arxiv26_DConstrain,,decoding.bib
+Constrained Decoding: Harmful or Beneficial? Revisiting Its Impact on LLM Performance,ctg-2026-constrained-performance-audit,nguyen_arxiv26_ConstrainedDecodingAudit,,evaluation.bib
+XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models,ctg-2025-xgrammar,dong_mlsys25_XGrammar,,decoding.bib
+XGrammar-2: Dynamic and Efficient Structured Generation Engine for Agentic LLMs,ctg-2026-xgrammar-2,li_cais26_XGrammar2,,decoding.bib
+"Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation",ctg-2024-domino,beurer-kellner_icml24_DOMINO,,decoding.bib
+Grammar-Aligned Decoding,ctg-2024-grammar-aligned-decoding,park_neurips24_GAD,,decoding.bib
+SynCode: LLM Generation with Grammar Augmentation,ctg-2025-syncode,ugare_tmlr25_SynCode,,decoding.bib
+Efficient Guided Generation for Large Language Models,ctg-2023-efficient-guided-generation,willard_arxiv23_GuidedGeneration,,decoding.bib
+Diffusion-LM Improves Controllable Text Generation,ctg-2022-diffusion-lm,li_neurips22_DiffusionLM,,latent.bib
+ReFT: Representation Finetuning for Language Models,ctg-2024-reft,wu_neurips24_ReFT,,latent.bib
+Representation Engineering: A Top-Down Approach to AI Transparency,ctg-2023-representation-engineering,zou_arxiv25_RepE,,latent.bib
+Generalizing Verifiable Instruction Following,ctg-2025-ifbench,pyatkin_neurips25_IFBench,,evaluation.bib
+Instruction-Following Evaluation for Large Language Models,ctg-2023-ifeval,zhou_arxiv23_IFEval,,evaluation.bib
+Benchmarking Large Language Models on Controllable Generation under Diversified Instructions,chen_AAAI24_CoDIEval,chen_AAAI24_CoDIEval,chen_AAAI24_CoDIEval,evaluation.bib
+Controllable Text Generation in the Instruction-Tuning Era,ashok_arxiv24_ConGenBench,ashok_arxiv24_ConGenBench,ashok_arxiv24_ConGenBench,evaluation.bib
+Benchmarking Complex Instruction-Following with Multiple Constraints Composition,ctg-2024-complexbench,wen_neurips24_ComplexBench,,evaluation.bib
+VA-DPO: Valence-Arousal Direct Preference Optimization for Controllable Emotion Generation in Language Models,ctg-2026-va-dpo,kim_arxiv26_VA-DPO,,rl.bib
+LIFT: Scoped Constraints for Evaluating and Training Instruction Following,ctg-2026-lift,goldstein_arxiv26_LIFT,,evaluation.bib
+Limits of n-gram Style Control for LLMs via Logit-Space Injection,ctg-2026-ngram-style-limits,ahmed_arxiv26_NgramStyle,,decoding.bib
+The Effectiveness of Style Vectors for Steering Large Language Models: A Human Evaluation,ctg-2026-style-vectors-human-evaluation,diallo_arxiv26_StyleVectorsEval,,evaluation.bib
+Contrastive Covariance Subspaces for Activation Steering,ctg-2026-covariance-steering,xenos_arxiv26_CCS,,latent.bib
+"FairJudge: An Adaptive, Debiased, and Consistent LLM-as-a-Judge",ctg-2026-fairjudge,yang_icml26_FairJudge,,evaluation.bib
+Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges,ctg-2026-noisy-but-valid-judges,feng_iclr26_NoisyButValid,,evaluation.bib
+Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge,ctg-2025-justice-or-prejudice,ye_iclr25_CALM,,evaluation.bib
+A Survey on LLM-as-a-Judge,ctg-2024-judge-survey,gu_arxiv25_LLMJudgeSurvey,,others.bib
+Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,ctg-2023-mt-bench,zheng_neurips23_MTBench,,evaluation.bib
+Gram2Token: Enabling Run-time GPU-Native Grammar-Constrained Decoding for LLMs,ctg-2026-gram2token,hua_icml26_Gram2Token,,decoding.bib
+The Hidden Cost of Structured Generation in LLMs: Draft-Conditioned Constrained Decoding,ctg-2026-dccd,reddy_icml26_DCCD,,decoding.bib
+Direct Preference Optimization: Your Language Model is Secretly a Reward Model,ctg-2023-dpo,rafailov_neurips23_DPO,,rl.bib
+Constitutional AI: Harmlessness from AI Feedback,bai_arxiv22_constitutionalai,bai_arxiv22_constitutionalai,bai_arxiv22_constitutionalai,others.bib
+CAT-LLM: Style-enhanced Large Language Models with Text Style Definition for Chinese Article-style Transfer,ctg-2024-cat-llm,tao_arxiv24_CAT,tao_arxiv24_CAT,prompt.bib
+Refusal in Language Models Is Mediated by a Single Direction,ctg-2024-refusal-direction,arditi_neurips24_RefusalDirection,,latent.bib
+Identifying and Manipulating Personality Traits in LLMs Through Activation Engineering,ctg-2024-personality-activation,allbert_arxiv25_PersonalitySteering,,latent.bib
+EdiText: Controllable Coarse-to-Fine Text Editing with Diffusion Language Models,ctg-2025-editext-controllable-coarse-to-fine-text-editing-with,lee_acl25_EdiText,,latent.bib
+Diffusion Guided Language Modeling,ctg-2024-diffusion-guided-language-modeling,lovelace_acl24_DGLM,,latent.bib
+Unlocking the Potential of Diffusion Language Models through Template Infilling,ctg-2026-unlocking-the-potential-of-diffusion-language-models-through,lee_acl26_TI,,prompt.bib
+DiffLM: Controllable Synthetic Data Generation via Diffusion Language Models,ctg-2025-difflm-controllable-synthetic-data-generation-via-diffusion-language,zhou_acl25_DiffLM,,ft.bib
+TWDT: Training-free word-level controllable diffusion model for text generation,ctg-2025-twdt-training-free-word-level-controllable-diffusion-model,gao_kbs25_TWDT,,latent.bib
+Knowledge-guided diffusion for emotion and topic controllable text generation,ctg-2026-knowledge-guided-diffusion-for-emotion-and-topic-controllable,wang_iscience26_KnowledgeDiffusion,,retrain.bib
+Anchors Enhance Controllability and Reasoning of Diffusion Language Models,ctg-2026-anchors-enhance-controllability-and-reasoning-of-diffusion-language,qu_arxiv26_AnchorDLM,,rl.bib
+"C³TG: Conflict-aware, Composite, and Collaborative Controlled Text Generation",ctg-2026-c3tg-conflict-aware-composite-and-collaborative-controlled-text,li_aaai26_C3TG,,decoding.bib
+ParaGuide: Guided Diffusion Paraphrasers for Plug-and-Play Textual Style Transfer,ctg-2024-paraguide-guided-diffusion-paraphrasers-for-plug-and-play,horvitz_aaai24_ParaGuide,,latent.bib
+Evaluating Text Style Transfer Evaluation: Are There Any Reliable Metrics?,ctg-2025-evaluating-text-style-transfer-evaluation-are-there-any,mukherjee_naacl25_TSTMetrics,,evaluation.bib
+Controllable Text Generation with Residual Memory Transformer,zhang_acl24_RMT,zhang_acl24_RMT,zhang_acl24_RMT,ft.bib
