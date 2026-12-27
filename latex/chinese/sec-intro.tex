@@ -36,9 +36,9 @@
 \label{sec:survey_scope}
 本文考察生成文本需要满足的条件、实现这些条件的方法，以及研究者如何评估生成结果。我们沿用 Zhao 等人~\cite{zhao_arxiv23_LLMSurvey}对大语言模型的界定，重点关注 GPT~\cite{tom_nips20_gpt}和 Llama~\cite{touvron_arxiv23_llama}等大规模预训练语言模型。文献截止日期为 2026 年 11 月 4 日。
 
-我们以原有参考文献为起点，检索了谷歌学术（Google Scholar）、DBLP、arXiv、Web of Science 以及各主要会议的在线论文库，并核查了检索到的论文所引用的文献。检索式将“controllable text generation”“multi-attribute”“activation steering”“constrained decoding”或“instruction following”与年份和任务术语组合。例如，我们使用了 \texttt{``controllable text generation'' 2026} 和 \texttt{``constrained decoding'' 2025 grammar structured generation}。随后，我们在 ACL Anthology、OpenReview、ICLR 和 NeurIPS 会议论文集、机器学习研究论文集（Proceedings of Machine Learning Research, PMLR）或出版商网站上逐篇核对候选文献的出版记录。
+我们按主题和论文标题进行网页检索，部分查询限定在 arXiv、ACL Anthology、OpenReview 和 ICLR、NeurIPS 等会议的论文集网站。我们还沿参考文献追溯了早期的解码与评估研究。检索式将“controllable text generation”“multi-attribute”“activation steering”“constrained decoding”或“instruction following”与年份和任务术语组合。例如，我们使用了 \texttt{``controllable text generation'' 2026} 和 \texttt{``constrained decoding'' 2025 grammar structured generation}。第二条检索式限定在 arXiv、ACL Anthology 和机器学习研究论文集（Proceedings of Machine Learning Research, PMLR）网站。我们通过论文集、出版商记录或预印本核对文献信息。
 
-我们纳入的方法须针对输出文本的某项明确要求，并对生成过程施加干预。评估研究须考察输出是否满足条件、文本质量如何，或评估结果是否可靠。扩散模型采用同一标准。仅探测内部表示、仅为给定选项打分，或只生成非文本内容且未验证文本控制效果的研究不在范围内。同一研究只保留一条记录，优先采用正式发表的版本，并注明标题变更和相关报告。随文提供的补充检索记录（Supplementary Search Record）区分原始文献集和本次更新，列出了检索式、筛选决定、所选版本及文献来源。
+我们纳入的方法须针对输出文本的某项明确要求，并对生成过程施加干预。评估研究须考察输出是否满足条件、文本质量如何，或评估结果是否可靠。扩散模型采用同一标准。仅探测内部表示、仅为给定选项打分，或只生成非文本内容且未验证文本控制效果的研究不在范围内。同一项研究只计入一次。对于同时有预印本和正式论文的研究，我们核对两个版本的题名和出版信息。若正式论文在文献截止日期前已发表，我们优先引用正式版本，并注明题名变更和相关报告之间的联系。
 
 \subsection{论文结构}
 图~\ref{fig:framework}展示了全文结构。第~\ref{sec:ctg_def}~节根据第~\ref{sec:ctg_dim}~节提出的要求定义 CTG。第~\ref{sec:ctg_tasks}~节和第~\ref{sec:ctg_methods}~节分别介绍任务和方法的分类。第~\ref{sec:train_methods}~节和第~\ref{sec:infer_methods}~节分别比较训练和推理阶段的控制方法。第~\ref{sec:ctg_eval}~节讨论评估指标、人工评估、LLM 评判和基准。第~\ref{sec:ctg_app}~节介绍新闻生成、对话和降低毒性等应用。第~\ref{sec:ctg_c&a}~节分析文本质量、属性干扰、部署、评估以及扩散模型与混合控制中的研究问题。第~\ref{sec:conclusion}~节总结全文。

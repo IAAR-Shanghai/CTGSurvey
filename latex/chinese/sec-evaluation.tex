@@ -44,7 +44,7 @@ CTRLEval~\cite{ke_acl22_CTRLEval}利用文本填充为连贯性、一致性和�
 \input{chinese/tables/benchmarks}
 
 \subsubsection{单一约束与组合控制}
-IFEval 测试一组固定的可验证约束类型，IFBench 考察模型对新类型可验证指令的泛化。即使每项检查都很简单，同一道题也可能包含多项检查。COLLIE~\cite{yao_iclr24_COLLIE}覆盖从词到篇章的要求，CoDI-Eval~\cite{chen_AAAI24_CoDIEval}改变指令所要求的条件，FollowBench~\cite{jiang_acl24_FollowBench}分阶段增加约束。FOFO~\cite{xia_acl24_fofo}专门考察格式遵循，ConGenBench~\cite{ashok_arxiv24_ConGenBench}包含风格和结构任务，InFoBench~\cite{qin_acl24_InFoBench}则把指令拆为单项要求。
+模型能满足 IFEval 中一组固定的可验证约束，遇到新类型的指令时表现如何？IFBench 考察这种泛化能力。其他基准则改变约束的作用范围。COLLIE~\cite{yao_iclr24_COLLIE}覆盖从词到篇章的要求，CoDI-Eval~\cite{chen_AAAI24_CoDIEval}改变指令所要求的条件，FollowBench~\cite{jiang_acl24_FollowBench}分阶段增加约束。FOFO~\cite{xia_acl24_fofo}专门考察格式遵循，ConGenBench~\cite{ashok_arxiv24_ConGenBench}包含风格和结构任务，InFoBench~\cite{qin_acl24_InFoBench}则把指令拆为单项要求。
 
 组合控制考察的是模型能否在新组合中同时满足熟悉的条件。CompMCTG~\cite{zhong_acl24_MCTG}留出部分属性组合，ComplexBench 建模依赖关系，CFBench~\cite{zhang_acl25_CFBench}区分优先级。ULTRABENCH~\cite{yun_emnlp25_ULTRABENCH}混合风格和显式约束。MOSAIC~\cite{purpura_eacl26_MOSAIC}改变约束的类型、数量和位置，MulDimIF~\cite{ye_acl26_MulDimIF}改变约束模式和难度并使用可执行检查。仅凭联合得分低还不能判断条件间是否存在干扰，需要对照同一条件单独出现和组合出现时的表现。SteerEval~\cite{xu_acl26_SteerEval}横跨两类任务。表达热情是属性目标，指定必须使用“hooray”一词则增加了词汇条件。
 
@@ -120,7 +120,7 @@ Multi-IF~\cite{he_arxiv24_Multi-IF}用八种语言的三轮对话进行测试。
 \label{sec:challenge_evaluation}
 \paragraph{从基准到应用}表~\ref{tab:ctg_benchmarks}涵盖了格式、措辞、条件组合、对话、多语言和文档生成。各项局部检查得分很高，整篇文档却未必有用。Lift-Bench~\cite{goldstein_arxiv26_LIFT}同时评估整篇文档的任务完成情况和各节的具体要求。例如，一篇报告可以包含所有规定的标题，却没有回答核心问题。
 
-\paragraph{评判模型的可靠性}换一种语言或任务后，评判模型容易犯的错误也可能改变。假设读者认定 100 条回复中有 95 条符合要求。如果评判模型让所有回复都通过，它与人工判断的一致率仍有 95\%，却漏掉了 5 条不合格的回复。对于二元判断，Noisy but Valid~\cite{feng_iclr26_NoisyButValid}用人工标注估计误判率，并在检验中考虑估计值的不确定性。把这一检验用到新场景时，需要确认校准样本能否代表评判模型实际会遇到的输出。
+\paragraph{评判模型的可靠性}换一种语言或任务后，评判模型容易犯的错误也可能改变。假设读者认定 100 条回复中有 95 条符合要求。如果评判模型让所有回复都通过，它与人工判断的一致率仍有 95\%，却漏掉了 5 条不合格的回复。对于二元判断，Noisy but Valid~\cite{feng_iclr26_NoisyButValid}用人工标注估计误判率，并在检验中考虑估计值的不确定性。在新场景中，应选取有代表性的样本校准，再用独立样本分别统计漏判和误报。
 
 \paragraph{检验泛化能力}研究者可以把某类约束或某些组合留到测试时才引入，再请读者评价回复是否有用。按语言和交互阶段分别报告程序检查结果与人工评价（第~\ref{sec:eval_protocol}~节），便于找出通过了基准测试却对读者帮助不大的回复。
 
@@ -134,6 +134,8 @@ Multi-IF~\cite{he_arxiv24_Multi-IF}用八种语言的三轮对话进行测试。
 
 \section{结论}
 \label{sec:conclusion}
-选择控制方法时，需要明确用户想指定什么，以及系统能在哪个环节施加干预。同一个必含短语，可以在解码时强制生成，提前写入内容计划，也可以先固定在模板中，再由扩散模型补全其余部分。不同做法所需的训练、模型访问权限和每次请求的计算量各不相同。
+纵观训练阶段和推理阶段的研究，内容控制与属性控制有一个共同的难点。模型在单项测试中表现良好，面对多项要求时却可能顾此失彼。即使满足了所有明确提出的要求，文本也可能不够流畅，甚至偏离原意。要识别这两类问题，需要在同一篇文本上同时考察控制效果和生成质量。
 
-以引言中的财经简讯为例，出版机构可以训练模型掌握统一的写作风格，再为每篇简讯指定需要提及的公司。统计字数便能检查篇幅是否合规，核实交易内容则要对照原始资料。把这些要求放在同一篇简讯中考察，才能看出系统能否在兼顾多项要求的同时，保留读者真正需要的事实。
+衡量可控生成的进步，还要看满足这些要求后，作者有多大的选择余地。未来的评测可以比较满足同一组约束的文本，考察模型能否为同一个意思提供多种各具特色、又同样清晰准确的表达。
+
+机器驾驭语言的能力每前进一步，每个人就应多一分用自己的声音表达思想的自由。
